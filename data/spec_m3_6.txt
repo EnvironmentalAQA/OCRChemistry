@@ -1,0 +1,983 @@
+This module provides learners with a knowledge and  understanding of the important chemical ideas that  underpin the study of inorganic and physical chemistry: 
+ • the periodic table: periodic and group properties
+ • enthalpy changes and their determination
+ • rates of reaction
+ • reversible reactions and chemical equilibrium
+ • consideration of energy and yield in improving  sustainability.
+This module allows learners to develop important  qualitative practical skills, especially observational  skills required for analysis, and accurate quantitative  techniques involved in determination of energy  changes and reaction rates.
+There are opportunities for developing mathematical  skills when studying enthalpy changes and reaction  rates and when carrying out quantitative practical  work.
+Synoptic assessment
+This module provides a context for synoptic  assessment and the subject content links strongly with  content encountered in Module 2: Foundations in  chemistry.
+ •
+Atoms, moles and stoichiometry
+ •
+Acid and redox reactions
+ •
+Bonding and structure
+Knowledge and understanding of Module 2 will be  assumed and examination questions will be set that  link its content with this module and other areas of  chemistry. 
+3.1 The periodic table
+Periodic trends are first studied to extend the  understanding of structure and bonding. Group  properties are then studied using Group 2 and the  halogens as typical metal and non-metal groups  respectively, allowing an understanding of redox  reactions to be developed further. 
+Finally, this section looks at how unknown ionic  compounds can be analysed and identified using  simple test-tube tests. 
+3.1.1 Periodicity
+The structure of the periodic table (a)
+the periodic table as the arrangement of  elements:
+(i)  by increasing atomic (proton) number (ii) in periods showing repeating trends  in physical and chemical properties  (periodicity)
+(iii) in groups having similar chemical properties
+Periodic trend in electron configuration and ionisation energy (b)
+(i)  the periodic trend in electron configurations  across Periods 2 and 3 (see also 2.2.1 d)
+(ii) classification of elements into s-, p- and  d-blocks (c)
+first ionisation energy (removal of 1 mol of  electrons from 1 mol of gaseous atoms) and  successive ionisation energy, and:
+(i)  explanation of the trend in first ionisation  energies across Periods 2 and 3, and down a  group, in terms of attraction, nuclear charge  and atomic radius (ii) prediction from successive ionisation  energies of the number of electrons in  each shell of an atom and the group of an  element
+Definition required for first ionisation energy only.
+Explanation to include the small decreases as a  result of s- and p-sub-shell energies (e.g. between 
+Be and B) and p-orbital repulsion (e.g. between N  and O).
+Bohr model of the atom.
+Periodic trend in structure and melting point (d)
+explanation of:
+(i)  metallic bonding as strong electrostatic  attraction between cations (positive ions)  and delocalised electrons (ii) a giant metallic lattice structure, e.g. all  metals
+No details of cubic or hexagonal packing required.
+(e)
+explanation of the solid giant covalent lattices of  carbon (diamond, graphite and graphene) and  silicon as networks of atoms bonded by strong  covalent bonds
+2 (f)
+explanation of physical properties of giant  metallic and giant covalent lattices, including  melting and boiling points, solubility and  electrical conductivity in terms of structure and  bonding
+Explanations should be in terms of the types of  particle present in a lattice, the relative strength of  forces and bonds, and the mobility of the particles  involved, as appropriate.
+(g)
+explanation of the variation in melting points  across Periods 2 and 3 in terms of structure and  bonding (see also 2.2.2 o).
+Trend in structure from giant metallic to giant  covalent to simple molecular lattice.
+3.1.2 Group 2
+Redox reactions and reactivity of Group 2 metals (a)
+the outer shell s2 electron configuration and the  loss of these electrons in redox reactions to form 
+2+ ions (b)
+the relative reactivities of the Group 2 elements 
+Mg → Ba shown by their redox reactions with:
+(i)  oxygen (ii) water (iii) dilute acids
+Reactions with acids will be limited to those  producing a salt and hydrogen.
+(c)
+the trend in reactivity in terms of the first and  second ionisation energies of Group 2 elements  down the group (see also 3.1.1 c)
+Definition of second ionisation energy is not  required, but learners should be able to write an  equation for the change involved.
+Reactions of Group 2 compounds (d)
+the action of water on Group 2 oxides and the  approximate pH of any resulting solutions,  including the trend of increasing alkalinity (e)
+uses of some Group 2 compounds as bases,  including equations, for example (but not limited  to):
+(i) 
+Ca(OH)2 in agriculture to neutralise acid  soils (ii) Mg(OH)2 and CaCO3 as ‘antacids’ in treating  indigestion.
+3.1.3 The halogens
+Characteristic physical properties (a)
+existence of halogens as diatomic molecules and  explanation of the trend in the boiling points of 
+Cl 2, Br2 and I2, in terms of induced dipole–dipole  interactions (London forces) (see also 2.2.2 k)
+Redox reactions and reactivity of halogens and their compounds (b)
+the outer shell s2p5 electron configuration  and the gaining of one electron in many redox  reactions to form 1– ions
+Throughout this section, explanations of redox  reactions should emphasise electron transfer and  oxidation number changes and include full and ionic  equations (see also 2.1.5 Redox).
+(c)
+the trend in reactivity of the halogens Cl 2, Br2  and I2, illustrated by reaction with other halide  ions
+Including colour change in aqueous and organic  solutions.
+(d)
+explanation of the trend in reactivity shown in  (c), from the decreasing ease of forming 1– ions,  in terms of attraction, atomic radius and electron  shielding  (e)
+explanation of the term disproportionation as  oxidation and reduction of the same element,  illustrated by:
+(i)  the reaction of chlorine with water as used  in water treatment (ii) the reaction of chlorine with cold, dilute  aqueous sodium hydroxide, as used to form  bleach (iii) reactions analogous to those specified in (i)  and (ii)
+(f)
+the benefits of chlorine use in water treatment  (killing bacteria) contrasted with associated  risks (e.g. hazards of toxic chlorine gas and  possible risks from formation of chlorinated  hydrocarbons)
+Characteristic reactions of halide ions  (g)
+the precipitation reactions, including ionic  equations, of the aqueous anions Cl  –, Br– and 
+I– with aqueous silver ions, followed by aqueous  ammonia, and their use as a test for different  halide ions.
+Complexes with ammonia are not required other  than observations.
+PAG4 (see also 3.1.4 a)
+3.1.4 Qualitative analysis
+Tests for ions (a)
+qualitative analysis of ions on a test-tube scale;
+processes and techniques needed to identify the  following ions in an unknown compound:
+(i)  anions: 
+• 
+CO3
+2–, by reaction with H+(aq) forming 
+CO2(g) (see 2.1.4 c)
+• 
+SO4
+2–, by precipitation with Ba2+(aq)
+• 
+Cl  –, Br–, I– (see 3.1.3 g)
+(ii) cations: NH4
++, by reaction with warm 
+NaOH(aq) forming NH3.
+Sequence of tests required is carbonate, sulfate then  halide. (BaCO3 and Ag2SO4 are both insoluble.)
+PAG4
+3.2 Physical chemistry
+This section introduces physical chemistry within the  general theme of energy. 
+Learners first learn about the importance of  enthalpy changes, their uses and determination from  experimental results including enthalpy cycles. 
+This section then investigates the ways in which a  change in conditions can affect the rate of a chemical  reaction, in terms of activation energy, the Boltzmann  distribution and catalysis.
+Reversible reactions are then studied, including  the dynamic nature of chemical equilibrium and  the influence of conditions upon the position of  equilibrium.
+Finally, the integrated roles of enthalpy changes,  rates, catalysts and equilibria are considered as a  way of increasing yield and reducing energy demand,  improving the sustainability of industrial processes.
+3.2.1 Enthalpy changes
+Enthalpy changes: ∆H of reaction, formation, combustion and neutralisation (a)
+explanation that some chemical reactions are  accompanied by enthalpy changes that are  exothermic (∆H, negative) or endothermic  (∆H, positive)
+(b)
+construction of enthalpy profile diagrams to  show the difference in the enthalpy of reactants  compared with products
+2 (c)
+qualitative explanation of the term activation  energy, including use of enthalpy profile  diagrams
+Activation energy in terms of the minimum energy  required for a reaction to take place.
+(d)
+explanation and use of the terms:
+(i)  standard conditions and standard states  (physical states under standard conditions)
+(ii) enthalpy change of reaction (enthalpy  change associated with a stated equation, 
+∆rH)  (iii) enthalpy change of formation (formation  of 1 mol of a compound from its elements, 
+∆fH)
+(iv) enthalpy change of combustion (complete  combustion of 1 mol of a substance, ∆cH)
+(v) enthalpy change of neutralisation  (formation of 1 mol of water from  neutralisation, ∆neutH)
+Definitions required for enthalpy changes of  formation, combustion and neutralisation only. 
+Standard conditions can be considered as 100 kPa  and a stated temperature, 298 K.
+(e)
+determination of enthalpy changes directly from  appropriate experimental results, including use  of the relationship: q = mc∆T
+PAG3
+Bond enthalpies (f)
+(i)  explanation of the term average bond  enthalpy (as the breaking of 1 mol of bonds  in gaseous molecules)
+(ii) explanation of exothermic and endothermic  reactions in terms of enthalpy changes  associated with the breaking and making of  chemical bonds (iii) use of average bond enthalpies to calculate  enthalpy changes and related quantities  (see also 2.2.2 f)
+Formal definition of average bond enthalpy not  required.
+Learners are expected to understand that an actual  bond enthalpy may differ from the average value.
+Hess’ law and enthalpy cycles (g)
+Hess’ law for construction of enthalpy cycles and  calculations to determine indirectly:
+(i)  an enthalpy change of reaction from  enthalpy changes of combustion (ii) an enthalpy change of reaction from  enthalpy changes of formation (iii) enthalpy changes from unfamiliar enthalpy  cycles
+Definition of Hess’ law not required.
+Unfamiliar enthalpy cycles will be provided.
+(h)
+the techniques and procedures used to  determine enthalpy changes directly and  indirectly.
+To include the enthalpy changes covered in 5.2.1 c.
+PAG3
+3.2.2 Reaction rates
+Simple collision theory (a)
+the effect of concentration, including the  pressure of gases, on the rate of a reaction, in  terms of frequency of collisions (b)
+calculation of reaction rate from the gradients  of graphs measuring how a physical quantity  changes with time
+Suitable physical quantities to monitor could include  concentration, gas volume, mass, etc. 
+Catalysts (c)
+explanation of the role of a catalyst:
+(i)  in increasing reaction rate without being  used up by the overall reaction (ii) in allowing a reaction to proceed via a  different route with lower activation energy,  as shown by enthalpy profile diagrams
+Details of processes are not required.
+(d)
+(i)  explanation of the terms homogeneous and  heterogeneous catalysts (ii) explanation that catalysts have great  economic importance and benefits for  increased sustainability by lowering  temperatures and reducing energy demand  from combustion of fossil fuels with  resulting reduction in CO2 emissions
+(e)
+the techniques and procedures used to  investigate reaction rates including the  measurement of mass, gas volumes and time
+PAG9
+The Boltzmann distribution (f)
+qualitative explanation of the Boltzmann  distribution and its relationship with activation  energy (see also 3.2.1 c)
+(g)
+explanation, using Boltzmann distributions,  of the qualitative effect on the proportion of  molecules exceeding the activation energy and  hence the reaction rate, for:
+(i)  temperature changes (ii) catalytic behaviour (see also 3.2.2 c).
+3.2.3 Chemical equilibrium
+Dynamic equilibrium and le Chatelier’s principle (a)
+explanation that a dynamic equilibrium exists  in a closed system when the rate of the forward  reaction is equal to the rate of the reverse  reaction and the concentrations of reactants and  products do not change (b)
+le Chatelier’s principle and its application for  homogeneous equilibria to deduce qualitatively  the effect of a change in temperature, pressure  or concentration on the position of equilibrium
+Definition for le Chatelier's principle not required.
+(c)
+explanation that a catalyst increases the rate  of both forward and reverse reactions in an  equilibrium by the same amount resulting in an  unchanged position of equilibrium (d)
+the techniques and procedures used to  investigate changes to the position of equilibrium  for changes in concentration and temperature.
+Qualitative effects only.
+(e)
+explanation of the importance to the chemical  industry of a compromise between chemical  equilibrium and reaction rate in deciding the  operational conditions
+The equilibrium constant, Kc (f)
+expressions for the equilibrium constant, Kc ,  for homogeneous reactions and calculations  of the equilibrium constant, Kc , from provided  equilibrium concentrations
+Learners will not need to determine the units for Kc.
+(g)
+estimation of the position of equilibrium from  the magnitude of Kc.
+A qualitative estimation only is required.
+Module 4: Core organic chemistry
+This module introduces organic chemistry and its  important applications to everyday life, including  current environmental concerns associated with  sustainability.
+The module assumes knowledge and understanding  of the chemical concepts developed in Module 2: 
+Foundations in chemistry.
+The module provides learners with a knowledge and  understanding of the important chemical ideas that  underpin the study of organic chemistry:
+ • nomenclature and formula representation,  functional groups, organic reactions and  isomerism
+ • aliphatic hydrocarbons
+ • alcohols and haloalkanes
+ • organic practical skills and organic synthesis
+ • instrumental analytical techniques to provide  evidence of structural features in molecules.
+This module also provides learners with an opportunity  to develop important organic practical skills, including  use of Quickfit apparatus for distillation, heating under  reflux and purification of organic liquids.
+In the context of this module, it is important that  learners should appreciate the need to consider  responsible use of organic chemicals in the  environment. Current trends in this context include  reducing demand for hydrocarbon fuels, processing  plastic waste productively, and preventing use of  ozone-depleting chemicals. 
+Synoptic assessment
+This module provides a context for synoptic  assessment and the subject content links strongly with  the content encountered in Module 2: Foundations in  chemistry.
+ •
+Atoms, moles and stoichiometry
+ •
+Acid and redox reactions
+ •
+Bonding and structure
+Knowledge and understanding of Module 2 will be  assumed and examination questions will be set that  link its content with this module and other areas of  chemistry. 
+4.1 Basic concepts and hydrocarbons
+This section is fundamental to the study of organic  chemistry. 
+This section introduces the various types of structures  used routinely in organic chemistry, nomenclature,  and the important concepts of homologous series,  functional groups, isomerism and reaction mechanisms  using curly arrows. 
+The initial ideas are then developed within the context  of the hydrocarbons: alkanes and alkenes.
+4.1.1 Basic concepts of organic chemistry
+Naming and representing the formulae of organic compounds (a)
+application of IUPAC rules of nomenclature for  systematically naming organic compounds
+Nomenclature will be limited to the functional  groups within this specification.
+E.g. CH3CH2CH(CH3)CH2OH has the systematic name: 
+2-methylbutan-1-ol.
+Learners will be expected to know the names of the  first ten members of the alkanes homologous series  and their corresponding alkyl groups.
+(b)
+interpretation and use of the terms:  (i)  general formula (the simplest algebraic  formula of a member of a homologous  series) e.g. for an alkane: CnH2n+2 (ii) structural formula (the minimal detail  that shows the arrangement of atoms in a  molecule) e.g. for butane: CH3CH2CH2CH3 or 
+CH3(CH2)2CH3 (iii) displayed formula (the relative positioning  of atoms and the bonds between them) e.g.  for ethanol:
+H
+C
+H
+H
+C
+H
+H
+O
+H (iv) skeletal formula (the simplified organic  formula, shown by removing hydrogen  atoms from alkyl chains, leaving just a  carbon skeleton and associated functional  groups) e.g. for butan-2-ol:
+OH
+See also 2.1.3 b for empirical formula and molecular  formula.
+Definitions not required. 
+In structural formulae, the carboxyl group will be  represented as COOH and the ester group as COO.
+The symbols below will be used for cyclohexane and  benzene:
+Functional groups (c)
+interpretation and use of the terms:  (i)  homologous series (a series of organic  compounds having the same functional  group but with each successive member  differing by CH2)
+(ii) functional group (a group of atoms  responsible for the characteristic reactions  of a compound)
+(iii) alkyl group (of formula CnH2n+1)
+(iv) aliphatic (a compound containing carbon  and hydrogen joined together in straight  chains, branched chains or non-aromatic  rings)
+(v) alicyclic (an aliphatic compound arranged  in non-aromatic rings with or without side  chains)
+(vi) aromatic (a compound containing a  benzene ring)
+(vii) saturated (single carbon–carbon bonds  only) and unsaturated (the presence of  multiple carbon–carbon bonds, including 
+C=C, C
+C
+/ and aromatic rings)
+Definition required for homologous series only.
+R may be used to represent alkyl groups, but also  other fragments of organic compounds not involved  in reactions.
+The terms saturated and unsaturated will be used  to indicate the presence of multiple carbon–carbon  bonds as distinct from the wider term ‘degree of  saturation’ used also for any multiple bonds and  cyclic compounds.
+(d)
+use of the general formula of a homologous  series to predict the formula of any member of  the series
+Isomerism (e)
+explanation of the term structural isomers  (compounds with the same molecular  formula but different structural formulae) and  determination of possible structural formulae of  an organic molecule, given its molecular formula
+Reaction mechanisms (f)
+the different types of covalent bond fission:
+(i)  homolytic fission (in terms of each bonding  atom receiving one electron from the  bonded pair, forming two radicals)
+(ii) heterolytic fission (in terms of one bonding  atom receiving both electrons from the  bonded pair)
+2 (g)
+the term radical (a species with an unpaired  electron) and use of ‘dots’ to represent species  that are radicals in mechanisms
+Radical mechanisms will be represented by a  sequence of equations. 
+Dots, •, are required in all instances where there is  a single unpaired electron (e.g. Cl • and CH3•). Dots  are not required for species that are diradicals  (e.g. O).
+(h)
+a ‘curly arrow’ described as the movement of an  electron pair, showing either heterolytic fission  or formation of a covalent bond
+‘Half curly arrows’ are not required, see 4.1.2 f.
+(i)
+reaction mechanisms, using diagrams, to show  clearly the movement of an electron pair with 
+‘curly arrows’ and relevant dipoles.
+Any relevant dipoles should be included.
+Curly arrows should start from a bond, a lone pair of  electrons or a negative charge.
+4.1.2 Alkanes
+Properties of alkanes (a)
+alkanes as saturated hydrocarbons containing  single C–C and C–H bonds as σ-bonds (overlap  of orbitals directly between the bonding atoms);  free rotation of the σ-bond
+Hybridisation not required.
+(b)
+explanation of the tetrahedral shape and bond  angle around each carbon atom in alkanes in  terms of electron pair repulsion  (see also 2.2.2 g–h)
+Learners should be able to draw 3-D diagrams.
+(c)
+explanation of the variations in boiling points of  alkanes with different carbon-chain length and  branching, in terms of induced dipole–dipole  interactions (London forces) (see also 2.2.2 k)
+Reactions of alkanes (d)
+the low reactivity of alkanes with many reagents  in terms of the high bond enthalpy and very low  polarity of the σ-bonds present (see also 2.2.2 j)
+(e)
+complete combustion of alkanes, as used in fuels,  and the incomplete combustion of alkane fuels  in a limited supply of oxygen with the resulting  potential dangers from CO (f)
+the reaction of alkanes with chlorine and  bromine by radical substitution using ultraviolet  radiation, including a mechanism involving  homolytic fission and radical reactions in terms  of initiation, propagation and termination  (see also 4.1.1 f–g)
+Learners are not required to use ‘half curly arrows’  in this mechanism. 
+Equations should show which species are radicals  using a single ‘dot’, •, to represent the unpaired  electron.
+(g)
+the limitations of radical substitution in synthesis  by the formation of a mixture of organic  products, in terms of further substitution and  reactions at different positions in a carbon chain.
+4.1.3 Alkenes
+Properties of alkenes (a)
+alkenes as unsaturated hydrocarbons containing  a C=C bond comprising a π-bond (sideways  overlap of adjacent p-orbitals above and below  the bonding C atoms) and a σ-bond (overlap of  orbitals directly between the bonding atoms)  (see also 4.1.2 a); restricted rotation of the 
+π-bond
+Hybridisation is not required.
+(b)
+explanation of the trigonal planar shape and  bond angle around each carbon in the C=C of  alkenes in terms of electron pair repulsion  (see also 2.2.2 g–h, 4.1.2 b)
+Stereoisomerism in alkenes (c)
+(i)  explanation of the terms:
+• 
+stereoisomers (compounds with the  same structural formula but with a  different arrangement in space)
+• 
+E/Z isomerism (an example of  stereoisomerism, in terms of restricted  rotation about a double bond and the  requirement for two different groups to  be attached to each carbon atom of the 
+C=C group)
+• 
+cis–trans isomerism (a special case  of E/Z isomerism in which two of the  substituent groups attached to each  carbon atom of the C=C group are the  same)
+(ii) use of Cahn–Ingold–Prelog (CIP) priority  rules to identify the E and Z stereoisomers
+C
+C
+H
+H
+E-but-2-ene (trans)
+Z-but-2-ene (cis)
+CH3
+H3C
+H3C
+C
+C
+H
+CH3
+H
+Use of E as equivalent to trans and Z as equivalent  to cis is only consistently correct when there is an H  on each carbon atom of the C=C bond.
+Assigning CIP priorities to double or triple bonds  within R groups is not required: 
+C
+C
+R"
+R'
+R'''
+R (d)
+determination of possible E/Z or cis–trans  stereoisomers of an organic molecule, given its  structural formula
+Addition reactions of alkenes (e)
+the reactivity of alkenes in terms of the relatively  low bond enthalpy of the π-bond (f)
+addition reactions of alkenes with:
+(i)  hydrogen in the presence of a suitable  catalyst, e.g. Ni, to form alkanes (ii) halogens to form dihaloalkanes, including  the use of bromine to detect the presence  of a double C=C bond as a test for  unsaturation in a carbon chain (iii) hydrogen halides to form haloalkanes (iv) steam in the presence of an acid catalyst,  e.g. H3PO4, to form alcohols
+PAG7 (see also 6.3.1 c)
+(g)
+definition and use of the term electrophile (an  electron pair acceptor)
+(h)
+the mechanism of electrophilic addition in  alkenes by heterolytic fission (see also 4.1.1 h–i)
+For the reaction with halogens, either a carbocation  or a halonium ion intermediate is acceptable.
+(i)
+use of Markownikoff’s rule to predict formation  of a major organic product in addition reactions  of H–X to unsymmetrical alkenes, e.g. H–Br to  propene, in terms of the relative stabilities of  carbocation intermediates in the mechanism
+Limited to stabilities of primary, secondary and  tertiary carbocations.
+Explanation for relative stabilities of carbocations  not required. 
+Polymers from alkenes (j)
+addition polymerisation of alkenes and  substituted alkenes, including:
+(i)  the repeat unit of an addition polymer  deduced from a given monomer (ii) identification of the monomer that would  produce a given section of an addition  polymer
+Waste polymers and alternatives (k)
+the benefits for sustainability of processing waste  polymers by:
+(i)  combustion for energy production (ii) use as an organic feedstock for the  production of plastics and other organic  chemicals (iii) removal of toxic waste products, e.g.  removal of HCl formed during disposal by  combustion of halogenated plastics  (e.g. PVC)
+(l)
+the benefits to the environment of development  of biodegradable and photodegradable polymers.
+4.2 Alcohols, haloalkanes and analysis
+This section introduces two further functional  groups: alcohols and haloalkanes, and considers the  importance of polarity and bond enthalpy to organic  reactions. 
+Throughout this section, there are many opportunities  for developing organic practical skills, including  preparation and purification of organic liquids.
+Finally, the important techniques of infrared  spectroscopy and mass spectrometry are used to  illustrate instrumental analysis as a valuable tool for  identifying organic compounds.
+4.2.1 Alcohols
+Properties of alcohols (a)
+(i)  the polarity of alcohols and an explanation,  in terms of hydrogen bonding, of the water  solubility and the relatively low volatility of  alcohols compared with alkanes (see also 
+2.2.2 l and 4.1.2 c)
+(ii) classification of alcohols into primary,  secondary and tertiary alcohols
+Reactions of alcohols (b)
+combustion of alcohols
+2 (c)
+oxidation of alcohols by an oxidising agent, e.g. 
+Cr2O7
+2–/H+ (i.e. K2Cr2O7/H2SO4), including:
+(i)  the oxidation of primary alcohols to form  aldehydes and carboxylic acids; the control  of the oxidation product using different  reaction conditions (ii) the oxidation of secondary alcohols to form  ketones (iii) the resistance to oxidation of tertiary  alcohols 
+Equations should use [O] to represent the oxidising  agent.
+PAG7 (see also 6.3.1 c)
+(d)
+elimination of H2O from alcohols in the presence  of an acid catalyst (e.g. H3PO4 or H2SO4) and heat  to form alkenes
+Mechanism not required.
+(e)
+substitution with halide ions in the presence of  acid (e.g. NaBr/H2SO4) to form haloalkanes.
+Mechanism not required.
+4.2.2 Haloalkanes
+Substitution reactions of haloalkanes (a)
+hydrolysis of haloalkanes in a substitution  reaction:
+(i)  by aqueous alkali (ii) by water in the presence of AgNO3 and  ethanol to compare experimentally the  rates of hydrolysis of different carbon– halogen bonds
+PAG7 (see also 6.3.1 c)
+(b)
+definition and use of the term nucleophile (an  electron pair donor)
+(c)
+the mechanism of nucleophilic substitution in the  hydrolysis of primary haloalkanes with aqueous  alkali (see also 4.1.1 h–i)
+(d)
+explanation of the trend in the rates of hydrolysis  of primary haloalkanes in terms of the bond  enthalpies of carbon–halogen bonds (C–F, C–Cl, 
+C–Br and C–I)
+Environmental concerns from use of organohalogen compounds (e)
+production of halogen radicals by the action  of ultraviolet (UV) radiation on CFCs in the  upper atmosphere and the resulting catalysed  breakdown of the Earth’s protective ozone layer,  including equations to represent:
+(i)  the production of halogen radicals (ii) the catalysed breakdown of ozone by Cl •  and other radicals e.g. •NO.
+Simple equations of the breakdown process are  required, e.g.
+CF2Cl 2 → CF2Cl • + •Cl 
+•Cl + O3 → •Cl O + O2
+•Cl O + O → •Cl + O2
+Learners could be expected to construct similar  equations for other stated radicals.
+4.2.3 Organic synthesis
+Practical skills (a)
+the techniques and procedures for:
+(i)  use of Quickfit apparatus including for  distillation and heating under reflux (ii) preparation and purification of an organic  liquid including:
+• 
+use of a separating funnel to remove an  organic layer from an aqueous layer
+• 
+drying with an anhydrous salt (e.g. 
+MgSO4, CaCl 2)
+•  redistillation
+PAG5
+Synthetic routes (b)
+for an organic molecule containing several  functional groups:
+(i)  identification of individual functional groups (ii) prediction of properties and reactions
+Learners will be expected to identify the functional  groups encountered in Module 4.
+(c)
+two-stage synthetic routes for preparing organic  compounds.
+Learners will be expected to be able to devise two- stage synthetic routes by applying transformations  between all functional groups encountered up to  this point of the specification. 
+Extra information may be provided on exam papers  to extend the learner’s toolkit of organic reactions.
+4.2.4 Analytical techniques
+Infrared spectroscopy (a)
+infrared (IR) radiation causes covalent bonds to  vibrate more and absorb energy (b)
+absorption of infrared radiation by atmospheric  gases containing C=O, O–H and C–H bonds  (e.g. CO2, H2O and CH4), the suspected link to  global warming and resulting changes to energy  usage
+(c)
+use of an infrared spectrum of an organic  compound to identify:
+(i)  an alcohol from an absorption peak of the 
+O–H bond (ii) an aldehyde or ketone from an absorption  peak of the C=O bond (iii) a carboxylic acid from an absorption peak of  the C=O bond and a broad absorption peak  of the O–H bond
+In examinations, infrared absorption data will be  provided on the Data Sheet.
+Learners should be aware that most organic  compounds produce a peak at approximately 
+3000 cm–1 due to absorption by C–H bonds.
+(d)
+interpretations and predictions of an infrared  spectrum of familiar or unfamiliar substances  using supplied data
+Restricted to functional groups studied in this  specification (see also 6.3.2 e).
+(e)
+use of infrared spectroscopy to monitor gases  causing air pollution (e.g. CO and NO from car  emissions) and in modern breathalysers to  measure ethanol in the breath
+Mass spectrometry (f)
+use of a mass spectrum of an organic compound  to identify the molecular ion peak and hence to  determine molecular mass
+Limited to ions with single charges.
+Learners will not be expected to interpret mass  spectra of organic halogen compounds. 
+Limited to organic compounds encountered in this  specification (see also 6.3.2 e).
+Learners should be aware that mass spectra may  contain a small M+1 peak from the small proportion  of carbon-13.
+2 (g)
+analysis of fragmentation peaks in a mass  spectrum to identify parts of structures.
+Learners should be able to suggest the structures of  fragment ions.
+Combined techniques (h)
+deduction of the structures of organic  compounds from different analytical data  including:
+(i)  elemental analysis (see also 2.1.3c)
+(ii) mass spectra (iii) IR spectra.
+Limited to functional groups encountered in this  specification.
+Learners will not be expected to interpret mass  spectra of organic halogen compounds.
+Module 5: Physical chemistry and transition elements
+The content within this module assumes knowledge  and understanding of the chemical concepts developed  in Module 2: Foundations in chemistry and Module 3: 
+Periodic table and energy.
+This module extends the study of energy, reaction  rates and equilibria, and the periodic table.
+The main areas of physical chemistry studied include:
+ • rate equations, orders of reaction, the rate- determining step
+ • equilibrium constants, Kc and Kp
+ • acid–base equilibria including pH, Ka and buffer  solutions
+ • lattice enthalpy and Born–Haber cycles
+ • entropy and free energy
+ • electrochemical cells.
+The main areas of inorganic chemistry studied include:
+ • redox chemistry
+ • transition elements.
+Synoptic assessment
+This module provides a context for synoptic  assessment and the subject content links strongly with  the content encountered in Module 2: Foundations in  chemistry and Module 3: Periodic table and energy.
+ •
+Atoms, moles and stoichiometry
+ •
+Acid and redox reactions
+ •
+Bonding and structure
+ •
+Periodicity, Group 2 and the halogens
+ •
+Enthalpy changes
+ •
+Reaction rates
+ •
+Chemical equilibrium
+Knowledge and understanding of Module 2 and 
+Module 3 will be assumed and examination questions  will be set that link their content with this module and  other areas of chemistry. 
+5.1 Rates, equilibrium and pH
+The largely qualitative treatment of reaction rates  and equilibria encountered in Module 3 is developed  within a quantitative and graphical context. 
+This section also allows learners to develop practical  quantitative techniques involved in the determination  of reaction rates and pH. 
+There are many opportunities for developing  mathematical skills, including use of logarithms and  exponents, when studying the content of this section  and when carrying out quantitative practical work.
+5.1.1 How fast?
+Orders, rate equations and rate constants (a)
+explanation and use of the terms: rate of  reaction, order, overall order, rate constant, half- life, rate-determining step (b)
+deduction of:
+(i)  orders from experimental data (ii) a rate equation from orders of the form:  rate = k[A]m[B]n, where m and n are 0, 1 or 2
+Learners are expected to interpret initial rates data  to determine orders with respect to reactants.
+Integrated forms of rate equations are not required.
+PAG10
+(c)
+calculation of the rate constant, k, and related  quantities, from a rate equation including  determination of units
+Rate graphs and orders (d)
+from a concentration–time graph:  (i)  deduction of the order (0 or 1) with respect  to a reactant from the shape of the graph (ii) calculation of reaction rates from the  measurement of gradients (see also 3.2.2 b)
+Concentration–time graphs can be plotted from  continuous measurements taken during the course  of a reaction (continuous monitoring).
+(e)
+from a concentration–time graph of a first order  reaction, measurement of constant half-life, t1/2
+Learners should be aware of the constancy of half- life for a first order reaction.
+(f)
+for a first order reaction, determination of the  rate constant, k, from the constant half-life, t1/2,  using the relationship: k = ln 2/t1/2
+Learners will not be required to derive this equation  from the exponential relationship between  concentration and time, [A] = [A0]e–kt.
+(g)
+from a rate–concentration graph:
+(i)  deduction of the order (0, 1 or 2) with  respect to a reactant from the shape of the  graph (ii) determination of rate constant for a first  order reaction from the gradient
+Rate–concentration data can be obtained from initial  rates investigations of separate experiments using  different concentrations of one of the reactants. 
+Clock reactions are an approximation of this method  where the time measured is such that the reaction  has not proceeded too far.
+2 (h)
+the techniques and procedures used to  investigate reaction rates by the initial rates  method and by continuous monitoring, including  use of colorimetry (see also 3.2.2 e)
+PAG9,10
+Rate-determining step (i)
+for a multi-step reaction, prediction of, (i)  a rate equation that is consistent with the  rate-determining step (ii) possible steps in a reaction mechanism  from the rate equation and the balanced  equation for the overall reaction
+Effect of temperature on rate constants (j)
+a qualitative explanation of the effect of  temperature change on the rate of a reaction and  hence the rate constant (see 3.2.2 f–g)
+(k)
+the Arrhenius equation:
+(i)  the exponential relationship between the  rate constant, k and temperature, T given by  the Arrhenius equation, k = Ae–Ea/RT  (ii) determination of Ea and A graphically  using: ln k = –Ea/RT + ln A derived from the 
+Arrhenius equation.
+, 
+Ea = activation energy,
+A = pre-exponential factor,
+R = gas constant (provided on the Data Sheet)
+Explanation of A is not required.
+Equations provided on the Data Sheet.
+5.1.2 How far?
+Equilibrium (a)
+use of the terms mole fraction and partial  pressure
+See also 3.2.3 Chemical Equilibrium.
+(b)
+calculation of quantities present at equilibrium,  given appropriate data
+(c)
+the techniques and procedures used to  determine quantities present at equilibrium
+Not for Kp.
+(d)
+expressions for Kc and Kp for homogeneous and  heterogeneous equilibria (see also 3.2.3 f)
+Note: liquid and solid concentrations are constant  and are omitted in heterogeneous Kc and Kp  expressions.
+(e)
+calculations of Kc and Kp, or related quantities,  including determination of units (see also 3.2.3 f)
+Learners will not be required to solve quadratic  equations.
+(f)
+(i)  the qualitative effect on equilibrium  constants of changing temperature for  exothermic and endothermic reactions (ii) the constancy of equilibrium constants with  changes in concentration, pressure or in the  presence of a catalyst
+(g)
+explanation of how an equilibrium constant  controls the position of equilibrium on changing  concentration, pressure and temperature
+(h)
+application of the above principles in 5.1.2 How  far? for Kc, Kp to other equilibrium constants,  where appropriate (see also 5.1.3 c etc.).
+5.1.3 Acids, bases and buffers
+Brønsted–Lowry acids and bases (a)
+(i)  a Brønsted–Lowry acid as a species that  donates a proton and a Brønsted–Lowry  base as a species that accepts a proton  (see also 2.1.4 Acids)
+(ii) use of the term conjugate acid–base pairs (iii) monobasic, dibasic and tribasic acids
+Learners should be able to identify acid–base pairs  in equations for acid–base equilibria.
+(b)
+the role of H+ in the reactions of acids with  metals and bases (including carbonates, metal  oxides and alkalis), using ionic equations  (see also 2.1.4 c, 2.1.5 e)
+(c)
+(i)  the acid dissociation constant, Ka, for the  extent of acid dissociation (see also 2.1.4 b)
+(ii) the relationship between Ka and pKa
+pH and [H+(aq)] (d)
+use of the expression for pH as:
+pH = –log[H+]
+[H+] = 10–pH
+(e)
+use of the expression for the ionic product of  water, Kw
+(f)
+calculations of pH, or related quantities, for:
+(i)  strong monobasic acids (ii) strong bases, using Kw
+(g)
+calculations of pH, Ka or related quantities, for a  weak monobasic acid using approximations
+Approximations for weak acid calculations: 
+[HA]equilibrium ~ [HA]undissociated i.e. [HA] >> [H+]
+[H+] equilibrium ~ [A–] equilibrium i.e. negligible dissociation of H2O.
+Learners will not be required to solve quadratic  equations.
+2 (h)
+limitations of using approximations to Ka related  calculations for ‘stronger’ weak acids
+Including reasons why 
+[HA]equilibrium ~ [HA]undissociated may no longer be  valid.
+Buffers: action, uses and calculations (i)
+a buffer solution as a system that minimises pH  changes on addition of small amounts of an acid  or a base (j)
+formation of a buffer solution from:
+(i)  a weak acid and a salt of the weak acid,  e.g. CH3COOH/CH3COONa (ii) excess of a weak acid and a strong alkali,  e.g. excess CH3COOH/NaOH (k)
+explanation of the role of the conjugate  acid–base pair in an acid buffer solution,  e.g. CH3COOH/CH3COO–, in the control of pH (l)
+calculation of the pH of a buffer solution, from  the Ka value of a weak acid and the equilibrium  concentrations of the conjugate acid–base pair;  calculations of related quantities
+(m)
+explanation of the control of blood pH by the  carbonic acid–hydrogencarbonate buffer system
+The H2CO3/HCO3
+– buffer is present in blood plasma,  maintaining a pH between 7.35 and 7.45.
+Neutralisation (n)
+pH titration curves for combinations of strong  and weak acids with strong and weak bases,  including:
+(i)  sketch and interpretation of their shapes (ii) explanation of the choice of suitable  indicators, given the pH range of the  indicator (iii) explanation of indicator colour changes in  terms of equilibrium shift between the HA  and A– forms of the indicator
+No indicator is suitable for a weak acid/weak base  titration.
+The indicator should be considered as a weak acid, 
+HA.
+(o)
+the techniques and procedures used when  measuring pH with a pH meter.
+PAG11
+5.2 Energy
+Born–Haber cycles are used as a theoretical model  to illustrate the energy changes associated with ionic  bonding. 
+Entropy and free energy are then introduced as  concepts used to predict quantitatively the feasibility  of chemical change.
+Redox chemistry permeates chemistry and the  introductory work in Module 2 is developed further  within this section, including use of volumetric  analysis for redox titrations and an introduction of  electrochemistry in the context of electrode potentials.
+5.2.1 Lattice enthalpy
+Lattice enthalpy (a)
+explanation of the term lattice enthalpy  (formation of 1 mol of ionic lattice from gaseous  ions, ∆LEH) and use as a measure of the strength  of ionic bonding in a giant ionic lattice  (see also 2.2.2 b–c)
+Definition required.
+Born–Haber and related enthalpy cycles (b)
+use of the lattice enthalpy of a simple ionic solid  (e.g. NaCl, MgCl 2) and relevant energy terms for:
+(i)  the construction of Born–Haber cycles (ii) related calculations
+Relevant energy terms: enthalpy change of  formation, ionisation energy, enthalpy change of  atomisation and electron affinity.
+Definition required for first ionisation energy  (see also 3.1.1 c) and enthalpy change of formation  (see also 3.2.1 d) only.
+(c)
+explanation and use of the terms:
+(i)  enthalpy change of solution (dissolving of 1  mol of solute, ∆solH)
+(ii) enthalpy change of hydration (dissolving of 
+1 mol of gaseous ions in water, ∆hydH)
+Definitions required.
+Details of infinite dilution not required.
+(d)
+use of the enthalpy change of solution of a  simple ionic solid (e.g. NaCl, MgCl 2) and relevant  energy terms (enthalpy change of hydration and  lattice enthalpy) for:
+(i)  the construction of enthalpy cycles (ii) related calculations
+2 (e)
+qualitative explanation of the effect of ionic  charge and ionic radius on the exothermic value  of a lattice enthalpy and enthalpy change of  hydration.
+5.2.2 Enthalpy and entropy
+Entropy (a)
+explanation that entropy is a measure of the  dispersal of energy in a system which is greater,  the more disordered a system
+(b)
+explanation of the difference in magnitude of the  entropy of a system:
+(i)  of solids, liquids and gases (ii) for a reaction in which there is a change in  the number of gaseous molecules (c)
+calculation of the entropy change of a system, 
+∆S, and related quantities for a reaction given the  entropies of the reactants and products
+Free energy (d)
+explanation that the feasibility of a process  depends upon the entropy change and  temperature in the system, T∆S, and the  enthalpy change of the system, ∆H
+(e)
+explanation, and related calculations, of the free  energy change, ∆G, as: ∆G = ∆H – T∆S (the Gibbs’  equation) and that a process is feasible when ∆G  has a negative value
+the limitations of predictions made by ∆G about  feasibility, in terms of kinetics.
+5.2.3 Redox and electrode potentials
+Redox (a)
+explanation and use of the terms oxidising agent  and reducing agent (see also 2.1.5 Redox)
+(b)
+construction of redox equations using half- equations and oxidation numbers
+(c)
+interpretation and prediction of reactions  involving electron transfer
+Redox titrations (d)
+the techniques and procedures used when  carrying out redox titrations including those  involving Fe2+/MnO4
+– and I2/S2O3
+2−  (see also 2.1.5 e–f)
+(e)
+structured and non-structured titration  calculations, based on experimental results of  redox titrations involving:
+(i) 
+Fe2+/MnO4
+– and I2/S2O3
+2− (ii) non-familiar redox systems
+Non-structured titration calculations could be  examined in the context of both acid–base and  redox titrations (see also 2.1.4 d–e).
+Electrode potentials  (f)
+use of the term standard electrode (redox)  potential, E o, including its measurement using a  hydrogen electrode
+E o data will be provided on examination papers.
+(g)
+the techniques and procedures used for the  measurement of cell potentials of:
+(i)  metals or non-metals in contact with their  ions in aqueous solution (ii) ions of the same element in different  oxidation states in contact with a Pt  electrode
+For measurement of standard cell potentials, ions  of the same element can have concentrations of 
+1 mol dm–3 or be equimolar.
+PAG8
+(h)
+calculation of a standard cell potential by  combining two standard electrode potentials (i)
+prediction of the feasibility of a reaction using  standard cell potentials and the limitations  of such predictions in terms of kinetics and  concentration
+Storage and fuel cells (j)
+application of principles of electrode potentials  to modern storage cells
+Details of storage cells and required equations will  be provided. Relevant electrode potentials and  other data will be supplied.
+(k)
+explanation that a fuel cell uses the energy from  the reaction of a fuel with oxygen to create a  voltage and the changes that take place at each  electrode.
+Recall of fuel cells and equations will not be  required. Relevant electrode potentials and other  data will be supplied.
+5.3 Transition elements
+This section provides learners with a deeper  knowledge and understanding of the periodic table  within the context of the transition elements. 
+This section includes the role of ligands in complex  ions, stereochemistry, precipitation, ligand substitution  and redox reactions. The colour changes and  observations in these reactions increase the toolkit  of qualitative inorganic tests for identifying unknown  ionic compounds.
+5.3.1 Transition elements
+Properties (a)
+the electron configuration of atoms and ions of  the d-block elements of Period 4 (Sc–Zn), given  the atomic number and charge (see also 2.2.1 d)
+Learners should use sub-shell notation e.g. for Fe: 
+1s22s22p63s23p63d64s2.
+(b)
+the elements Ti–Cu as transition elements i.e.  d-block elements that have an ion with an  incomplete d-sub-shell (c)
+illustration, using at least two transition  elements, of:
+(i)  the existence of more than one oxidation  state for each element in its compounds  (see also 5.3.1 k)
+(ii) the formation of coloured ions (see also 
+5.3.1 h, j–k)
+(iii) the catalytic behaviour of the elements and  their compounds and their importance in  the manufacture of chemicals by industry  (see 3.2.2 d)
+No detail of how colour arises required.
+Practical examples of catalytic behaviour include: 
+Cu2+ for reaction of Zn with acids;
+MnO2 for decomposition of H2O2. 
+No detail of catalytic processes required.
+Ligands and complex ions (d)
+explanation and use of the term ligand in terms  of coordinate (dative covalent) bonding to a  metal ion or metal, including bidentate ligands
+Examples should include:
+monodentate: H2O, Cl  – and NH3 bidentate: NH2CH2CH2NH2 (‘en’).
+In exams, other ligands could be introduced.
+(e)
+use of the terms complex ion and coordination  number and examples of complexes with:
+(i)  six-fold coordination with an octahedral  shape (ii) four-fold coordination with either a planar  or tetrahedral shape (see also 2.2.2 g–h)
+Examples:
+Octahedral: many hexaaqua complexes, e.g. 
+[Cu(H2O)6]2+, [Fe(H2O)6]3+
+Tetrahedral: many tetrachloro complexes, e.g. 
+CuCl 4
+2– and CoCl 4
+2–
+Square planar: complexes of Pt, e.g. platin: 
+Pt(NH3)2Cl 2 (see also 5.3.1 g).
+(f)
+types of stereoisomerism shown by complexes,  including those associated with bidentate and  multidentate ligands:
+(i)  cis–trans isomerism e.g. Pt(NH3)2Cl 2  (see also 4.1.3 c–d)
+(ii) optical isomerism e.g. 
+[Ni(NH2CH2CH2NH2)3]2+ (see also 6.2.2 c)
+Learners should be able to draw 3-D diagrams to  illustrate stereoisomerism.
+use of cis-platin as an anti-cancer drug and its  action by binding to DNA preventing cell division
+Ligand substitution (h)
+ligand substitution reactions and the  accompanying colour changes in the formation  of:
+(i) 
+[Cu(NH3)4(H2O)2]2+ and [CuCl 4]2– from 
+[Cu(H2O)6]2+ (ii) [Cr(NH3)6]3+ from [Cr(H2O)6]3+  (see also 5.3.1 j)
+Complexed formulae should be used in ligand  substitution equations.
+(i)
+explanation of the biochemical importance of  iron in haemoglobin, including ligand substitution  involving O2 and CO
+Precipitation reactions (j)
+reactions, including ionic equations, and the  accompanying colour changes of aqueous Cu2+, 
+Fe2+, Fe3+, Mn2+ and Cr3+ with aqueous sodium  hydroxide and aqueous ammonia, including:
+(i)  precipitation reactions (ii) complex formation with excess aqueous  sodium hydroxide and aqueous ammonia
+For precipitation, non-complexed formulae or  complexed formulae, are acceptable e.g. Cu2+(aq) or 
+[Cu(H2O)6]2+; Cu(OH)2(s) or Cu(OH)2(H2O)4.
+With excess NaOH, only Cr(OH)3 reacts further  forming [Cr(OH)6]3–.
+With excess NH3, only Cr(OH)3 and Cu(OH)2 react  forming [Cr(NH3)6]3+ and [Cu(NH3)4(H2O)2]2+  respectively (see also 5.3.1 h). 
+Redox reactions (k)
+redox reactions and accompanying colour  changes for:
+(i)  interconversions between Fe2+ and Fe3+ (ii) interconversions between Cr3+ and Cr2O7
+2– (iii) reduction of Cu2+ to Cu+ and  disproportionation of Cu+ to Cu2+ and Cu
+Fe2+ can be oxidised with H+/MnO4
+– and Fe3+  reduced with I–, Cr3+ can be oxidised with H2O2/
+OH– and Cr2O7
+2– reduced with Zn/H+, Cu2+ can be  reduced with I–. In aqueous conditions, Cu+ readily  disproportionates. 
+Learners will not be required to recall equations  but may be required to construct and interpret  redox equations using relevant half-equations and  oxidation numbers (see 5.2.3 b–c).
+(l)
+interpretation and prediction of unfamiliar  reactions including ligand substitution,  precipitation, redox.
+5.3.2 Qualitative analysis
+Tests for ions (a)
+qualitative analysis of ions on a test-tube scale:
+processes and techniques needed to identify the  following ions in an unknown compound:
+(i)  anions: CO3
+2–, Cl  –, Br–, I–, SO4
+2–  (see 3.1.4 a)
+(ii) cations: NH4
++; Cu2+, Fe2+, Fe3+, Mn2+, Cr3+  (see 3.1.4 a, 5.3.1 j).
+PAG4
+Module 6: Organic chemistry and analysis
+The content within this module assumes knowledge  and understanding of the chemical concepts developed  in Module 2: Foundations in chemistry and Module 4: 
+Core organic chemistry.
+This module introduces several new functional groups  and emphasises the importance of organic synthesis. 
+This module also adds NMR spectroscopy to the  instrumentation techniques used in organic and  forensic analysis.
+The main areas of organic chemistry studied include:
+ • aromatic compounds
+ • carboxylic acids and esters
+ • organic nitrogen compounds: amines and amino  acids
+ • polymerisation: addition polymers and  condensation polymers
+ • synthetic organic chemistry and further  development of practical skills
+ • the importance of modern analytical techniques  in organic analysis. 
+Synoptic assessment
+This module provides a context for synoptic  assessment and the subject content links strongly with  the content encountered in Module 2: Foundations in  chemistry and Module 4: Core organic chemistry.
+ •
+Atoms, moles and stoichiometry
+ •
+Acid and redox reactions
+ •
+Bonding and structure
+ •
+Organic nomenclature and structures
+ •
+Hydrocarbons
+ •
+Alcohols and haloalkanes
+ •
+Synthesis and analysis
+Knowledge and understanding of Module 2 and 
+Module 4 will be assumed and examination questions  will be set that link their content with this module and  other areas of chemistry. 
+6.1 Aromatic compounds, carbonyls and acids
+This section extends the range of functional groups  encountered in Module 4.
+Aromatic compounds are first introduced, including  the central role of delocalisation within the chemistry  of arenes and phenols. Directing groups are also  introduced, including their importance to organic  synthesis. 
+The important carbonyl compounds, aldehydes and  ketones, are then studied.
+Finally, carboxylic acids and their related functional  groups, acyl chlorides and esters, are studied. The  importance of acyl chlorides in organic synthesis is  emphasised.
+6.1.1 Aromatic compounds
+Benzene and aromatic compounds (a)
+the comparison of the Kekulé model of benzene  with the subsequent delocalised models for  benzene in terms of p-orbital overlap forming a  delocalised π-system
+Learners may represent the structure of benzene in  equations and mechanisms as:
+or
+(b)
+the experimental evidence for a delocalised,  rather than Kekulé, model for benzene in  terms of bond lengths, enthalpy change of  hydrogenation and resistance to reaction  (see also 6.1.1 f)
+(c)
+use of IUPAC rules of nomenclature for  systematically naming substituted aromatic  compounds
+Use of locant numbers to identify positions of  substitution e.g. 2,4-dinitromethylbenzene.
+Electrophilic substitution (d)
+the electrophilic substitution of aromatic  compounds with:
+(i)  concentrated nitric acid in the presence of  concentrated sulfuric acid (ii) a halogen in the presence of a halogen  carrier  (iii) a haloalkane or acyl chloride in the  presence of a halogen carrier (Friedel–Crafts  reaction) and its importance to synthesis by  formation of a C–C bond to an aromatic ring  (see also 6.2.4 d)
+Halogen carriers include iron, iron halides and  aluminium halides.
+(e)
+the mechanism of electrophilic substitution in  arenes for nitration and halogenation  (see also 4.1.1 h–i)
+For nitration mechanism, learners should include  equations for formation of NO2
++.
+Halogen carriers include iron, iron halides and  aluminium halides.
+For the halogenation mechanism, the electrophile  can be assumed to be X+.
+2 (f)
+the explanation of the relative resistance to  bromination of benzene, compared with alkenes,  in terms of the delocalised electron density  of the π-system in benzene compared with  the localised electron density of the π-bond in  alkenes (see also 4.1.3 a, 6.1.1 a)
+(g)
+the interpretation of unfamiliar electrophilic  substitution reactions of aromatic compounds,  including prediction of mechanisms
+Extra information may be provided on exam papers.
+Phenols (h)
+the weak acidity of phenols shown by the  neutralisation reaction with NaOH but absence of  reaction with carbonates (see also 5.1.3 b)
+PAG7 (see also 6.3.1 c)
+(i)
+the electrophilic substitution reactions of phenol:  (i)  with bromine to form 2,4,6-tribromophenol (ii) with dilute nitric acid to form a mixture of 
+2-nitrophenol and 4-nitrophenol
+Note that nitration with phenol does not  require concentrated HNO3 or the presence of a  concentrated H2SO4 catalyst.
+(j)
+the relative ease of electrophilic substitution  of phenol compared with benzene, in terms of  electron pair donation to the π-system from an  oxygen p-orbital in phenol (see also 4.1.3 a)
+Illustrated by reactions with bromine and with nitric  acid. 
+Explanation is only in terms of susceptibility of  ring to 'attack' and not in terms of stability of  intermediate. 
+(k)
+the 2- and 4-directing effect of electron- donating groups (OH, NH2) and the 3-directing  effect of electron-withdrawing groups (NO2) in  electrophilic substitution of aromatic compounds
+Learners will not be expected to know further  electron-donating or electron-withdrawing  groups; relevant additional data will be supplied in  examinations. 
+(l)
+the prediction of substitution products of  aromatic compounds by directing effects and the  importance to organic synthesis (see also 6.2.5 
+Organic Synthesis).
+6.1.2 Carbonyl compounds
+Reactions of carbonyl compounds (a)
+oxidation of aldehydes using Cr2O7
+2–/H+  (i.e. K2Cr2O7/H2SO4) to form carboxylic acids
+In equations for organic redox reactions, [O] and [H]  should be used.
+PAG7 (see also 6.3.1 c)
+2 (b)
+nucleophilic addition reactions of carbonyl  compounds with:
+(i) 
+NaBH4 to form alcohols (ii) HCN [i.e. NaCN(aq)/H+(aq)], to form  hydroxynitriles (see also 6.2.4 b)
+(c)
+the mechanism for nucleophilic addition  reactions of aldehydes and ketones with NaBH4  and HCN
+For NaBH4, the nucleophile can be considered  as being the hydride ion, H–, with subsequent  protonation of the organic intermediate from H2O.
+For HCN, initial nucleophilic attack is from CN– ions;  subsequent protonation stage can be shown using 
+H2O or H+.
+Characteristic tests for carbonyl compounds  (d)
+use of 2,4-dinitrophenylhydrazine to:
+(i)  detect the presence of a carbonyl group in  an organic compound (ii) identify a carbonyl compound from the  melting point of the derivative
+The equation for this reaction is not required. 
+Structure of derivative not required.
+PAG7 (see also 6.3.1 c)
+(e)
+use of Tollens’ reagent (ammoniacal silver  nitrate) to:
+(i)  detect the presence of an aldehyde group (ii) distinguish between aldehydes and ketones,  explained in terms of the oxidation of  aldehydes to carboxylic acids with reduction  of silver ions to silver.
+In equations involving Tollens’ reagent, [O] is  acceptable.
+PAG7 (see also 6.3.1 c)
+6.1.3 Carboxylic acids and esters
+Properties of carboxylic acids (a)
+explanation of the water solubility of carboxylic  acids in terms of hydrogen bonding (b)
+reactions in aqueous conditions of carboxylic  acids with metals and bases (including  carbonates, metal oxides and alkalis)
+Comparison of acidity of different carboxylic acids  not required.
+PAG7 (see 6.3.1 c)
+Esters (c)
+esterification of:  (i)  carboxylic acids with alcohols in the  presence of an acid catalyst (e.g.  concentrated H2SO4)
+(ii) acid anhydrides with alcohols (d)
+hydrolysis of esters:
+(i)  in hot aqueous acid to form carboxylic acids  and alcohols (ii) in hot aqueous alkali to form carboxylate  salts and alcohols
+Acyl chlorides (e)
+the formation of acyl chlorides from carboxylic  acids using SOCl  2 (f)
+use of acyl chlorides in synthesis in formation  of esters, carboxylic acids and primary and  secondary amides.
+Including esterification of phenol, which is not  readily esterified by carboxylic acids.
+6.2 Nitrogen compounds, polymers and synthesis
+This section focuses on organic nitrogen compounds,  including amines, amides and amino acids. Chirality  and optical isomerism is also introduced.
+Condensation polymerisation is also introduced and  compared with addition polymerisation.
+The importance of carbon–carbon bond formation in  organic synthesis is stressed. Learners are also able  to consider multi-stage synthetic routes towards an  organic product.
+This module allows learners many opportunities to  further develop their organic practical skills, especially  in preparing and purifying organic solids, including  recrystallisation and determination of melting points. 
+6.2.1 Amines
+Basicity and preparation of amines (a)
+the basicity of amines in terms of proton  acceptance by the nitrogen lone pair and the  reactions of amines with dilute acids, e.g. 
+HCl (aq), to form salts
+Comparison of basicity of different amines not  required.
+Restricted to inorganic acids.
+2 (b)
+the preparation of:
+(i)  aliphatic amines by substitution of  haloalkanes with excess ethanolic ammonia  and amines (ii) aromatic amines by reduction of nitroarenes  using tin and concentrated hydrochloric  acid.
+Including formation of primary amines from  ammonia and secondary/tertiary amines from  amines.
+See also reduction of nitriles (see 6.2.4 c).
+6.2.2 Amino acids, amides and chirality
+Reactions of amino acids (a)
+the general formula for an α-amino acid as 
+RCH(NH2)COOH and the following reactions of  amino acids:
+(i)  reaction of the carboxylic acid group with  alkalis and in the formation of esters (see  also 6.1.3 c)
+(ii) reaction of the amine group with acids
+Amides (b)
+structures of primary and secondary amides  (see also 6.1.3 f, 6.2.3 a–b)
+Chirality (c)
+optical isomerism (an example of  stereoisomerism, in terms of non- superimposable mirror images about a chiral  centre) (see also 4.1.3 c–d)
+Learners should be able to draw 3-D diagrams to  illustrate stereoisomerism.
+identification of chiral centres in a molecule of  any organic compound.
+6.2.3 Polyesters and polyamides
+Condensation polymers (a)
+condensation polymerisation to form:
+(i)  polyesters (ii) polyamides
+Formation from carboxylic acids/dicarboxylic acids  (or respective acyl chlorides) and from alcohols/diols  or amines/diamines.
+Learners will not be expected to recall the structures  of synthetic polyesters and polyamides or their  monomers.
+(b)
+the acid and base hydrolysis of:
+(i)  the ester groups in polyesters (ii) the amide groups in polyamides (c)
+prediction from addition and condensation  polymerisation of:
+(i)  the repeat unit from a given monomer(s)
+(ii) the monomer(s) required for a given section  of a polymer molecule (iii) the type of polymerisation.
+See also 4.1.3 j.
+6.2.4 Carbon–carbon bond formation
+Extending carbon chain length (a)
+the use of C–C bond formation in synthesis to  increase the length of a carbon chain  (see also 6.1.1 d, 6.1.2 b)
+(b)
+formation of C C
+N
+– / by reaction of:
+(i)  haloalkanes with CN– and ethanol, including  nucleophilic substitution mechanism  (see also 4.2.2 c)
+(ii) carbonyl compounds with HCN, including  nucleophilic addition mechanism  (see also 6.1.2 b–c)
+(c)
+reaction of nitriles from (b):
+(i)  by reduction (e.g. with H2/Ni) to form  amines (ii) by acid hydrolysis to form carboxylic acids
+2 (d)
+formation of a substituted aromatic C–C by  alkylation (using a haloalkane) and acylation  (using an acyl chloride) in the presence of a  halogen carrier (Friedel–Crafts reaction)  (see also 6.1.1 d).
+6.2.5 Organic synthesis
+Practical skills (a)
+the techniques and procedures used for the  preparation and purification of organic solids  involving use of a range of techniques  (see also 4.2.3 a) including:
+(i)  organic preparation 
+•  use of Quickfit apparatus
+•  distillation and heating under reflux (ii) purification of an organic solid
+•  filtration under reduced pressure
+•  recrystallisation
+•  measurement of melting points
+PAG6
+Synthetic routes (b)
+for an organic molecule containing several  functional groups:
+(i)  identification of individual functional groups (ii) prediction of properties and reactions
+Learners will be expected to identify functional  groups encountered in Module 6 (see also 4.2.3 b).
+(c)
+multi-stage synthetic routes for preparing organic  compounds.
+Learners will be expected to be able to devise multi- stage synthetic routes by applying transformations  between all functional groups studied throughout  the specification. 
+Extra information may be provided on exam papers  to extend the learner’s toolkit of organic reactions. 
+6.3 Analysis
+This section develops and complements the  spectroscopic areas of organic chemistry previously  encountered (see Module 4: Core organic chemistry; 
+4.2.4 Analytical techniques). 
+This section demonstrates how analytical techniques  introduced in Module 4 (infrared spectroscopy, mass  spectrometry and elemental analysis) may be used  in combination with NMR spectroscopy to provide  evidence of structural features in molecules. 
+The instrumentation methods of analysis studied  during the A level course provide learners with an  important base of knowledge, understanding and  awareness for further study in Higher Education and in  many areas of employment in the broad scientific field. 
+This section also looks at how unknown organic  functional groups can be analysed and identified using  simple test-tube tests. 
+6.3.1 Chromatography and qualitative analysis
+Types of chromatography (a)
+interpretation of one-way TLC chromatograms in  terms of Rf values
+PAG6
+(b)
+interpretation of gas chromatograms in terms of:  (i)  retention times  (ii) the amounts and proportions of the  components in a mixture.
+To include creation and use of external calibration  curves to confirm concentrations of components. 
+Peak integration values will be supplied.
+Tests for organic functional groups (c)
+qualitative analysis of organic functional groups  on a test-tube scale;
+processes and techniques needed to identify  the following functional groups in an unknown  compound:
+(i)  alkenes by reaction with bromine  (see also 4.1.3 f)
+(ii) haloalkanes by reaction with aqueous silver  nitrate in ethanol (see also 4.2.2 a)
+(iii) phenols by weak acidity but no reaction  with CO3
+2– (see also 6.1.1 h)
+(iv) carbonyl compounds by reaction with 2,4-
+DNP (see also 6.1.2 d)
+(v) aldehydes by reaction with Tollens’ reagent  (see also 6.1.2 e)
+PAG7
+2 (vi) primary and secondary alcohols and  aldehydes by reaction with acidified  dichromate (see also 4.2.1 c, 6.1.2a)
+(vii) carboxylic acids by reaction with CO3
+2–  (see also 6.1.3 b).
+6.3.2 Spectroscopy
+NMR Spectroscopy (a)
+analysis of a carbon-13 NMR spectrum of an  organic molecule to make predictions about:
+(i)  the number of carbon environments in the  molecule (ii) the different types of carbon environment  present, from chemical shift values (iii) possible structures for the molecule
+All carbon-13 NMR spectra that are assessed will be  proton decoupled.
+In examinations, NMR chemical shift values will be  provided on the Data Sheet. 
+Restricted to functional groups studied in the A level  specification.
+(b)
+analysis of a high resolution proton NMR  spectrum of an organic molecule to make  predictions about:
+(i)  the number of proton environments in the  molecule (ii) the different types of proton environment  present, from chemical shift values (iii) the relative numbers of each type of proton  present from relative peak areas, using  integration traces or ratio numbers, when  required (iv) the number of non-equivalent protons  adjacent to a given proton from the spin– spin splitting pattern, using the n + 1 rule (v) possible structures for the molecule
+In examinations, NMR chemical shift values will be  provided on the Data Sheet.
+Restricted to functional groups studied in the A level  specification.
+Learners will be expected to identify aromatic  protons from chemical shift values but will not be  expected to analyse their splitting patterns.
+(c)
+prediction of a carbon-13 or proton NMR  spectrum for a given molecule
+2 (d)
+(i)  the use of tetramethylsilane, TMS, as the  standard for chemical shift measurements (ii) the need for deuterated solvents,  e.g. CDCl  3, when running an NMR spectrum (iii) the identification of O–H and N–H protons  by proton exchange using D2O
+Combined techniques (e)
+deduction of the structures of organic  compounds from different analytical data  including:
+(i)  elemental analysis (see also 2.1.3 c)
+(ii) mass spectra (see also 4.2.4 f–g)
+(iii) IR spectra (see also 4.2.4 d–e)
+(iv) NMR spectra.
+Spectral reference data will be provided on the Data 
+Sheet.
+Restricted to functional groups studied in the A level  specification.
+Learners will not be expected to interpret mass  spectra of organic halogen compounds.

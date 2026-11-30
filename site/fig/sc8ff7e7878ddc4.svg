@@ -1,0 +1,47 @@
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='137px' height='101px' viewBox='0 0 137 101'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 11.0,50.1 L 44.2,30.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 44.2,30.9 L 77.5,50.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 77.5,50.1 L 58.3,83.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-2 atom-4' d='M 77.5,50.1 L 96.7,16.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-2 atom-5' d='M 77.5,50.1 L 104.5,65.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 42.6,31.8 L 44.2,30.9 L 45.9,31.8' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-5' d='M 105.8 69.3
+Q 105.8 66.7, 107.1 65.2
+Q 108.3 63.8, 110.8 63.8
+Q 113.2 63.8, 114.5 65.2
+Q 115.8 66.7, 115.8 69.3
+Q 115.8 72.0, 114.4 73.5
+Q 113.1 75.0, 110.8 75.0
+Q 108.4 75.0, 107.1 73.5
+Q 105.8 72.0, 105.8 69.3
+M 110.8 73.7
+Q 112.4 73.7, 113.3 72.6
+Q 114.2 71.5, 114.2 69.3
+Q 114.2 67.2, 113.3 66.1
+Q 112.4 65.0, 110.8 65.0
+Q 109.1 65.0, 108.2 66.1
+Q 107.3 67.2, 107.3 69.3
+Q 107.3 71.5, 108.2 72.6
+Q 109.1 73.7, 110.8 73.7
+' fill='#000000'/>
+<path class='atom-5' d='M 117.4 63.9
+L 118.9 63.9
+L 118.9 68.5
+L 124.5 68.5
+L 124.5 63.9
+L 126.0 63.9
+L 126.0 74.8
+L 124.5 74.8
+L 124.5 69.8
+L 118.9 69.8
+L 118.9 74.8
+L 117.4 74.8
+L 117.4 63.9
+' fill='#000000'/>
+</svg>

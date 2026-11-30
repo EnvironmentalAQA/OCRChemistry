@@ -1,0 +1,32 @@
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='115px' height='95px' viewBox='0 0 115 95'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 23.4,79.1 L 57.2,59.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 57.2,59.6 L 91.0,79.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 60.1,61.3 L 60.1,27.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 54.3,61.3 L 54.3,27.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 55.5,60.6 L 57.2,59.6 L 58.9,60.6' style='fill:none;stroke:#000000;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-3' d='M 52.1 20.7
+Q 52.1 18.0, 53.4 16.5
+Q 54.8 15.1, 57.2 15.1
+Q 59.6 15.1, 61.0 16.5
+Q 62.3 18.0, 62.3 20.7
+Q 62.3 23.4, 60.9 24.9
+Q 59.6 26.4, 57.2 26.4
+Q 54.8 26.4, 53.4 24.9
+Q 52.1 23.4, 52.1 20.7
+M 57.2 25.2
+Q 58.9 25.2, 59.8 24.0
+Q 60.7 22.9, 60.7 20.7
+Q 60.7 18.5, 59.8 17.4
+Q 58.9 16.3, 57.2 16.3
+Q 55.5 16.3, 54.6 17.4
+Q 53.7 18.5, 53.7 20.7
+Q 53.7 22.9, 54.6 24.0
+Q 55.5 25.2, 57.2 25.2
+' fill='#000000'/>
+</svg>

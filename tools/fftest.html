@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ff test</title>
+<style>body{font:16px monospace;background:#fff;color:#000;padding:10px}iframe{width:900px;height:300px}.ok{color:green}.bad{color:red}</style></head>
+<body><h3>Firefox self-test</h3><div id="out"></div>
+<script>
+const pages=[["index.html",d=>d.querySelectorAll('a.trow').length>30],
+ ["topic/acids-buffers.html",d=>{const m=d.querySelector('.mcq .opt');m.click();return d.querySelector('.mcq.done')&&d.querySelectorAll('.q').length>10}],
+ ["mock/P1-01.html",d=>{d.getElementById('revealmcq').click();return /Score: \d+ \/ 100/.test(d.getElementById('score').textContent)&&d.querySelectorAll('.exam .mcq').length===15}],
+ ["practice.html",d=>d.querySelector('#qf .q')!==null],
+ ["search.html?q=buffer",d=>d.querySelectorAll('#res a.trow').length>5],
+ ["paper/01-JUN24.html",d=>d.querySelectorAll('.past').length>30],
+ ["builder.html#t=enthalpy,rates,equilibrium&m=50&r=50&q=1&d=1-5&s=3",d=>/Score: 0 \/ 50/.test((d.getElementById('bp-score')||{}).textContent||'')&&d.querySelectorAll('.bp-sec').length===2]];
+const out=document.getElementById('out');let done=0,pdfPending=false;
+if(location.port==='8795'){const z=document.createElement('iframe');z.style.display='none';z.src='/__sleep?ms=9000';document.body.appendChild(z)}
+pages.forEach(([u,check])=>{const f=document.createElement('iframe');const errs=[];
+  f.onload=()=>{try{f.contentWindow.addEventListener('error',e=>errs.push(e.message));}catch(e){}
+    setTimeout(()=>{let ok=false,msg='';try{ok=!!check(f.contentDocument)}catch(e){msg=e.message}
+      const line=document.createElement('div');line.className=ok&&!errs.length?'ok':'bad';line.textContent=(ok&&!errs.length?'PASS ':'FAIL ')+u+' '+msg+' '+errs.join('; ');out.appendChild(line);
+      if(u.startsWith('builder')&&location.port==='8795'){const w=f.contentWindow;pdfPending=true;
+        w.BP_PDF.paperPDF(Object.assign({},w.__bp,{progress(){}})).then(doc=>{const l=document.createElement('div');l.className='ok';l.textContent='PASS builder paper PDF: '+doc.getNumberOfPages()+' pages';out.appendChild(l)})
+          .catch(e=>{const l=document.createElement('div');l.className='bad';l.textContent='FAIL builder paper PDF: '+e.message;out.appendChild(l)})}
+      if(++done===pages.length){const s=document.createElement("div");s.textContent="DONE "+out.querySelectorAll(".ok").length+"/"+pages.length;out.appendChild(s)}},0)};
+  f.src=u;document.body.appendChild(f)});
+window.onerror=(m)=>{const d=document.createElement('div');d.className='bad';d.textContent='TOP ERROR '+m;out.appendChild(d)};
+</script></body></html>

@@ -1,0 +1,40 @@
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='115px' height='69px' viewBox='0 0 115 69'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 23.4,52.6 L 51.7,36.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 62.7,36.3 L 91.0,52.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='atom-1' d='M 54.8 27.6
+L 58.4 33.4
+Q 58.7 34.0, 59.3 35.1
+Q 59.9 36.1, 59.9 36.2
+L 59.9 27.6
+L 61.4 27.6
+L 61.4 38.6
+L 59.9 38.6
+L 56.0 32.2
+Q 55.5 31.5, 55.1 30.6
+Q 54.6 29.8, 54.4 29.5
+L 54.4 38.6
+L 53.0 38.6
+L 53.0 27.6
+L 54.8 27.6
+' fill='#000000'/>
+<path class='atom-1' d='M 52.9 15.4
+L 54.4 15.4
+L 54.4 20.1
+L 60.0 20.1
+L 60.0 15.4
+L 61.5 15.4
+L 61.5 26.5
+L 60.0 26.5
+L 60.0 21.4
+L 54.4 21.4
+L 54.4 26.5
+L 52.9 26.5
+L 52.9 15.4
+' fill='#000000'/>
+</svg>

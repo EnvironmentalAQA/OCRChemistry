@@ -1,0 +1,323 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build a paper · OCR A Level Chemistry A</title><link rel="stylesheet" href="style.css"><script src="data.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script><script src="app.js"></script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" fill="none" stroke="#7fe0d3" stroke-width="2"><path d="M12 3h8M14 3v8L6 26a3 3 0 0 0 2.6 4.5h14.8A3 3 0 0 0 26 26L18 11V3"/><path d="M9.5 20h13" stroke="#fff"/><circle cx="14" cy="24.5" r="1.3" fill="#7fe0d3"/><circle cx="18.5" cy="22.8" r="1" fill="#7fe0d3"/></svg><span>Chemistry A · H432</span></a>
+<nav class="main"><a href="index.html" class="">Topics</a><a href="past.html" class="">Past papers</a><a href="mocks.html" class="">Mock papers</a><a href="builder.html" class="on">Build a paper</a><a href="practice.html" class="">Quick-fire</a><a href="search.html" class="">Search</a><a href="spec.html" class="">Specification</a><button class="tbtn" id="themebtn" title="Light / dark">◐</button></nav></div></header>
+<section class="hero small"><div class="wrap"><h1>Build a paper</h1><p>Make your own paper from any topics: choose the topics and the total marks, and get Section A of real OCR questions and Section B of practice questions, timed and self-marked, ready to print.</p></div></section><main><div class="wrap"><style>
+.bp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media(max-width:900px){.bp-grid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.bp-grid{grid-template-columns:1fr}}
+.bp-mod{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--mc);border-radius:12px;padding:10px 12px}
+.bp-mod>label{font-weight:700;display:flex;gap:6px;align-items:center;margin-bottom:4px}
+.bp-mod .t{display:flex;gap:6px;align-items:flex-start;font-size:.88rem;padding:2px 0;cursor:pointer}.bp-mod .t input{margin-top:3px}
+.bp-mod .t .c{font-family:Outfit;font-weight:700;color:var(--mc);min-width:38px}.bp-mod .t .av{color:var(--muted);font-size:.76rem;margin-left:auto;white-space:nowrap}
+.bp-opts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}@media(max-width:900px){.bp-opts{grid-template-columns:1fr 1fr}}
+.bp-opts .card{padding:12px 14px}.bp-opts b{display:block;margin-bottom:6px;font-size:.92rem}
+.bp-opts input[type=number]{width:90px;font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--input);color:var(--ink)}
+.bp-opts .chips button{font:inherit;font-size:.82rem;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:999px;padding:2px 10px;margin:4px 4px 0 0;cursor:pointer}
+.bp-opts .chips button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.bp-opts input[type=range]{width:100%}
+.bp-sum{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.bp-msg{color:var(--bad);font-weight:600}.bp-dl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.bp-sec{font-family:Outfit;font-weight:700;font-size:1.25rem;margin:26px 0 6px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.bp-sec small{font-family:'Source Sans 3';font-weight:400;color:var(--muted);font-size:.9rem;margin-left:8px}
+.bp-q{position:relative}.bp-q>.bp-num{position:absolute;left:-46px;top:16px;font-family:Outfit;font-weight:700;font-size:1.2rem;color:var(--muted)}
+@media(max-width:1250px){.bp-q>.bp-num{position:static;display:block;margin:14px 0 -10px}}
+#bp-paper .stbtns{display:none}
+@media print{#bp-setup,.bp-sum,.timer,.bp-dl{display:none!important}#bp-paper details.ms{display:none}body.print-ms #bp-paper details.ms{display:block}body.print-ms #bp-paper .msimg{display:block}
+.bp-q{break-inside:avoid}.bp-q>.bp-num{position:static}}
+</style>
+<div id="bp-setup">
+<h2 class="sec">1 · Choose topics</h2>
+<p class="small muted">Tick whole modules or single spec sections. Numbers on the right are the marks available (real OCR / practice).
+Quick picks: <button class="btn ghost sm" data-paper="1,2,3,5">Paper 1 content</button> <button class="btn ghost sm" data-paper="1,2,4,6">Paper 2 content</button>
+<button class="btn ghost sm" id="bp-all">Everything</button> <button class="btn ghost sm" id="bp-none">Clear</button></p>
+<div class="bp-grid" id="bp-topics"><div class="bp-mod mod-1"><label><input type="checkbox" class="md"> Module 1: Practical skills</label><label class="t"><input type="checkbox" class="tp" value="practical-skills" data-mod="1"><span class="c">1.1</span><span>Practical skills (planning, implementing, analysis, evaluation)</span><span class="av" title="marks available: real OCR / practice"></span></label></div><div class="bp-mod mod-2"><label><input type="checkbox" class="md"> Module 2: Foundations</label><label class="t"><input type="checkbox" class="tp" value="atomic-structure" data-mod="2"><span class="c">2.1.1</span><span>Atomic structure and isotopes</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="formulae-equations" data-mod="2"><span class="c">2.1.2</span><span>Compounds, formulae and equations</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="amount-of-substance" data-mod="2"><span class="c">2.1.3</span><span>Amount of substance</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="acids" data-mod="2"><span class="c">2.1.4</span><span>Acids</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="redox" data-mod="2"><span class="c">2.1.5</span><span>Redox</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="electron-structure" data-mod="2"><span class="c">2.2.1</span><span>Electron structure</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="bonding-structure" data-mod="2"><span class="c">2.2.2</span><span>Bonding and structure</span><span class="av" title="marks available: real OCR / practice"></span></label></div><div class="bp-mod mod-3"><label><input type="checkbox" class="md"> Module 3: Periodic table &amp; energy</label><label class="t"><input type="checkbox" class="tp" value="periodicity" data-mod="3"><span class="c">3.1.1</span><span>Periodicity</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="group-2" data-mod="3"><span class="c">3.1.2</span><span>Group 2</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="halogens" data-mod="3"><span class="c">3.1.3</span><span>The halogens</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="qual-analysis-ions" data-mod="3"><span class="c">3.1.4</span><span>Qualitative analysis (anions and ammonium)</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="enthalpy" data-mod="3"><span class="c">3.2.1</span><span>Enthalpy changes</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="rates" data-mod="3"><span class="c">3.2.2</span><span>Reaction rates</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="equilibrium" data-mod="3"><span class="c">3.2.3</span><span>Chemical equilibrium</span><span class="av" title="marks available: real OCR / practice"></span></label></div><div class="bp-mod mod-4"><label><input type="checkbox" class="md"> Module 4: Core organic</label><label class="t"><input type="checkbox" class="tp" value="organic-basics" data-mod="4"><span class="c">4.1.1</span><span>Basic concepts of organic chemistry</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="alkanes" data-mod="4"><span class="c">4.1.2</span><span>Alkanes</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="alkenes" data-mod="4"><span class="c">4.1.3</span><span>Alkenes</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="alcohols" data-mod="4"><span class="c">4.2.1</span><span>Alcohols</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="haloalkanes" data-mod="4"><span class="c">4.2.2</span><span>Haloalkanes</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="organic-synthesis-4" data-mod="4"><span class="c">4.2.3</span><span>Organic synthesis (practical and two-stage routes)</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="ir-mass-spec" data-mod="4"><span class="c">4.2.4</span><span>Analytical techniques (IR and mass spectrometry)</span><span class="av" title="marks available: real OCR / practice"></span></label></div><div class="bp-mod mod-5"><label><input type="checkbox" class="md"> Module 5: Physical &amp; transition</label><label class="t"><input type="checkbox" class="tp" value="rates-quant" data-mod="5"><span class="c">5.1.1</span><span>How fast? (rate equations and kinetics)</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="equilibrium-quant" data-mod="5"><span class="c">5.1.2</span><span>How far? (Kc and Kp)</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="acids-buffers" data-mod="5"><span class="c">5.1.3</span><span>Acids, bases and buffers</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="lattice-enthalpy" data-mod="5"><span class="c">5.2.1</span><span>Lattice enthalpy</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="entropy-free-energy" data-mod="5"><span class="c">5.2.2</span><span>Enthalpy and entropy</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="redox-electrode" data-mod="5"><span class="c">5.2.3</span><span>Redox and electrode potentials</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="transition-elements" data-mod="5"><span class="c">5.3.1</span><span>Transition elements</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="qual-analysis-tm" data-mod="5"><span class="c">5.3.2</span><span>Qualitative analysis (transition-metal ions)</span><span class="av" title="marks available: real OCR / practice"></span></label></div><div class="bp-mod mod-6"><label><input type="checkbox" class="md"> Module 6: Organic &amp; analysis</label><label class="t"><input type="checkbox" class="tp" value="aromatic" data-mod="6"><span class="c">6.1.1</span><span>Aromatic compounds</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="carbonyls" data-mod="6"><span class="c">6.1.2</span><span>Carbonyl compounds</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="carboxylic-esters" data-mod="6"><span class="c">6.1.3</span><span>Carboxylic acids and esters</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="amines" data-mod="6"><span class="c">6.2.1</span><span>Amines</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="amino-acids-chirality" data-mod="6"><span class="c">6.2.2</span><span>Amino acids, amides and chirality</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="condensation-polymers" data-mod="6"><span class="c">6.2.3</span><span>Polyesters and polyamides</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="carbon-carbon" data-mod="6"><span class="c">6.2.4</span><span>Carbon-carbon bond formation</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="organic-synthesis-6" data-mod="6"><span class="c">6.2.5</span><span>Organic synthesis (organic solids and multi-stage routes)</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="chromatography-tests" data-mod="6"><span class="c">6.3.1</span><span>Chromatography and qualitative analysis</span><span class="av" title="marks available: real OCR / practice"></span></label><label class="t"><input type="checkbox" class="tp" value="nmr-spectroscopy" data-mod="6"><span class="c">6.3.2</span><span>Spectroscopy (NMR and combined techniques)</span><span class="av" title="marks available: real OCR / practice"></span></label></div></div>
+<h2 class="sec">2 · Set up the paper</h2>
+<div class="bp-opts">
+ <div class="card"><b>Total marks</b><input type="number" id="bp-marks" value="70" min="5" max="200"> marks
+   <div class="chips" id="bp-markchips"><button data-m="20" class="">20</button><button data-m="30" class="">30</button><button data-m="50" class="">50</button><button data-m="70" class="on">70</button><button data-m="100" class="">100</button></div></div>
+ <div class="card"><b>Real OCR v practice questions</b><input type="range" id="bp-mix" min="0" max="100" step="10" value="50"><div class="small" id="bp-mixlab"></div>
+   <div class="chips" id="bp-mixchips"><button data-v="100">OCR only</button><button data-v="50">Half and half</button><button data-v="0">Practice only</button></div></div>
+ <div class="card"><b>Difficulty</b>from <select id="bp-dmin"><option value="1" selected>1 – Foundation</option><option value="2">2 – Core</option><option value="3">3 – Standard</option><option value="4">4 – Hard</option><option value="5">5 – Stretch</option></select><br>to <select id="bp-dmax"><option value="1">1 – Foundation</option><option value="2">2 – Core</option><option value="3">3 – Standard</option><option value="4">4 – Hard</option><option value="5" selected>5 – Stretch</option></select></div>
+ <div class="card"><b>Options</b><label><input type="checkbox" id="bp-mcq" checked> include multiple choice</label><div class="small muted" style="margin-top:6px">Time: <span id="bp-time"></span></div></div>
+</div>
+<div class="bp-sum"><button class="btn" id="bp-go-gen">Generate paper</button><span class="small muted" id="bp-avail"></span><span class="bp-msg" id="bp-msg"></span></div>
+<p class="small muted">Press Generate again for a different paper on the same settings. The link in your address bar recreates exactly this paper.</p>
+</div>
+<div id="bp-paper"></div>
+<script>window.TOPIC_CODES={"practical-skills": "1.1", "atomic-structure": "2.1.1", "formulae-equations": "2.1.2", "amount-of-substance": "2.1.3", "acids": "2.1.4", "redox": "2.1.5", "electron-structure": "2.2.1", "bonding-structure": "2.2.2", "periodicity": "3.1.1", "group-2": "3.1.2", "halogens": "3.1.3", "qual-analysis-ions": "3.1.4", "enthalpy": "3.2.1", "rates": "3.2.2", "equilibrium": "3.2.3", "organic-basics": "4.1.1", "alkanes": "4.1.2", "alkenes": "4.1.3", "alcohols": "4.2.1", "haloalkanes": "4.2.2", "organic-synthesis-4": "4.2.3", "ir-mass-spec": "4.2.4", "rates-quant": "5.1.1", "equilibrium-quant": "5.1.2", "acids-buffers": "5.1.3", "lattice-enthalpy": "5.2.1", "entropy-free-energy": "5.2.2", "redox-electrode": "5.2.3", "transition-elements": "5.3.1", "qual-analysis-tm": "5.3.2", "aromatic": "6.1.1", "carbonyls": "6.1.2", "carboxylic-esters": "6.1.3", "amines": "6.2.1", "amino-acids-chirality": "6.2.2", "condensation-polymers": "6.2.3", "carbon-carbon": "6.2.4", "organic-synthesis-6": "6.2.5", "chromatography-tests": "6.3.1", "nmr-spectroscopy": "6.3.2"};window.TOPIC_NAMES={"practical-skills": "Practical skills", "atomic-structure": "Atomic structure and isotopes", "formulae-equations": "Compounds, formulae and equations", "amount-of-substance": "Amount of substance", "acids": "Acids", "redox": "Redox", "electron-structure": "Electron structure", "bonding-structure": "Bonding and structure", "periodicity": "Periodicity", "group-2": "Group 2", "halogens": "The halogens", "qual-analysis-ions": "Qualitative analysis", "enthalpy": "Enthalpy changes", "rates": "Reaction rates", "equilibrium": "Chemical equilibrium", "organic-basics": "Basic concepts of organic chemistry", "alkanes": "Alkanes", "alkenes": "Alkenes", "alcohols": "Alcohols", "haloalkanes": "Haloalkanes", "organic-synthesis-4": "Organic synthesis", "ir-mass-spec": "Analytical techniques", "rates-quant": "How fast?", "equilibrium-quant": "How far?", "acids-buffers": "Acids, bases and buffers", "lattice-enthalpy": "Lattice enthalpy", "entropy-free-energy": "Enthalpy and entropy", "redox-electrode": "Redox and electrode potentials", "transition-elements": "Transition elements", "qual-analysis-tm": "Qualitative analysis", "aromatic": "Aromatic compounds", "carbonyls": "Carbonyl compounds", "carboxylic-esters": "Carboxylic acids and esters", "amines": "Amines", "amino-acids-chirality": "Amino acids, amides and chirality", "condensation-polymers": "Polyesters and polyamides", "carbon-carbon": "Carbon-carbon bond formation", "organic-synthesis-6": "Organic synthesis", "chromatography-tests": "Chromatography and qualitative analysis", "nmr-spectroscopy": "Spectroscopy"};</script>
+<script>
+(function(){
+const PT = 25.4/72;                       // mm per point
+const img_cache = {};
+function loadImg(url){
+  if(img_cache[url])return img_cache[url];
+  return img_cache[url]=new Promise((res,rej)=>{const im=new Image();im.onload=()=>{
+      try{const c=document.createElement('canvas');c.width=im.naturalWidth;c.height=im.naturalHeight;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0);
+        const d=g.getImageData(0,0,c.width,c.height).data;const white=new Uint8Array(c.height);
+        for(let y=0;y<c.height;y++){let ok=1;for(let x=0;x<c.width;x+=2){if(d[(y*c.width+x)*4]<235){ok=0;break}}white[y]=ok}
+        res({c,white,w:c.width,h:c.height})}catch(e){rej(e)}};
+    im.onerror=()=>rej(new Error('could not load '+url));im.src=url});
+}
+function sliceData(src,y0,y1){const c=document.createElement('canvas');c.width=src.w;c.height=y1-y0;c.getContext('2d').drawImage(src.c,0,y0,src.w,y1-y0,0,0,src.w,y1-y0);return c.toDataURL('image/png')}
+// ------------------------------------------------------------------ question paper
+async function paperPDF(P){
+  const {jsPDF}=window.jspdf; const doc=new jsPDF({unit:'mm',format:'a4',compress:true});
+  const TOP=17, BOT=279, X=30*PT;
+  const tot=P.real.concat(P.gen).reduce((s,x)=>s+x.mk,0), mins=Math.round(tot*1.35);
+  // ---- cover
+  doc.setFont('helvetica','bold');doc.setFontSize(22);doc.text('Practice paper',16,30);
+  doc.setFontSize(15);doc.text('A Level Chemistry A',16,40);
+  doc.setFont('helvetica','normal');doc.setFontSize(12);
+  const topicLine=doc.splitTextToSize('Topics: '+P.topics.join(', '),178);doc.text(topicLine,16,49);
+  let y=49+topicLine.length*5.5+3;
+  doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text(`Time allowed: ${mins} minutes`,16,y);y+=8;
+  doc.setLineWidth(0.3);doc.rect(16,y,88,34);doc.setFontSize(10);doc.text('You must have:',19,y+6);doc.setFont('helvetica','normal');doc.text('• the Data Sheet for Chemistry A',19,y+11);
+  doc.setFont('helvetica','bold');doc.text('You can use:',19,y+19);doc.setFont('helvetica','normal');doc.text(['• a scientific or graphical calculator','• an HB pencil'],19,y+24);y+=42;
+  doc.roundedRect(16,y,178,38,3,3);doc.setFontSize(10.5);doc.text('Please write clearly in black ink.',19,y+7);
+  doc.text('Centre number',19,y+18);for(let i=0;i<5;i++)doc.rect(46+i*8,y+12.5,8,8);doc.text('Candidate number',110,y+18);for(let i=0;i<4;i++)doc.rect(158+i*8,y+12.5,8,8);
+  doc.text('First name(s)',19,y+28);doc.line(46,y+28.5,190,y+28.5);doc.text('Last name',19,y+35);doc.line(46,y+35.5,190,y+35.5);y+=47;
+  const info=[['INSTRUCTIONS',['Use black ink. You can use an HB pencil, but only for graphs and diagrams.','Write your answer to each question in the space provided.','Answer all the questions.',
+      'Where appropriate, your answer should be supported with working. Marks might be given for using a correct method, even if your answer is wrong.']],
+    ['INFORMATION',[`The total mark for this paper is ${tot}.`,'The marks for each question are shown in brackets [ ].','Quality of extended response will be assessed in questions marked with an asterisk (*).','This document has ## pages.']],
+    ['ADVICE',['Read each question carefully before you start your answer.']]];
+  let pagesLine=null;
+  for(const [h,lines] of info){doc.setFont('helvetica','bold');doc.text(h,16,y);y+=5.5;doc.setFont('helvetica','normal');
+    for(const l of lines){if(l.includes('##')){pagesLine={y,text:l};y+=5;continue}const w=doc.splitTextToSize('• '+l,176);doc.text(w,16,y);y+=w.length*5}y+=3}
+  doc.setFontSize(7.5);doc.setTextColor(90);doc.text(`Made with the H432 revision site paper builder (set ${P.seed}). Real questions are from OCR A Level Chemistry A papers, June 2017 - June 2025, © OCR; practice questions are original.`,16,272,{maxWidth:178});doc.setTextColor(0);
+  // ---- questions
+  let n=1;
+  async function place(it){
+    const src=await loadImg(it.img);
+    const k=PT/1.5;                         // mm per pixel for question images (rendered at zoom 1.5 from points)
+    const label=String(n).padStart(2,'0')+(it.star?'*':'');n++;
+    let y0=0, first=true;
+    const hmm=src.h*k;
+    // keep a question together when it would fit on a fresh page: always for multiple choice and short items
+    if(hmm>BOT-y && hmm<=BOT-TOP && (it.k==='m'||it.mcq||hmm<0.55*(BOT-TOP)||(BOT-y)<0.25*(BOT-TOP))){doc.addPage();y=TOP}
+    if((BOT-y)<20){doc.addPage();y=TOP}
+    while(y0<src.h){
+      const roomPx=Math.floor((BOT-y)/k);
+      let y1=Math.min(src.h,y0+roomPx);
+      if(y1<src.h){                            // cut at the last blank row that fits
+        let c=y1;while(c>y0+40&&!src.white[c])c--;
+        if(c<=y0+40){ if(y>TOP+2){doc.addPage();y=TOP;continue} } else y1=c;
+      }
+      doc.addImage(sliceData(src,y0,y1),'PNG',X,y,src.w*k,(y1-y0)*k,undefined,'FAST');
+      if(first){doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text(label,X+(it.k==='past'?6.6:4.9),y+5.1);first=false}
+      y+=(y1-y0)*k;y0=y1;
+      if(y0<src.h){doc.addPage();y=TOP}
+    }
+    y+=4;
+  }
+  async function section(title,sub,items){
+    if(!items.length)return;
+    doc.addPage();y=TOP+2;doc.setFont('helvetica','bold');doc.setFontSize(12);doc.text(title,105,y,{align:'center'});
+    doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.text(sub,105,y+5,{align:'center'});y+=12;
+    for(const it of items){await place(it);P.progress(n-1)}
+  }
+  await section(`SECTION A`,P.real.length?'Real OCR questions':'Practice questions',P.real.length?P.real:P.gen);
+  if(P.real.length)await section('SECTION B','Practice questions',P.gen);
+  if(BOT-y<12){doc.addPage();y=TOP}
+  doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text('END OF QUESTION PAPER',105,y+6,{align:'center'});
+  // additional answer space
+  doc.addPage();doc.setFont('helvetica','bold');doc.text('ADDITIONAL ANSWER SPACE',105,TOP+2,{align:'center'});doc.setFont('helvetica','normal');doc.setFontSize(9.5);
+  doc.text('If you need extra space use this lined page. The question numbers must be clearly shown in the margin.',105,TOP+8,{align:'center'});
+  doc.setDrawColor(150);for(let yy=TOP+18;yy<BOT;yy+=8.2)doc.line(15,yy,195,yy);doc.line(31,TOP+12,31,BOT);doc.setDrawColor(0);
+  // ---- page furniture
+  const N=doc.getNumberOfPages();
+  for(let p=1;p<=N;p++){doc.setPage(p);doc.setFontSize(7);doc.setTextColor(90);doc.setFont('helvetica','normal');
+    doc.text(`H432 practice paper · set ${P.seed} · not an OCR publication`,15,290);doc.setTextColor(0);
+    if(p>1){doc.setFont('helvetica','bold');doc.setFontSize(10.5);doc.text(String(p),105,10,{align:'center'})}
+    if(p<N){doc.setFont('helvetica','bold');doc.setFontSize(10.5);doc.text('Turn over',195,289,{align:'right'})}}
+  doc.setPage(1);doc.setFont('helvetica','normal');doc.setFontSize(10.5);
+  if(pagesLine)doc.text(pagesLine.text.replace('##',String(N)).replace(/^/,'• '),16,pagesLine.y);
+  return doc;
+}
+// ------------------------------------------------------------------ mark scheme (landscape)
+async function msPDF(P){
+  const {jsPDF}=window.jspdf; const doc=new jsPDF({unit:'mm',format:'a4',orientation:'landscape',compress:true});
+  const TOP=16, BOT=198, X=40*PT, k=PT/1.25;
+  const all=P.real.concat(P.gen);const tot=all.reduce((s,x)=>s+x.mk,0);
+  doc.setFont('helvetica','bold');doc.setFontSize(18);doc.text('Mark scheme',15,22);
+  doc.setFont('helvetica','normal');doc.setFontSize(11);doc.text(doc.splitTextToSize(`Practice paper set ${P.seed} · ${tot} marks · topics: ${P.topics.join(', ')}`,265),15,30);
+  let y=42;
+  // multiple-choice answers first, as a table
+  const mc=[];all.forEach((it,i)=>{if(it.k==='m'||it.mcq)mc.push([String(i+1).padStart(2,'0'),it.ans==='void'?'any (voided by OCR)':(it.ans||'?')])});
+  if(mc.length){doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text('Multiple-choice questions',15,y);y+=4;doc.setFontSize(10);
+    doc.setLineWidth(0.25);doc.rect(15,y,60,7);doc.text('Question',18,y+5);doc.text('Answer',48,y+5);y+=7;doc.setFont('helvetica','normal');
+    for(const [q,a] of mc){if(y>BOT-7){doc.addPage();y=TOP}doc.rect(15,y,60,7);doc.text(q,18,y+5);doc.setFont('helvetica','bold');doc.text(a,48,y+5);doc.setFont('helvetica','normal');y+=7}
+    y+=8}
+  for(let i=0;i<all.length;i++){const it=all[i];if(it.k==='m'||it.mcq)continue;
+    const label='Question '+String(i+1).padStart(2,'0')+(it.k==='past'?`   (OCR ${it.n})`:'');
+    if(!it.msi){if(y>BOT-10){doc.addPage();y=TOP}doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text(label+' – see the OCR mark scheme',15,y);y+=8;continue}
+    const src=await loadImg(it.msi);
+    if(y>BOT-25){doc.addPage();y=TOP}
+    doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text(label,15,y);y+=2;
+    let y0=0;
+    while(y0<src.h){const roomPx=Math.floor((BOT-y)/k);let y1=Math.min(src.h,y0+roomPx);
+      if(y1<src.h){let c=y1;while(c>y0+30&&!src.white[c])c--;if(c>y0+30)y1=c}
+      doc.addImage(sliceData(src,y0,y1),'PNG',X,y,src.w*k,(y1-y0)*k,undefined,'FAST');y+=(y1-y0)*k;y0=y1;
+      if(y0<src.h){doc.addPage();y=TOP}}
+    y+=7;P.progress(i+1)}
+  const N=doc.getNumberOfPages();
+  for(let p=1;p<=N;p++){doc.setPage(p);doc.setFontSize(7);doc.setTextColor(90);doc.setFont('helvetica','normal');doc.text(`H432 practice paper set ${P.seed} · mark scheme · page ${p} of ${N}`,15,205);doc.setTextColor(0)}
+  return doc;
+}
+window.BP_PDF={paperPDF,msPDF};
+})();
+</script>
+<script>
+(function(){
+const D = window.QDATA.items;
+const byId = {}; D.forEach(it => byId[it.id] = it);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+// ---------------------------------------------------------------- seeded random
+function rng(seed){let a=seed>>>0||1;return ()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shuffle(arr,r){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+// ---------------------------------------------------------------- settings
+const st = {mix:50, mcq:true, dmin:1, dmax:5};
+function chosen(){return $$('#bp-topics input.tp:checked').map(i=>i.value)}
+function avail(){
+  const T = new Set(chosen());
+  let real=0, gen=0;
+  D.forEach(it=>{if(!it.t.some(t=>T.has(t)))return; if(it.d<st.dmin||it.d>st.dmax)return;
+    if(!st.mcq&&(it.k==='m'||it.mcq))return; if(it.k==='past')real+=it.mk; else gen+=it.mk});
+  return {real,gen};
+}
+function refresh(){
+  // module boxes reflect their topics
+  $$('.bp-mod').forEach(m=>{const tps=[...m.querySelectorAll('input.tp')];const n=tps.filter(i=>i.checked).length;const mb=m.querySelector('input.md');mb.checked=n===tps.length;mb.indeterminate=n>0&&n<tps.length});
+  const a=avail(), n=chosen().length;
+  $('#bp-avail').textContent = n ? `${n} topic${n>1?'s':''} · available: ${a.real} marks of real OCR questions, ${a.gen} marks of practice questions` : 'Choose at least one topic.';
+  $('#bp-mixlab').textContent = st.mix===100?'Real OCR questions only':st.mix===0?'Practice questions only':`${st.mix}% real OCR · ${100-st.mix}% practice`;
+  $('#bp-time').textContent = Math.round((+$('#bp-marks').value||0)*1.35)+' minutes (OCR pace: 100 marks in 2 h 15 min)';
+}
+// per-topic availability labels
+$$('#bp-topics input.tp').forEach(i=>{let r=0,g=0;D.forEach(it=>{if(!it.t.includes(i.value))return;if(it.k==='past')r+=it.mk;else g+=it.mk});
+  i.closest('label').querySelector('.av').textContent=`${r} / ${g}`});
+$$('#bp-topics input.md').forEach(mb=>mb.addEventListener('change',()=>{mb.closest('.bp-mod').querySelectorAll('input.tp').forEach(i=>i.checked=mb.checked);refresh()}));
+$$('#bp-topics input.tp').forEach(i=>i.addEventListener('change',refresh));
+$('#bp-all').onclick=()=>{$$('#bp-topics input.tp').forEach(i=>i.checked=true);refresh()};
+$('#bp-none').onclick=()=>{$$('#bp-topics input.tp').forEach(i=>i.checked=false);refresh()};
+$$('[data-paper]').forEach(b=>b.onclick=()=>{const mods=b.dataset.paper.split(',');$$('#bp-topics input.tp').forEach(i=>i.checked=mods.includes(i.dataset.mod));refresh()});
+$$('#bp-markchips button').forEach(b=>b.onclick=()=>{$('#bp-marks').value=b.dataset.m;$$('#bp-markchips button').forEach(x=>x.classList.toggle('on',x===b));refresh()});
+$('#bp-marks').addEventListener('input',()=>{$$('#bp-markchips button').forEach(x=>x.classList.toggle('on',x.dataset.m===$('#bp-marks').value));refresh()});
+$('#bp-mix').addEventListener('input',e=>{st.mix=+e.target.value;refresh()});
+$$('#bp-mixchips button').forEach(b=>b.onclick=()=>{st.mix=+b.dataset.v;$('#bp-mix').value=st.mix;refresh()});
+$('#bp-mcq').addEventListener('change',e=>{st.mcq=e.target.checked;refresh()});
+$('#bp-dmin').addEventListener('change',e=>{st.dmin=+e.target.value;if(st.dmin>st.dmax){st.dmax=st.dmin;$('#bp-dmax').value=st.dmax}refresh()});
+$('#bp-dmax').addEventListener('change',e=>{st.dmax=+e.target.value;if(st.dmax<st.dmin){st.dmin=st.dmax;$('#bp-dmin').value=st.dmin}refresh()});
+// ---------------------------------------------------------------- assembly
+function code(t){return (window.TOPIC_CODES[t]||'9').split('.').map(x=>String(x).padStart(2,'0')).join('.')}
+function pick(pool, target, T, r, maxMcqShare){
+  if(target<=0||!pool.length)return [];
+  // interleave topics so every chosen topic is represented early
+  const groups={};pool.forEach(it=>{const t=it.t.find(x=>T.has(x));(groups[t]=groups[t]||[]).push(it)});
+  let best=null;
+  for(let attempt=0;attempt<400;attempt++){
+    const qs=Object.values(groups).map(g=>shuffle(g,r));const order=[];
+    let k=0;while(qs.some(q=>q.length)){const q=qs[k%qs.length];if(q.length)order.push(q.shift());k++}
+    if(attempt>0)for(let i=0;i<order.length;i++){if(r()<0.25){const j=Math.floor(r()*order.length);[order[i],order[j]]=[order[j],order[i]]}}
+    const sel=[],used=new Set();let left=target,mcq=0;
+    for(const it of order){const isM=it.k==='m'||it.mcq;if(it.mk>left||used.has(it.id))continue;
+      if(isM&&mcq+1>Math.max(1,Math.floor(target*maxMcqShare)))continue;
+      if(it.lor&&sel.filter(x=>x.lor).length>=Math.max(1,Math.round(target/50)))continue;
+      sel.push(it);used.add(it.id);left-=it.mk;if(isM)mcq++;if(!left)break}
+    if(left>0){const cap=Math.max(1,Math.floor(target*maxMcqShare));
+      const fill=order.find(it=>!used.has(it.id)&&it.mk===left&&!(it.k==='m'||it.mcq))||(mcq<cap?order.find(it=>!used.has(it.id)&&it.mk===left):null);
+      if(fill){sel.push(fill);left=0}}
+    if(!best||left<best.left){best={sel,left}}
+    if(!left)break;
+  }
+  return best.sel;
+}
+function generate(seed){
+  const T=new Set(chosen());const N=Math.max(5,Math.min(200,+$('#bp-marks').value||70));
+  if(!T.size){$('#bp-msg').textContent='Choose at least one topic first.';return}
+  const r=rng(seed);
+  const ok=it=>it.t.some(t=>T.has(t))&&it.d>=st.dmin&&it.d<=st.dmax&&(st.mcq||!(it.k==='m'||it.mcq));
+  const realPool=D.filter(it=>it.k==='past'&&ok(it)), genPool=D.filter(it=>it.k!=='past'&&ok(it));
+  const sum=a=>a.reduce((s,x)=>s+x.mk,0);
+  let rt=Math.round(N*st.mix/100), gt=N-rt;
+  if(rt>sum(realPool)){gt+=rt-sum(realPool);rt=sum(realPool)}
+  if(gt>sum(genPool)){rt=Math.min(sum(realPool),rt+gt-sum(genPool));gt=sum(genPool)}
+  let real=pick(realPool,rt,T,r,0.15), gen=pick(genPool,gt,T,r,0.15);
+  // keep parts of the same real question together, in paper order; MCQs first in each section
+  const realKey=it=>[(it.mcq?0:1),code(it.t.find(x=>T.has(x))),it.sr,String(it.q).padStart(2,'0'),it.pt].join('|');
+  real.sort((a,b)=>realKey(a)<realKey(b)?-1:1);
+  const genKey=it=>[(it.k==='m'?0:1),code(it.t.find(x=>T.has(x))),it.id].join('|');
+  gen.sort((a,b)=>genKey(a)<genKey(b)?-1:1);
+  render(real,gen,N,seed);
+  const got=sum(real)+sum(gen);
+  $('#bp-msg').textContent=got<N?`Only ${got} marks could be made from these topics and settings (asked for ${N}). Add topics, widen the difficulty range or allow multiple choice.`:'';
+  location.hash=new URLSearchParams({t:[...T].join(','),m:N,r:st.mix,q:st.mcq?1:0,d:st.dmin+'-'+st.dmax,s:seed}).toString();
+}
+function itemHtml(it,n){
+  const mark=it.k==='m'?'':`<div class="markin">Marks awarded <input type="number" min="0" max="${it.mk}" data-q="${it.id}"> / ${it.mk}</div>`;
+  return `<div class="bp-q"><span class="bp-num">${String(n).padStart(2,'0')}</span>${it.h}${mark}</div>`;
+}
+let timer=null,left=0;
+function render(real,gen,N,seed){
+  const tot=real.reduce((s,x)=>s+x.mk,0)+gen.reduce((s,x)=>s+x.mk,0);
+  const T=chosen().map(t=>window.TOPIC_CODES[t]).sort().join(', ');
+  let n=1,h='';
+  if(real.length){h+=`<div class="bp-sec">Section A · Real OCR questions<small>${real.reduce((s,x)=>s+x.mk,0)} marks · from OCR papers June 2017 – June 2025</small></div>`;real.forEach(it=>h+=itemHtml(it,n++))}
+  if(gen.length){h+=`<div class="bp-sec">Section ${real.length?'B':'A'} · Practice questions<small>${gen.reduce((s,x)=>s+x.mk,0)} marks · written for this site</small></div>`;gen.forEach(it=>h+=itemHtml(it,n++))}
+  const mins=Math.round(tot*1.35);
+  $('#bp-paper').innerHTML=`<div class="timer"><span class="clock" id="bp-clock"></span><span><button class="btn sm" id="bp-go">Start</button> <button class="btn ghost sm" id="bp-reset">Reset</button></span>
+    <span class="score" id="bp-score"></span><span><button class="btn ghost sm" id="bp-reveal">Reveal multiple-choice answers</button> <button class="btn ghost sm" id="bp-print">Print</button>
+    <button class="btn ghost sm" id="bp-printms">Print with mark schemes</button> <button class="btn ghost sm" id="bp-link">Copy link</button></span></div>
+    <div class="bp-dl"><button class="btn" id="bp-pdf">Download paper PDF</button> <button class="btn ghost" id="bp-mspdf">Download mark scheme PDF</button>
+    <span class="small muted" id="bp-pdfmsg">Exam layout: questions numbered 01, 02 … with real OCR questions shown exactly as printed (original numbers removed).</span></div>
+    <h2 class="sec" style="margin-top:18px">Your paper · ${tot} marks · ${mins} minutes</h2><p class="muted small">Topics: ${T}. Set ${seed}. Answer in the time, then open each mark scheme and enter your marks.</p>
+    <div class="exam" data-id="bp" data-total="${tot}" data-secs="${mins*60}">${h}</div><p class="sechead">END OF PAPER</p>`;
+  $$('#bp-paper img[data-src]').forEach(im=>{if(!im.closest('.msimg'))im.src=im.dataset.src});
+  window.bindQ($('#bp-paper'));
+  window.__bp={real,gen,seed,topics:chosen().map(t=>window.TOPIC_CODES[t]+' '+(window.TOPIC_NAMES[t]||'')).sort()};
+  $('#bp-pdf').onclick=()=>download('paper');$('#bp-mspdf').onclick=()=>download('ms');
+  // timer
+  clearInterval(timer);left=mins*60;const clk=$('#bp-clock');
+  const draw=()=>{clk.textContent=`${Math.floor(left/3600)}:${String(Math.floor(left%3600/60)).padStart(2,'0')}:${String(left%60).padStart(2,'0')}`;clk.style.color=left<300?'var(--bad)':''};draw();
+  $('#bp-go').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('#bp-go').textContent='Start'}else{timer=setInterval(()=>{left=Math.max(0,left-1);draw();if(!left){clearInterval(timer);timer=null;alert('Time is up.')}},1000);$('#bp-go').textContent='Pause'}};
+  $('#bp-reset').onclick=()=>{clearInterval(timer);timer=null;left=mins*60;$('#bp-go').textContent='Start';draw()};
+  $('#bp-reveal').onclick=()=>{$$('#bp-paper .mcq').forEach(m=>{m.classList.add('done');m.querySelector(`.opt[data-l="${m.dataset.ans}"]`).classList.add('right');if(m.dataset.chosen&&m.dataset.chosen!==m.dataset.ans)m.querySelector(`.opt[data-l="${m.dataset.chosen}"]`).classList.add('wrong')});
+    $$('#bp-paper .past[data-ty~="mcq"] details.ms').forEach(d=>d.open=true);score()};
+  $('#bp-print').onclick=()=>{document.body.classList.remove('print-ms');window.print()};
+  $('#bp-printms').onclick=()=>{document.body.classList.add('print-ms');$$('#bp-paper details.ms').forEach(d=>d.open=true);$$('#bp-paper .msimg img').forEach(im=>{if(!im.src)im.src=im.dataset.src});setTimeout(()=>window.print(),400)};
+  $('#bp-link').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(location.href);$('#bp-link').textContent='Link copied'};
+  $$('#bp-paper .markin input').forEach(i=>i.addEventListener('input',()=>{if(+i.value>+i.max)i.value=i.max;score()}));
+  $$('#bp-paper .mcq .opt').forEach(o=>o.addEventListener('click',()=>setTimeout(score,0)));
+  score();$('#bp-paper').scrollIntoView({behavior:'smooth'});
+}
+async function download(kind){
+  const msg=$('#bp-pdfmsg'), btns=[$('#bp-pdf'),$('#bp-mspdf')];
+  if(!window.jspdf||!window.BP_PDF){msg.textContent='The PDF maker could not load (it needs an internet connection the first time). Try again when online.';return}
+  const B=window.__bp, total=B.real.length+B.gen.length;
+  btns.forEach(b=>b.disabled=true);
+  try{
+    const P=Object.assign({},B,{progress:i=>msg.textContent=`Making ${kind==='paper'?'paper':'mark scheme'} PDF … ${i} / ${total}`});
+    const doc=kind==='paper'?await window.BP_PDF.paperPDF(P):await window.BP_PDF.msPDF(P);
+    const name=`H432-practice-paper-${B.seed}${kind==='paper'?'':'-mark-scheme'}.pdf`;
+    window.__bpLast={kind,doc};
+    doc.save(name);msg.textContent=`Saved ${name} (${doc.getNumberOfPages()} pages).`;
+  }catch(e){
+    msg.textContent=location.protocol==='file:'?'Browsers block PDF-making on pages opened straight from a file. Open the site with "Open site.bat" (in the project folder) and try again.':'Could not make the PDF: '+e.message;
+  }finally{btns.forEach(b=>b.disabled=false)}
+}
+function score(){const ex=$('#bp-paper .exam');if(!ex)return;let s=0;
+  $$('#bp-paper .mcq').forEach(m=>{if(m.dataset.chosen&&m.dataset.chosen===m.dataset.ans)s++});
+  $$('#bp-paper .markin input').forEach(i=>s+=(+i.value||0));
+  $('#bp-score').textContent=`Score: ${s} / ${ex.dataset.total}`}
+$('#bp-go-gen').onclick=()=>generate(Math.floor(Math.random()*1e6)+1);
+// restore from a shared link
+const h=new URLSearchParams(location.hash.slice(1));
+if(h.get('t')){const T=new Set(h.get('t').split(','));$$('#bp-topics input.tp').forEach(i=>i.checked=T.has(i.value));
+  if(h.get('m'))$('#bp-marks').value=h.get('m');if(h.get('r')){st.mix=+h.get('r');$('#bp-mix').value=st.mix}
+  if(h.get('q')){st.mcq=h.get('q')==='1';$('#bp-mcq').checked=st.mcq}
+  if(h.get('d')){[st.dmin,st.dmax]=h.get('d').split('-').map(Number);$('#bp-dmin').value=st.dmin;$('#bp-dmax').value=st.dmax}
+  refresh();generate(+h.get('s')||1)} else refresh();
+})();
+</script></div></main>
+<footer><div class="wrap">Revision site for OCR A Level Chemistry A (H432). Practice questions, mock papers and mark schemes on this site are original,
+written to the OCR specification; they are not OCR material. Real past papers, mark schemes and examiners' reports are © OCR and are reproduced for
+private revision with links to <a href="https://www.ocr.org.uk/qualifications/as-and-a-level/chemistry-a-h032-h432-from-2015/">ocr.org.uk</a>.
+Difficulty ratings are estimates.</div></footer></body></html>
