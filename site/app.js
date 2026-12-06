@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   // filters
   document.querySelectorAll('.filters').forEach(f=>{const run=()=>filt(f);f.querySelectorAll('input,select').forEach(i=>i.addEventListener('input',run));run()});
   bars();
-  if(document.querySelector('.exam'))exam();
+  if(document.querySelector('.exam')&&document.getElementById('go'))exam();   // the builder page has its own timer
   if(window.QDATA&&document.getElementById('qf'))quickfire();
   if(window.QDATA&&document.getElementById('srch'))search();
 });

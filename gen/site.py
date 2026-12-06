@@ -221,7 +221,14 @@ def mcq_html(m: M, label, r, exam=False, status=True):
 
 
 # ----------------------------------------------------------------------------- real OCR questions
+def _doc(r, n):
+    """Link to an official PDF: copied ones live in official/, old-specification ones link to their source."""
+    return n if str(n).startswith("http") else f"{r}official/{n}"
+
+
 def past_label(it):
+    if it.get("legacy"):
+        return it["legacy"]
     p = f"Q{it['q']}" + (f"({it['part']})" if it["part"] else "")
     return f"{it['label']} · Paper {int(it['paper'])} · {p}"
 
@@ -229,7 +236,7 @@ def past_label(it):
 def past_html(it, r, show_topics=True):
     tags = "".join(f'<a class="tagt" href="{r}topic/{t}.html">{BY_SLUG[t]["code"]} {esc(BY_SLUG[t]["name"])}</a>' for t in it["topics"]) if show_topics else ""
     star = '<span class="lor">*</span>' if it.get("star") else ""
-    ms_link = f'<a class="btn ghost sm" href="{r}official/{it["ms"]}#page={it.get("ms_page") or 1}" target="_blank">MS PDF</a>' if it.get("ms") else ""
+    ms_link = f'<a class="btn ghost sm" href="{_doc(r, it["ms"])}#page={it.get("ms_page") or 1}" target="_blank">MS PDF</a>' if it.get("ms") else ""
     er_link = f'<a class="btn ghost sm" href="{r}official/{it["er"]}" target="_blank">Examiners\' report</a>' if it.get("er") else ""
     if it["mcq"]:
         msb = f'<details class="ms"><summary>Answer</summary><div style="padding:6px 14px 10px"><b>{it.get("answer") or "?"}</b>' \
@@ -244,7 +251,7 @@ def past_html(it, r, show_topics=True):
             f'<div class="qh"><div><span class="num">{esc(past_label(it))}</span>{star} <span class="meta">{it["marks"]} mark{"s" if it["marks"] != 1 else ""}</span></div>'
             f'<div class="right">{diff(it["diff"])}<span class="stbtns"><button data-v="1">Needs work</button><button data-v="2">Secure</button></span></div></div>'
             f'{tags and f"<div>{tags}</div>"}{img}<div class="acts">{msb if not it["mcq"] else ""}'
-            f'<a class="btn ghost sm" href="{r}official/{it["qp"]}#page={it["page"]}" target="_blank">Question paper p.{it["page"]}</a>{ms_link}{er_link}</div>'
+            f'<a class="btn ghost sm" href="{_doc(r, it["qp"])}#page={it["page"]}" target="_blank">Question paper p.{it["page"]}</a>{ms_link}{er_link}</div>'
             f'{msimg}{msb if it["mcq"] else ""}</article>')
 
 
@@ -286,7 +293,7 @@ def index_page(counts, per_topic):
              '<p>Every topic in the H432 specification with original practice questions and mark schemes, every real OCR question sorted by topic, '
              'and full mock papers built to the exact structure of Papers 1, 2 and 3. Each question carries a 1–5 difficulty rating.</p>'
              f'<span class="pill">{counts["q"]} structured questions</span><span class="pill">{counts["m"]} multiple choice</span>'
-             f'<span class="pill">{counts["past"]} real OCR questions</span><span class="pill">{counts["mocks"]} mock papers</span></div></section>')
+             f'<span class="pill">{counts["past"]} real OCR questions</span>' + (f'<span class="pill">{counts["old"]} old-spec questions</span>' if counts.get("old") else '') + f'<span class="pill">{counts["mocks"]} mock papers</span></div></section>')
     cards = []
     for p, info in PAPERS.items():
         mods = ", ".join(str(m) for m in info["modules"])

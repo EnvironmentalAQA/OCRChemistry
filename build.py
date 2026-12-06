@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 import bank
 from bank.topics import TOPICS, BY_SLUG, PAPERS
-from gen import site, pdf, mocks, pastidx, chem
+from gen import site, pdf, mocks, pastidx, chem, legacy
 from gen.model import Q, M, P
 
 SITE = os.path.join(ROOT, "site")
@@ -197,6 +197,17 @@ def main():
     for it in past:
         for t in it["topics"]:
             past_by_topic[t].append(it)
+    old, old_papers = legacy.build()
+    for it in old:
+        it.update(mcq=False, part=None, label=it["legacy"])
+        for t in it["topics"]:
+            past_by_topic[t].append(it)
+    print(f"Old-specification questions kept: {len(old)} of {sum(len(p['items']) for p in old_papers)}")
+    keep_img = {n for it in old for n in (it.get("img"), it.get("ms_img")) if n}
+    for sub in ("", "nonum"):
+        for n in os.listdir(os.path.join(SITE, "past", sub)):
+            if n.startswith("L-") and n not in keep_img:
+                os.remove(os.path.join(SITE, "past", sub, n))
     print(f"Real OCR questions: {len(past)} items, {sum(1 for it in past if not it['topics'])} unclassified")
 
     # ---- topic pages + topic PDFs
@@ -279,14 +290,24 @@ def main():
                       "mk": it["marks"], "mcq": it["mcq"], "sr": it["series"], "q": it["q"], "pt": it["part"] or "", "lor": 1 if it.get("star") else 0,
                       "img": f"past/nonum/{it['img']}" if it.get("img") else "", "msi": f"past/nonum/{it['ms_img']}" if it.get("ms_img") else "",
                       "ans": it.get("answer") or "", "star": 1 if (it.get("star") and not it["part"]) else 0})
+    for it in old:
+        items.append({"id": it["id"], "k": "past", "o": 1, "p": it["papers"] or [1], "t": it["topics"], "d": it["diff"], "n": site.past_label(it),
+                      "u": f"{legacy.page_name(it)}#{it['id']}", "s": it["text"].lower()[:500], "h": site.past_html(it, ""),
+                      "mk": it["marks"], "mcq": False, "sr": it["series"], "q": it["q"], "pt": "", "lor": 0,
+                      "img": f"past/nonum/{it['img']}" if it.get("img") else "", "msi": f"past/{it['ms_img']}" if it.get("ms_img") else "",
+                      "ans": "", "star": 0})
     with open(os.path.join(SITE, "data.js"), "w", encoding="utf-8") as f:
         f.write(site.data_js(items))
 
     # ---- top-level pages
-    counts = {"q": len(qs), "m": len(ms), "past": len(past), "mocks": len(mk_all)}
+    counts = {"q": len(qs), "m": len(ms), "past": len(past), "old": len(old), "mocks": len(mk_all)}
     pages = {"index.html": site.index_page(counts, per_topic), "past.html": site.past_page(counts_series, files),
              "mocks.html": site.mocks_page(mk_all), "spec.html": site.spec_page(per_topic),
              "practice.html": site.practice_page(), "search.html": site.search_page(), "builder.html": site.builder_page()}
+    pages["past.html"] = legacy.inject(pages["past.html"], legacy.past_section(old_papers))
+    os.makedirs(os.path.join(SITE, "old"), exist_ok=True)
+    for p in old_papers:
+        open(os.path.join(SITE, legacy.page_name(p)), "w", encoding="utf-8").write(legacy.paper_page(site, p))
     for name, html in pages.items():
         with open(os.path.join(SITE, name), "w", encoding="utf-8") as f:
             f.write(html)
