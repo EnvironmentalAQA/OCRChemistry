@@ -282,6 +282,99 @@ def render(doc, regs, path, x0=30, x1=None, zoom=1.5):
     return canvas.size
 
 
+# ----------------------------------------------------------------------------- earlier parts as context
+DOTS_ONLY = re.compile(r"^[\s.\u2026_\u00b7]{4,}$")
+
+
+def mask_answer_space(doc):
+    """White out dotted answer lines and OCR's page furniture so a context block keeps only the printed question."""
+    for page in doc:
+        for s in spans(page):
+            if DOTS_ONLY.match(s["t"]) or re.match(r"(TURN OVER|PLEASE TURN OVER|Turn over|\u00a9 OCR|Additional answer space)", s["t"]):
+                page.draw_rect(pymupdf.Rect(s["x"] - 1, s["y"] - 1, s["x1"] + 1, s["y1"] + 1), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
+
+
+def squeeze_white(img, keep=14, thresh=235):
+    """Collapse every run of blank rows taller than `keep` px to `keep` px."""
+    g = img.convert("L")
+    w, h = g.size
+    px = g.load()
+    blank = [all(px[x, y] >= thresh for x in range(0, w, 2)) for y in range(h)]
+    rows, y = [], 0
+    while y < h:
+        if blank[y]:
+            y2 = y
+            while y2 < h and blank[y2]:
+                y2 += 1
+            rows.append((y, min(y2, y + keep)))
+            y = y2
+        else:
+            y2 = y
+            while y2 < h and not blank[y2]:
+                y2 += 1
+            rows.append((y, y2))
+            y = y2
+    out = Image.new("L", (w, sum(b - a for a, b in rows)), 255)
+    yy = 0
+    for a, b in rows:
+        out.paste(g.crop((0, a, w, b)), (0, yy))
+        yy += b - a
+    return out
+
+
+def _font(size):
+    from PIL import ImageFont
+    for f in ("arialbd.ttf", "arial.ttf", "DejaVuSans-Bold.ttf"):
+        try:
+            return ImageFont.truetype(f, size)
+        except OSError:
+            pass
+    return ImageFont.load_default()
+
+
+def render_context(doc, regs, qn, part, x0=30, zoom=1.5):
+    """The question up to this part, shaded, under a label - or None."""
+    from PIL import ImageDraw
+    ims = []
+    for pn, ys, ye in regs:
+        page = doc[pn]
+        ye = min(ye, page.rect.height)
+        if ye - ys < 6:
+            continue
+        pix = page.get_pixmap(clip=pymupdf.Rect(x0, ys, page.rect.width - 25, ye), matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csGRAY)
+        im = squeeze_white(Image.open(io.BytesIO(pix.tobytes("png"))))
+        if im.height > 4:
+            ims.append(trim_bottom(im))
+    if not ims:
+        return None
+    W = max(i.width for i in ims)
+    label = f"Context: {'Question ' + str(qn) if qn else 'this question'} before part ({part}) - read it, answer only part ({part})"
+    lab_h, pad = 38, 10
+    H = lab_h + sum(i.height for i in ims) + pad * (len(ims) + 1)
+    canvas = Image.new("L", (W, H), 255)
+    y = lab_h + pad
+    for im in ims:
+        canvas.paste(im, (0, y))
+        y += im.height + pad
+    shade = canvas.point(lambda v: 236 if v >= 250 else int(v * 0.9 + 236 * 0.1) if v > 120 else v)   # light grey wash
+    d = ImageDraw.Draw(shade)
+    d.rectangle((0, 0, W - 1, lab_h), fill=90)
+    d.text((10, 9), label, fill=255, font=_font(18))
+    d.rectangle((0, 0, W - 1, H - 1), outline=120, width=2)
+    return shade
+
+
+def stack_and_save(top, path_body, gap=16):
+    """Put the context block above the part crop already saved at path_body."""
+    body = Image.open(path_body).convert("L")
+    W = max(top.width, body.width)
+    out = Image.new("L", (W, top.height + gap + body.height), 255)
+    out.paste(top, (0, 0))
+    out.paste(body, (0, top.height + gap))
+    out.quantize(colors=16).save(path_body, optimize=True)
+    return out.size
+
+
 # ----------------------------------------------------------------------------- main
 def files():
     out = {}
@@ -350,6 +443,15 @@ def main():
             for txt in ("TURN OVER FOR", "PLEASE TURN OVER", "Turn over for"):
                 for r in pg.search_for(txt):
                     pg.draw_rect(pymupdf.Rect(30, r.y0 - 2, pg.rect.width - 25, r.y1 + 2), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
+        # context copies: answer lines whited out (doccx), and the same with question numbers painted out (doccxn)
+        doccx = pymupdf.open(qp_path)
+        mask_answer_space(doccx)
+        doccxn = pymupdf.open(qp_path)
+        for m in markers:
+            if m[3] == "q":
+                w = 7.0 * len(str(m[4])) + (6 if m[5] else 0)
+                doccxn[m[0]].draw_rect(pymupdf.Rect(m[2] - 3, m[1] - 2, m[2] + w + 2, m[1] + 14), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
+        mask_answer_space(doccxn)
         msnn = pymupdf.open(os.path.join(SRC, fs["MS"])) if fs.get("MS") else None
         if msnn is not None:
             for m in ms_markers:
@@ -374,8 +476,15 @@ def main():
                 stem = region_list(mpos, qi, lambda x: True, doc)        # stem up to first (a)
                 stem = [r for r in stem if r[2] - r[1] > 14]
                 body = region_list(mpos, i, lambda x: x[2] in ("q", "p"), doc)
-                regs = (stem if mpos[qi + 1][2] == "p" and (mpos[qi + 1][0], mpos[qi + 1][1]) != (mpos[qi][0], mpos[qi][1]) and m[3] != "a" else []) + body
-                item["stem_included"] = bool(regs and stem and regs[0] == stem[0] and m[3] != "a")
+                if m[3] != "a":
+                    # everything printed before this part (stem + earlier parts) goes above it as context
+                    ctx = region_list(mpos, qi, lambda x, _m=m: x == _m, doc)
+                    regs = body
+                    item["context"] = ctx
+                else:
+                    regs = body
+                    item["context"] = []
+                item["stem_included"] = bool(item["context"])
             else:
                 continue
             ls = [l for l in leaves if l["q"] == item["q"] and (item["part"] is None or l["part"] == item["part"])]
@@ -384,10 +493,20 @@ def main():
             item["subs"] = [{"sub": l["sub"], "marks": l["marks"], "text": re.sub(r"\s+", " ", l["text"]).strip()} for l in ls]
             item["page"] = regs[0][0] + 1 if regs else m[0] + 1
             item["id"] = f"{paper}-{series}-{item['q']}{item['part'] or ''}"
+            ctx = item.pop("context", [])
             if crops and regs:
                 item["img"] = f"{item['id']}.png"
                 item["size"] = render(doc, regs, os.path.join(IMG, item["img"]))
                 render(docnn, regs, os.path.join(NONUM, item["img"]))
+                if ctx:
+                    c1 = render_context(doccx, ctx, item["q"], item["part"])
+                    c2 = render_context(doccxn, ctx, "", item["part"])
+                    if c1 is not None:
+                        item["size"] = stack_and_save(c1, os.path.join(IMG, item["img"]))
+                    if c2 is not None:
+                        stack_and_save(c2, os.path.join(NONUM, item["img"]))
+            if ctx:
+                item["context_pages"] = sorted({r[0] + 1 for r in ctx})
             # mark scheme block
             if msdoc is not None and mspos:
                 idx = None
@@ -423,6 +542,8 @@ def main():
             rec["items"].append(item)
         doc.close()
         docnn.close()
+        doccx.close()
+        doccxn.close()
         if msdoc:
             msdoc.close()
             msnn.close()

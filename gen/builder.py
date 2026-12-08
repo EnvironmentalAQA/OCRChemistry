@@ -188,7 +188,10 @@ if(h.get('t')){const T=new Set(h.get('t').split(','));$$('#bp-topics input.tp').
 
 
 def page_body(esc, diff, DL):
-    import json
+    import json, os
+    src = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "official-papers")
+    datas = sorted(n for n in os.listdir(src) if n.startswith("OCR-H432-DATA"))
+    DATA_SHEET = "OCR-H432-DATA-NOV21.pdf" if "OCR-H432-DATA-NOV21.pdf" in datas else (datas[-1] if datas else "")
     codes = {t["slug"]: t["code"] for t in TOPICS}
     mods = []
     for m in MODULES:
@@ -215,6 +218,9 @@ Quick picks: <button class="btn ghost sm" data-paper="1,2,3,5">Paper 1 content</
 </div>
 <div class="bp-sum"><button class="btn" id="bp-go-gen">Generate paper</button><span class="small muted" id="bp-avail"></span><span class="bp-msg" id="bp-msg"></span></div>
 <p class="small muted">Press Generate again for a different paper on the same settings. The link in your address bar recreates exactly this paper.</p>
+<p class="small muted">Real OCR questions are cut into lettered parts. A part after (a) comes with the question up to that point shaded above it, so anything set up earlier
+(a compound, a method, a table, an earlier result) is there to read; answer only the part itself. For every question you need the
+<a href="official/{DATA_SHEET}" target="_blank">Data Sheet for Chemistry A</a> (periodic table, constants, IR and NMR data), as in the exam.</p>
 </div>
 <div id="bp-paper"></div>
 <script>window.TOPIC_CODES={json.dumps(codes)};window.TOPIC_NAMES={json.dumps({t["slug"]: t["name"].split(" (")[0] for t in TOPICS})};</script>

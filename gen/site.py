@@ -282,7 +282,9 @@ def topic_page(t, qs, ms, past, pdfs):
     p1 = filters("tq", types=True) + "".join(question_html(q, f"Question {i}", r) for i, q in enumerate(qs, 1)) if qs else '<p class="muted">No structured questions yet.</p>'
     p2 = filters("tm", types=False) + "".join(mcq_html(m, f"MCQ {i}", r) for i, m in enumerate(ms, 1)) if ms else '<p class="muted">No multiple-choice questions yet.</p>'
     p3 = (filters("tp", types=False) + '<p class="small muted">Every question OCR has set on this topic (June 2017 – June 2025), newest first. '
-          'Difficulty is estimated from what the examiners\' report says about how candidates did, together with the demand of the question.</p>'
+          'Difficulty is estimated from what the examiners\' report says about how candidates did, together with the demand of the question. '
+          'A part after (a) shows the question up to that point shaded above it, for context; answer only the part. '
+          f'You need the <a href="{r}official/OCR-H432-DATA-NOV21.pdf" target="_blank">Data Sheet</a> (periodic table, constants, spectroscopy data).</p>'
           + "".join(past_html(it, r) for it in past)) if past else '<p class="muted">OCR has not examined this topic directly in the papers indexed.</p>'
     body = (spec + dl + prog + tabs + f'<div class="panel on" id="tq">{p1}</div><div class="panel" id="tm">{p2}</div><div class="panel" id="tp">{p3}</div>')
     return page(f'{t["code"]} {t["name"]}', body, 1, "topics", hero_)
