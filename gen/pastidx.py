@@ -54,8 +54,15 @@ def er_sections(er_name):
     if not er_name:
         return {}
     path = os.path.join(TEXT, er_name[:-4] + ".txt")
-    if not os.path.exists(path):
-        return {}
+    if not os.path.exists(path):      # text/ is gitignored: rebuild it from the report PDF
+        src = os.path.join(ROOT, "official-papers", er_name)
+        if not os.path.exists(src):
+            return {}
+        import pymupdf
+        os.makedirs(TEXT, exist_ok=True)
+        doc = pymupdf.open(src)
+        open(path, "w", encoding="utf-8").write("\n".join(f"=== page {i + 1} ===\n" + pg.get_text() for i, pg in enumerate(doc)))
+        doc.close()
     lines = open(path, encoding="utf-8").read().split("\n")
     out, key = {}, None
     for ln in lines:
