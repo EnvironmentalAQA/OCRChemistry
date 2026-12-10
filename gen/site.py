@@ -4,7 +4,7 @@ from plain files with no server."""
 import html as H, json, os, re
 from bank.topics import TOPICS, BY_SLUG, MODULES, PAPERS
 from . import chem, figures
-from .model import T, S, Scheme, C, Sp, P, Q, M
+from .model import T, S, Scheme, C, Sp, P, Q, M, Note
 from .pdf import split_ms, LOR_LEVELS, auto_label
 
 DL = {1: "Foundation", 2: "Core", 3: "Standard", 4: "Hard", 5: "Stretch"}
@@ -265,7 +265,23 @@ def filters(scope, types=True):
             '<input type="search" placeholder="Filter by keyword"> <span class="count muted small"></span></div></div>')
 
 
-def topic_page(t, qs, ms, past, pdfs):
+def notes_html(n):
+    if not n:
+        return '<p class="muted">Notes for this topic are being written.</p>'
+    out = '<div class="notes">'
+    for head, bullets in n.sections:
+        out += f"<h3>{fmt(head)}</h3><ul>" + "".join(f"<li>{fmt(b)}</li>" for b in bullets) + "</ul>"
+    if n.keys:
+        out += '<h3>Key terms and definitions</h3><div class="keys">' + "".join(f"<div><b>{fmt(k)}</b>{fmt(v)}</div>" for k, v in n.keys) + "</div>"
+    for qtext, steps in n.examples:
+        out += (f'<div class="worked"><div class="wq"><b>Worked example.</b> {fmt(qtext)}</div><details><summary>Solution</summary><ol>'
+                + "".join(f"<li>{fmt(x)}</li>" for x in steps) + "</ol></details></div>")
+    if n.mistakes:
+        out += '<div class="mist"><b>Where marks are lost</b><ul>' + "".join(f"<li>{fmt(x)}</li>" for x in n.mistakes) + "</ul></div>"
+    return out + "</div>"
+
+
+def topic_page(t, qs, ms, past, note, pdfs):
     r = "../"
     pills = '<span class="pill">Module ' + str(t["module"]) + "</span>" + "".join(f'<span class="pill">Paper {p}</span>' for p in t["papers"])
     hero_ = hero(f'{t["code"]} {esc(t["name"])}', esc(t["section"]), [(r + "index.html", "Topics")], pills)
@@ -276,7 +292,7 @@ def topic_page(t, qs, ms, past, pdfs):
         dl = ('<p class="small" style="margin-top:12px">Printable: ' + " · ".join(f'<a href="{r}{u}">{esc(n)}</a>' for n, u in pdfs) +
               f' · <a href="{r}practice.html?topic={t["slug"]}">Quick-fire this topic</a></p>')
     prog = f'<div data-ids="{" ".join(ids)}" style="margin-top:12px"><span class="prog small muted"></span><div class="bar"><i></i></div></div>'
-    tabs = (f'<div class="tabs"><button data-p="tq" class="on">Practice questions<span class="n">{len(qs)}</span></button>'
+    tabs = (f'<div class="tabs"><button data-p="tn" class="on">Notes</button><button data-p="tq">Practice questions<span class="n">{len(qs)}</span></button>'
             f'<button data-p="tm">Multiple choice<span class="n">{len(ms)}</span></button>'
             f'<button data-p="tp">Real OCR questions<span class="n">{len(past)}</span></button></div>')
     p1 = filters("tq", types=True) + "".join(question_html(q, f"Question {i}", r) for i, q in enumerate(qs, 1)) if qs else '<p class="muted">No structured questions yet.</p>'
@@ -286,7 +302,8 @@ def topic_page(t, qs, ms, past, pdfs):
           'A part after (a) shows the question up to that point shaded above it, for context; answer only the part. '
           f'You need the <a href="{r}official/OCR-H432-DATA-NOV21.pdf" target="_blank">Data Sheet</a> (periodic table, constants, spectroscopy data).</p>'
           + "".join(past_html(it, r) for it in past)) if past else '<p class="muted">OCR has not examined this topic directly in the papers indexed.</p>'
-    body = (spec + dl + prog + tabs + f'<div class="panel on" id="tq">{p1}</div><div class="panel" id="tm">{p2}</div><div class="panel" id="tp">{p3}</div>')
+    body = (spec + dl + prog + tabs + f'<div class="panel on" id="tn">{notes_html(note)}</div><div class="panel" id="tq">{p1}</div>'
+            f'<div class="panel" id="tm">{p2}</div><div class="panel" id="tp">{p3}</div>')
     return page(f'{t["code"]} {t["name"]}', body, 1, "topics", hero_)
 
 

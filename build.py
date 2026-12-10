@@ -23,12 +23,25 @@ SERIES_ORDER = ["JUN25", "JUN24", "JUN23", "JUN22", "NOV21", "NOV20", "JUN19", "
 
 def load_bank():
     qs, ms = [], []
+    global NOTES
+    NOTES = {}
     for m in pkgutil.iter_modules(bank.__path__):
         if m.name in ("topics", "past_overrides", "figures_extra"):
             continue
         mod = importlib.import_module(f"bank.{m.name}")
         qs += getattr(mod, "QUESTIONS", [])
         ms += getattr(mod, "MCQS", [])
+        for n in getattr(mod, "NOTES", []):
+            if n.topic not in BY_SLUG:
+                sys.exit(f"notes: unknown topic {n.topic}")
+            if n.topic in NOTES:                      # later notes files extend a topic's notes
+                old = NOTES[n.topic]
+                old.sections += n.sections
+                old.keys += n.keys
+                old.mistakes += n.mistakes
+                old.examples += n.examples
+            else:
+                NOTES[n.topic] = n
     from bank.figures_extra import ENHANCE_M
     for m in ms:
         for k, v in ENHANCE_M.get(m.id, {}).items():
@@ -233,8 +246,8 @@ def main():
                 pdf.build_ms(base + "-MS.pdf", f"Mark scheme: {title}", "Topic questions", tm, tq, footer=f"Topic {t['code']} mark scheme")
             pdfs = [("Topic questions (PDF)", f"pdf/topic/{s}-QP.pdf"), ("Mark scheme (PDF)", f"pdf/topic/{s}-MS.pdf")]
         with open(os.path.join(SITE, "topic", f"{s}.html"), "w", encoding="utf-8") as f:
-            f.write(site.topic_page(t, tq, tm, tp, pdfs))
-        per_topic[s] = {"q": len(tq), "m": len(tm), "past": len(tp), "ids": [q.id for q in tq] + [m.id for m in tm] + [it["id"] for it in tp]}
+            f.write(site.topic_page(t, tq, tm, tp, NOTES.get(s), pdfs))
+        per_topic[s] = {"q": len(tq), "m": len(tm), "past": len(tp), "notes": s in NOTES, "ids": [q.id for q in tq] + [m.id for m in tm] + [it["id"] for it in tp]}
         print(f"  {t['code']:6s} {s:24s} {len(tq):3d} Q  {len(tm):3d} MCQ  {len(tp):3d} OCR")
 
     # ---- mock papers
