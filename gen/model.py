@@ -187,3 +187,14 @@ class M:
 
     marks = 1
     lor = 0
+
+
+@dataclass
+class Note:
+    """Revision notes for one topic: sections of (heading, [bullet, ...]); keys = key terms/equations;
+    mistakes = where marks are lost; examples = worked examples (question, [steps])."""
+    topic: str
+    sections: List[Tuple[str, List[str]]]
+    keys: List[Tuple[str, str]] = field(default_factory=list)
+    mistakes: List[str] = field(default_factory=list)
+    examples: List[Tuple[str, List[str]]] = field(default_factory=list)

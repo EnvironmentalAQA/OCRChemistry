@@ -93,6 +93,14 @@ table.optt{border-collapse:collapse;margin:8px 0}table.optt td,table.optt th{bor
 table.list{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.94rem}
 table.list th,table.list td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}table.list th{background:var(--soft)}table.list tr:last-child td{border-bottom:0}
 table.list a{font-weight:600;text-decoration:none}
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:8px 0 18px}.ncard{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}.ncard:hover{border-color:var(--accent)}.ncard b{display:block;margin-bottom:4px}.ncard span{font-size:.85rem;color:var(--muted)}h2.nsec{margin:22px 0 6px;font-size:1.15rem}.ntoc{background:var(--soft);border-radius:10px;padding:8px 12px;margin:10px 0;font-size:.92rem}.ntoc a{margin-right:10px}
+.notes h3{margin:18px 0 6px;font-size:1.08rem}.notes ul{margin:4px 0 8px;padding-left:22px}.notes li{margin:3px 0}
+.keys{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}@media(max-width:700px){.keys{grid-template-columns:1fr}}
+.keys div{background:var(--soft);border-radius:10px;padding:8px 12px;font-size:.93rem}.keys b{display:block;color:var(--accent)}
+.mist{background:rgba(194,65,59,.07);border:1px solid rgba(194,65,59,.25);border-radius:12px;padding:10px 16px;margin-top:14px}
+.mist li{margin:3px 0}
+.worked{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:10px 16px;margin:12px 0}
+.worked summary{cursor:pointer;color:var(--accent);font-weight:600}.worked ol{margin:6px 0;padding-left:22px}.worked li{margin:4px 0}
 .note{background:var(--accent-soft);border:1px solid var(--ms-line);border-radius:12px;padding:12px 16px;font-size:.95rem}
 .timer{position:sticky;top:64px;z-index:20;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;box-shadow:var(--shadow)}
 .timer .clock{font-family:var(--display);font-size:1.5rem;font-weight:700}.timer .score{font-weight:700}

@@ -4,7 +4,7 @@ from plain files with no server."""
 import html as H, json, os, re
 from bank.topics import TOPICS, BY_SLUG, MODULES, PAPERS
 from . import chem, figures
-from .model import T, S, Scheme, C, Sp, P, Q, M
+from .model import T, S, Scheme, C, Sp, P, Q, M, Note
 from .pdf import split_ms, LOR_LEVELS, auto_label
 
 DL = {1: "Foundation", 2: "Core", 3: "Standard", 4: "Hard", 5: "Stretch"}
@@ -34,7 +34,7 @@ def ppills(papers):
 
 def page(title, body, depth=0, active="", hero="", extra_head=""):
     r = "../" * depth
-    nav = [("index.html", "Topics", "topics"), ("past.html", "Past papers", "past"), ("mocks.html", "Mock papers", "mocks"),
+    nav = [("index.html", "Topics", "topics"), ("notes.html", "Notes", "notes"), ("past.html", "Past papers", "past"), ("mocks.html", "Mock papers", "mocks"),
            ("builder.html", "Build a paper", "builder"), ("practice.html", "Quick-fire", "practice"), ("search.html", "Search", "search"), ("spec.html", "Specification", "spec")]
     links = "".join(f'<a href="{r}{u}" class="{"on" if k == active else ""}">{t}</a>' for u, t, k in nav)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -265,7 +265,23 @@ def filters(scope, types=True):
             '<input type="search" placeholder="Filter by keyword"> <span class="count muted small"></span></div></div>')
 
 
-def topic_page(t, qs, ms, past, pdfs):
+def notes_html(n):
+    if not n:
+        return '<p class="muted">Notes for this topic are being written.</p>'
+    out = '<div class="notes">'
+    for head, bullets in n.sections:
+        out += f"<h3>{fmt(head)}</h3><ul>" + "".join(f"<li>{fmt(b)}</li>" for b in bullets) + "</ul>"
+    if n.keys:
+        out += '<h3>Key terms and definitions</h3><div class="keys">' + "".join(f"<div><b>{fmt(k)}</b>{fmt(v)}</div>" for k, v in n.keys) + "</div>"
+    for qtext, steps in n.examples:
+        out += (f'<div class="worked"><div class="wq"><b>Worked example.</b> {fmt(qtext)}</div><details><summary>Solution</summary><ol>'
+                + "".join(f"<li>{fmt(x)}</li>" for x in steps) + "</ol></details></div>")
+    if n.mistakes:
+        out += '<div class="mist"><b>Where marks are lost</b><ul>' + "".join(f"<li>{fmt(x)}</li>" for x in n.mistakes) + "</ul></div>"
+    return out + "</div>"
+
+
+def topic_page(t, qs, ms, past, note, pdfs):
     r = "../"
     pills = '<span class="pill">Module ' + str(t["module"]) + "</span>" + "".join(f'<span class="pill">Paper {p}</span>' for p in t["papers"])
     hero_ = hero(f'{t["code"]} {esc(t["name"])}', esc(t["section"]), [(r + "index.html", "Topics")], pills)
@@ -276,7 +292,7 @@ def topic_page(t, qs, ms, past, pdfs):
         dl = ('<p class="small" style="margin-top:12px">Printable: ' + " · ".join(f'<a href="{r}{u}">{esc(n)}</a>' for n, u in pdfs) +
               f' · <a href="{r}practice.html?topic={t["slug"]}">Quick-fire this topic</a></p>')
     prog = f'<div data-ids="{" ".join(ids)}" style="margin-top:12px"><span class="prog small muted"></span><div class="bar"><i></i></div></div>'
-    tabs = (f'<div class="tabs"><button data-p="tq" class="on">Practice questions<span class="n">{len(qs)}</span></button>'
+    tabs = (f'<div class="tabs"><button data-p="tn" class="on">Notes</button><button data-p="tq">Practice questions<span class="n">{len(qs)}</span></button>'
             f'<button data-p="tm">Multiple choice<span class="n">{len(ms)}</span></button>'
             f'<button data-p="tp">Real OCR questions<span class="n">{len(past)}</span></button></div>')
     p1 = filters("tq", types=True) + "".join(question_html(q, f"Question {i}", r) for i, q in enumerate(qs, 1)) if qs else '<p class="muted">No structured questions yet.</p>'
@@ -286,7 +302,8 @@ def topic_page(t, qs, ms, past, pdfs):
           'A part after (a) shows the question up to that point shaded above it, for context; answer only the part. '
           f'You need the <a href="{r}official/OCR-H432-DATA-NOV21.pdf" target="_blank">Data Sheet</a> (periodic table, constants, spectroscopy data).</p>'
           + "".join(past_html(it, r) for it in past)) if past else '<p class="muted">OCR has not examined this topic directly in the papers indexed.</p>'
-    body = (spec + dl + prog + tabs + f'<div class="panel on" id="tq">{p1}</div><div class="panel" id="tm">{p2}</div><div class="panel" id="tp">{p3}</div>')
+    body = (spec + dl + prog + tabs + f'<div class="panel on" id="tn">{notes_html(note)}</div><div class="panel" id="tq">{p1}</div>'
+            f'<div class="panel" id="tm">{p2}</div><div class="panel" id="tp">{p3}</div>')
     return page(f'{t["code"]} {t["name"]}', body, 1, "topics", hero_)
 
 
@@ -444,3 +461,42 @@ def builder_page():
     hero_ = hero("Build a paper", "Make your own paper from any topics: choose the topics and the total marks, and get Section A of real OCR questions "
                  "and Section B of practice questions, timed and self-marked, ready to print.")
     return page("Build a paper", builder.page_body(esc, diff, DL), 0, "builder", hero_, '<script src="data.js"></script>' + builder.builder_pdf.JSPDF)
+
+
+# ----------------------------------------------------------------------------- notes section
+def notes_index_page(notes):
+    """Top-level Notes section: every topic that has notes, grouped under the specification's own headings."""
+    hero_ = hero("Revision notes", "Exam-focused notes for every topic in the specification: the content you need, how to word it for the marks, "
+                 "key terms, worked examples and where marks are lost.", None, f'<span class="pill">{len(notes)} topics</span>')
+    body, cur = "", None
+    for t in TOPICS:
+        n = notes.get(t["slug"])
+        if not n:
+            continue
+        if t["section"] != cur:
+            if cur is not None:
+                body += "</div>"
+            cur = t["section"]
+            body += f'<h2 class="nsec">{esc(cur)}</h2><div class="notes-grid">'
+        heads = [h for h, _ in n.sections]
+        extra = len(n.examples) if hasattr(n, "examples") else 0
+        meta = f'{len(heads)} sections' + (f' · {extra} worked example{"s" if extra != 1 else ""}' if extra else "") + (f' · {len(n.keys)} key terms' if n.keys else "")
+        body += f'<a class="ncard" href="notes/{t["slug"]}.html"><b>{esc(t["code"])} {esc(t["name"])}</b><span>{meta}</span></a>'
+    if cur is not None:
+        body += "</div>"
+    return page("Revision notes", body, 0, "notes", hero_)
+
+
+def notes_topic_page(t, note):
+    r = "../"
+    hero_ = hero(f'{esc(t["code"])} {esc(t["name"])}', "Revision notes · " + esc(t["section"]), [(r + "index.html", "Topics"), (r + "notes.html", "Notes")])
+    toc = '<div class="ntoc"><b>Contents:</b> ' + " ".join(f'<a href="#n{i}">{fmt(h)}</a>' for i, (h, _) in enumerate(note.sections, 1)) + "</div>"
+    html_ = notes_html(note)
+    i = [0]
+    def anchor(m):
+        i[0] += 1
+        return f'<h3 id="n{i[0]}">' if i[0] <= len(note.sections) else m.group(0)
+    html_ = re.sub(r"<h3>", anchor, html_)
+    links = (f'<p class="small nlinks"><a href="{r}topic/{t["slug"]}.html">Practice questions on this topic</a> · '
+             f'<a href="{r}practice.html?topic={t["slug"]}">Quick-fire this topic</a></p>')
+    return page(f'Notes: {t["name"]}', links + toc + html_, 1, "notes", hero_)
