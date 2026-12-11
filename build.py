@@ -7,6 +7,7 @@
 Inputs: bank/*.py (QUESTIONS, MCQS), bank/topics.py, data/past.json (tools/past.py),
 official-papers/ (tools/fetch_ocr.py), past/img (tools/past.py --crops).
 Output: site/  (never edit by hand)."""
+import copy
 import argparse, importlib, json, os, pkgutil, re, shutil, sys
 from collections import Counter, defaultdict
 
@@ -41,7 +42,7 @@ def load_bank():
                 old.mistakes += n.mistakes
                 old.examples += n.examples
             else:
-                NOTES[n.topic] = n
+                NOTES[n.topic] = copy.deepcopy(n)            # copy: load_bank runs more than once
     from bank.figures_extra import ENHANCE_M
     for m in ms:
         for k, v in ENHANCE_M.get(m.id, {}).items():
@@ -247,6 +248,12 @@ def main():
             pdfs = [("Topic questions (PDF)", f"pdf/topic/{s}-QP.pdf"), ("Mark scheme (PDF)", f"pdf/topic/{s}-MS.pdf")]
         with open(os.path.join(SITE, "topic", f"{s}.html"), "w", encoding="utf-8") as f:
             f.write(site.topic_page(t, tq, tm, tp, NOTES.get(s), pdfs))
+        if NOTES.get(s):                                   # top-level Notes section
+            os.makedirs(os.path.join(SITE, "notes"), exist_ok=True)
+            open(os.path.join(SITE, "notes", f"{s}.html"), "w", encoding="utf-8").write(site.notes_topic_page(t, NOTES[s]))
+        if t is TOPICS[-1]:
+            open(os.path.join(SITE, "notes.html"), "w", encoding="utf-8").write(site.notes_index_page(NOTES))
+
         per_topic[s] = {"q": len(tq), "m": len(tm), "past": len(tp), "notes": s in NOTES, "ids": [q.id for q in tq] + [m.id for m in tm] + [it["id"] for it in tp]}
         print(f"  {t['code']:6s} {s:24s} {len(tq):3d} Q  {len(tm):3d} MCQ  {len(tp):3d} OCR")
 
