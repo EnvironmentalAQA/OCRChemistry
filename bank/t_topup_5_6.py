@@ -81,7 +81,7 @@ QUESTIONS = [
       parts=[
           P("Give the reagents and conditions to convert bromoethane into propanenitrile.", 2, ["KCN / NaCN", "in ethanol"], d=1),
           P("Propanenitrile can be converted into propanoic acid or propylamine. Give the reagents and conditions for each.", 3,
-            ["propanoic acid: dilute HCl / acid", "heat / reflux", "propylamine: {H2} AND Ni catalyst / LiAlH4"], d=2),
+            ["propanoic acid: dilute HCl / acid", "heat / reflux", "propylamine: {H2} AND Ni catalyst"], d=2),
           P("Explain why this route is useful in synthesis.", 1, ["increases the length of the carbon chain (by one carbon)"], d=1),
       ]),
     Q("624-04", "carbon-carbon", title="Friedel–Crafts alkylation",

@@ -47,7 +47,7 @@ NOTES = [
       ["Saying tertiary alcohols are oxidised.", "Forgetting the colour change of dichromate."],
       [("Write the equation for full oxidation of ethanol.", ["{CH3CH2OH} + 2[O] → {CH3COOH} + {H2O}"])]),
     N("haloalkanes",
-      ["Nucleophilic substitution: OH^- attacks the δ+ carbon, C–X bond breaks heterolytically (SN2 shown for primary).",
+      ["Nucleophilic substitution: OH^- attacks the δ+ carbon, C–X bond breaks heterolytically.",
        "Rate of hydrolysis: C–I > C–Br > C–Cl because bond enthalpy decreases; bond strength matters more than polarity.",
        "Compare rates with {AgNO3} in ethanol/water: precipitate forms fastest with iodoalkane (yellow AgI).",
        "CFCs: chlorine radicals from UV catalyse ozone breakdown (Cl• + {O3} → ClO• + {O2}; ClO• + O → Cl• + {O2})."],
