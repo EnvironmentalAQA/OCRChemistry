@@ -86,7 +86,7 @@ QUESTIONS = [
             ]),
           P("Give the reagents and conditions, and the product, when the nitrile from (a) is:",
             subs=[
-                P("reduced", 2, ["{H2} and Ni catalyst (or LiAlH4)", "butylamine / butan-1-amine {CH3CH2CH2CH2NH2}"], d=2),
+                P("reduced", 2, ["{H2} and Ni catalyst", "butylamine / butan-1-amine {CH3CH2CH2CH2NH2}"], d=2),
                 P("hydrolysed", 2, ["dilute HCl / {H2SO4}, heat under reflux", "butanoic acid"], d=2),
             ]),
           P("Explain why the reaction in (a) is important in organic synthesis.", 1, ["it increases the length of the carbon chain by one carbon"], d=1),
