@@ -10,8 +10,8 @@ from .pdf import split_ms, LOR_LEVELS, auto_label
 DL = {1: "Foundation", 2: "Core", 3: "Standard", 4: "Hard", 5: "Stretch"}
 DG = {1: "grade E–D", 2: "grade C", 3: "grade B", 4: "grade A", 5: "grade A*"}
 ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii"]
-LOGO = ('<svg viewBox="0 0 32 32" fill="none" stroke="#7fe0d3" stroke-width="2"><path d="M12 3h8M14 3v8L6 26a3 3 0 0 0 2.6 4.5h14.8A3 3 0 0 0 26 26L18 11V3"/>'
-        '<path d="M9.5 20h13" stroke="#fff"/><circle cx="14" cy="24.5" r="1.3" fill="#7fe0d3"/><circle cx="18.5" cy="22.8" r="1" fill="#7fe0d3"/></svg>')
+FAVICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23c0612b%22/%3E%3Cg transform=%22translate(4 4)%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M9 2.8h6%22/%3E%3Cpath d=%22M10 3v6.2L4.6 18.4A1.8 1.8 0 0 0 6.2 21h11.6a1.8 1.8 0 0 0 1.6-2.6L14 9.2V3%22/%3E%3Cpath d=%22M7.2 15h9.6%22/%3E%3C/g%3E%3C/svg%3E">'
+LOGO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.8h6"/><path d="M10 3v6.2L4.6 18.4A1.8 1.8 0 0 0 6.2 21h11.6a1.8 1.8 0 0 0 1.6-2.6L14 9.2V3"/><path d="M7.2 15h9.6"/></svg>'  # subject icon, shared with the Stanley Studying Section hub
 
 
 def esc(s):
@@ -37,7 +37,7 @@ def page(title, body, depth=0, active="", hero="", extra_head=""):
     nav = [("index.html", "Topics", "topics"), ("notes.html", "Notes", "notes"), ("past.html", "Past papers", "past"), ("mocks.html", "Mock papers", "mocks"),
            ("builder.html", "Build a paper", "builder"), ("practice.html", "Quick-fire", "practice"), ("search.html", "Search", "search"), ("spec.html", "Specification", "spec")]
     links = "".join(f'<a href="{r}{u}" class="{"on" if k == active else ""}">{t}</a>' for u, t, k in nav)
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">{FAVICON}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · OCR A Level Chemistry A</title><link rel="stylesheet" href="{r}style.css">{extra_head}<script src="{r}app.js"></script><script src="/StanleyStudyingSection/account.js" defer></script></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{r}index.html">{LOGO}<span>Chemistry A · H432</span></a>
 <nav class="main">{links}<button class="tbtn" id="themebtn" title="Light / dark">◐</button></nav></div></header>
