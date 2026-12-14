@@ -182,6 +182,11 @@ def main():
     with open(os.path.join(SITE, "app.js"), "w", encoding="utf-8") as f:
         f.write(JS)
 
+    # opt-in auto-mark mode: its script and the Anthropic SDK it loads on demand
+    import shutil as _sh; _gd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen")
+    os.makedirs(os.path.join(SITE, "vendor"), exist_ok=True)
+    _sh.copy2(os.path.join(_gd, "automark.js"), os.path.join(SITE, "automark.js"))
+    _sh.copy2(os.path.join(_gd, "vendor", "anthropic-sdk.min.js"), os.path.join(SITE, "vendor", "anthropic-sdk.min.js"))
     # ---- official papers + crops
     files = official_files()
     for n in os.listdir(os.path.join(ROOT, "official-papers")):
