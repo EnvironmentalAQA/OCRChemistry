@@ -473,16 +473,13 @@ def main():
                 qn = next(x[3] for x in reversed(mpos[:i + 1]) if x[2] == "q")
                 item = {"q": qn, "part": m[3], "mcq": False}
                 qi = max(j for j in range(i + 1) if mpos[j][2] == "q")
-                stem = region_list(mpos, qi, lambda x: True, doc)        # stem up to first (a)
-                stem = [r for r in stem if r[2] - r[1] > 14]
-                body = region_list(mpos, i, lambda x: x[2] in ("q", "p"), doc)
                 if m[3] != "a":
                     # everything printed before this part (stem + earlier parts) goes above it as context
-                    ctx = region_list(mpos, qi, lambda x, _m=m: x == _m, doc)
-                    regs = body
-                    item["context"] = ctx
+                    regs = region_list(mpos, i, lambda x: x[2] in ("q", "p"), doc)
+                    item["context"] = region_list(mpos, qi, lambda x, _m=m: x == _m, doc)
                 else:
-                    regs = body
+                    # part (a) runs straight on from the question's own introduction, so crop from the question number
+                    regs = region_list(mpos, qi, lambda x, _m=m: x[2] in ("q", "p") and x != _m, doc)
                     item["context"] = []
                 item["stem_included"] = bool(item["context"])
             else:
