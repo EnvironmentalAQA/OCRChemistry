@@ -124,8 +124,8 @@ MCQS = [
       ["Zn + 2HCl", "{CaCO3} + 2HCl", "MgO + 2HCl", "{NH3} + HCl"], "C", d=2, why="Zn gives {H2}; {CaCO3} gives {CO2}; {NH3} + HCl gives only the salt {NH4Cl}."),
     M("214-M07", "acids", "Which piece of apparatus should be used to transfer exactly 25.0 cm^3 of a solution into a conical flask for a titration?",
       ["a 25 cm^3 measuring cylinder", "a 25.0 cm^3 volumetric pipette", "a 50 cm^3 beaker", "a 250 cm^3 volumetric flask"], "B", d=1, why="A volumetric (bulb) pipette delivers a fixed volume accurately."),
-    M("214-M08", "acids", "What is the concentration of hydroxide ions in 0.100 mol dm^-3 calcium hydroxide solution?",
-      ["0.0500 mol dm^-3", "0.100 mol dm^-3", "0.200 mol dm^-3", "0.400 mol dm^-3"], "C", d=2, why="Each {Ca(OH)2} releases two {OH^-} ions."),
+    M("214-M08", "acids", "What is the concentration of hydroxide ions in 0.100 mol dm^-3 barium hydroxide solution?",
+      ["0.0500 mol dm^-3", "0.100 mol dm^-3", "0.200 mol dm^-3", "0.400 mol dm^-3"], "C", d=2, why="Each {Ba(OH)2} releases two {OH^-} ions."),
     # 2.1.5
     M("215-M01", "redox", "What is the oxidation number of chromium in {Cr2O7^2-}?", ["+3", "+6", "+7", "+12"], "B", d=1, why="2x + 7(−2) = −2, so x = +6."),
     M("215-M02", "redox", "What is the oxidation number of oxygen in hydrogen peroxide, {H2O2}?", ["–2", "–1", "0", "+1"], "B", d=1, why="Oxygen in a peroxide is −1."),

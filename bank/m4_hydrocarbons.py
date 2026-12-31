@@ -42,7 +42,7 @@ QUESTIONS = [
           P("Name the functional groups present in compound <b>E</b>.", 2, ["alkene / C=C", "alcohol / hydroxyl", "haloalkane / bromo"], d=1),
           P("Give the molecular formula of compound <b>E</b>.", 1, ["{C8H15BrO}"], d=2),
           P("Predict the organic product when compound <b>E</b> reacts with excess hydrogen in the presence of a nickel catalyst. Give its skeletal formula.", 1,
-            ["CC(O)CCCC(Br)CC drawn (C=C reduced; OH and Br unchanged)"], d=3, draw=3),
+            ["skeletal formula of 6-bromooctan-2-ol, {CH3CH(OH)CH2CH2CH2CHBrCH2CH3} (C=C reduced; OH and Br unchanged)"], d=3, draw=3),
           P("Describe a chemical test to show that compound <b>E</b> is unsaturated. Give the result.", 2, ["add bromine water", "turns from orange to colourless (decolourises)"], d=1),
       ]),
     # ------------------------------------------------------------------ 4.1.2
