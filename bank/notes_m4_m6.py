@@ -82,7 +82,7 @@ NOTES = [
        "Arrhenius: convert E_a to J mol^-1 when using R = 8.314; give answers to 3 s.f."],
       [("Order", "power to which a concentration is raised in the rate equation"), ("Half-life", "time for concentration to halve"),
        ("Rate-determining step", "slowest step in a mechanism")],
-      ["Using stoichiometric coefficients as orders.", "Forgetting × 10^-3 converting kJ to J for E_a.", "Not rounding to 3 s.f."],
+      ["Using stoichiometric coefficients as orders.", "Forgetting × 10^3 when converting E_a from kJ to J.", "Not rounding to 3 s.f."],
       [("First-order reaction with t½ = 30 s. Find k.", ["k = ln2 ÷ 30", "= 0.0231 s^-1"])]),
     N("equilibrium-quant",
       ["Kp uses partial pressures: p_A = mole fraction × total pressure. Kc uses concentrations.",

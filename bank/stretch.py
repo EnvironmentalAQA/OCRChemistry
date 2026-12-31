@@ -27,8 +27,8 @@ QUESTIONS = [
           P("Calculate the pH if the same acid were added to 100 cm^3 of pure water instead, and comment on the two results.", 2,
             ["[{H^+}] = 0.0100/0.110 = 0.0909 mol dm^-3; pH = 1.04", "buffer pH falls by only 0.20 units; water's pH falls by about 6 units"], d=4, answer="1.04", unit=""),
           P("Calculate the volume of 1.00 mol dm^-3 sodium hydroxide that would have to be added to the original buffer to raise its pH to 5.00.", 3,
-            ["[{H^+}] = 1.00 × 10^-5 so [HA]/[{A^-}] = 1.00 × 10^-5/1.74 × 10^-5 = 0.575", "(0.0500 – x)/(0.0400 + x) = 0.575 → x = 0.0171 mol", "volume = 17.1 cm^3"],
-            d=5, answer="17.1", unit="cm^3"),
+            ["[{H^+}] = 1.00 × 10^-5 so [HA]/[{A^-}] = 1.00 × 10^-5/1.74 × 10^-5 = 0.575", "(0.0500 – x)/(0.0400 + x) = 0.575 → x = 0.0172 mol", "volume = 17.2 cm^3 (ALLOW 17.1)"],
+            d=5, answer="17.2", unit="cm^3"),
       ]),
     Q("S-03", "redox-electrode", title="Iron in an ore: a non-structured titration (stretch)",
       intro="0.600 g of an iron ore is dissolved in acid and all the iron is converted into {Fe^2+} ions. The solution is titrated with 0.0200 mol dm^-3 potassium dichromate(VI); 22.50 cm^3 is needed. "

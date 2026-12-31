@@ -71,7 +71,7 @@ QUESTIONS = [
                 P("Explain the order in which the two substitutions must be carried out.", 2, ["nitrate first: {NO2} is 3-directing so bromine then goes to the 3-position", "if Br were added first it would direct the nitro group to the 2- or 4-position"], d=4),
                 P("Give the reagents and conditions for each step.", 2, ["step 1: conc. {HNO3} and conc. {H2SO4}, 50 °C", "step 2: {Br2} with {FeBr3} / Fe / halogen carrier"], d=3),
             ]),
-          P("Give the systematic name of the compound below.", 1, ["2-chloro-4-nitromethylbenzene / 1-chloro-2-methyl-5-nitrobenzene"], d=4, figs=[S("Cc1ccc([N+](=O)[O-])cc1Cl")]),
+          P("Give the systematic name of the compound below.", 1, ["2-chloro-4-nitromethylbenzene / 2-chloro-1-methyl-4-nitrobenzene"], d=4, figs=[S("Cc1ccc([N+](=O)[O-])cc1Cl")]),
       ]),
     # ------------------------------------------------------------------ 6.1.2
     Q("612-01", "carbonyls", title="Reduction of carbonyl compounds with NaBH4",
@@ -127,7 +127,7 @@ QUESTIONS = [
           P("Methyl propanoate can be made from propanoic acid.",
             subs=[
                 P("Give the reagent and catalyst, and write the equation.", 3, ["methanol", "concentrated sulfuric acid (catalyst), heat", "{CH3CH2COOH} + {CH3OH} <=> {CH3CH2COOCH3} + {H2O}"], d=1),
-                P("Draw the skeletal formula of methyl propanoate.", 1, ["CCC(=O)OC drawn"], d=2, draw=3),
+                P("Draw the skeletal formula of methyl propanoate.", 1, ["skeletal formula of {CH3CH2COOCH3} drawn (C=O shown, O bonded to a {CH3} group)"], d=2, draw=3),
             ]),
           P("Write the equation for the preparation of ethyl ethanoate from ethanoic anhydride, {(CH3CO)2O}, and ethanol.", 2,
             ["{(CH3CO)2O} + {C2H5OH} -> {CH3COOC2H5} + {CH3COOH}", "products correct (1) balanced (1)"], d=3),

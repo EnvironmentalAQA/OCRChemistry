@@ -89,7 +89,7 @@ QUESTIONS = [
             ["it is denser than water (1.00 g cm^-3) so it is the lower layer"], d=2),
           P("Name a suitable drying agent and describe how the student would know the liquid is dry.", 2, ["anhydrous magnesium sulfate / calcium chloride / sodium sulfate", "liquid becomes clear (not cloudy) / drying agent no longer clumps"], d=2),
           P("The student starts with 7.40 g of butan-1-ol and obtains 9.59 g of 1-bromobutane. Calculate the percentage yield.", 3,
-            ["n(butan-1-ol) = 7.40/74.0 = 0.100 mol", "theoretical mass = 0.100 × 137.0 = 13.7 g", "% yield = 9.59/13.7 × 100 = 70.0%"], d=2, answer="70.0", unit="%"),
+            ["n(butan-1-ol) = 7.40/74.0 = 0.100 mol", "theoretical mass = 0.100 × 136.9 = 13.69 g", "% yield = 9.59/13.69 × 100 = 70.1% (ALLOW 70.0%)"], d=2, answer="70.1", unit="%"),
           P("Explain why redistillation improves the purity of the product.", 1, ["collect only the fraction that distils at (close to) the boiling point of 1-bromobutane, leaving impurities with different boiling points"], d=2),
       ]),
     Q("423-02", "organic-synthesis-4", title="Two-stage syntheses",

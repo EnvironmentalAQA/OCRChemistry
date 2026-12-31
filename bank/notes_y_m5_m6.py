@@ -45,7 +45,7 @@ NOTES = [
         "Limitations: a feasible reaction may be too slow (high activation energy) – kinetics vs thermodynamics.",
     ], []),
     D("redox-electrode", [
-        "Redox titrations: manganate(VII) ({MnO4^-} purple to colourless; self-indicating) and iodine–thiosulfate (starch indicator; blue-black to colourless).",
+        "Redox titrations: manganate(VII) ({MnO4^-} is purple and self-indicating; added from the burette, the end point is colourless to pale pink) and iodine–thiosulfate (starch indicator; blue-black to colourless).",
         "Standard electrode potential: measured against the standard hydrogen electrode at 298 K, 100 kPa, 1 mol dm^-3.",
         "Cell potential = E(positive) − E(negative). More positive E – stronger oxidising agent.",
         "Limitations: predictions do not account for rate; non-standard conditions change E.",

@@ -176,7 +176,7 @@ DEEP = [
          blocks=[
              ("fig", TIT, "25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid titrated with 0.100 mol dm⁻³ NaOH (calculated curve, Kₐ = 1.7 × 10⁻⁵). The dashed curve is a strong acid for comparison."),
              ("steps", [
-                 ("Start", "Weak acid only: [H⁺] = √(Kₐ × [HA]) = √(1.7×10⁻⁵ × 0.100) = 1.30×10⁻³; pH = 2.89."),
+                 ("Start", "Weak acid only: [H⁺] = √(Kₐ × [HA]) = √(1.7×10⁻⁵ × 0.100) = 1.30×10⁻³; pH = 2.88."),
                  ("Buffer region", "HA and A⁻ both present: [H⁺] = Kₐ × [HA]/[A⁻]. Adding OH⁻ removes some HA but pH changes slowly."),
                  ("Half-neutralisation", "[HA] = [A⁻], so [H⁺] = Kₐ and <b>pH = pKₐ</b> (4.77). This is how Kₐ is found experimentally."),
                  ("Equivalence (25.0 cm³)", "Only CH₃COO⁻: a weak base, so pH is above 7 (about 8.7). The vertical section is roughly pH 7–11."),
