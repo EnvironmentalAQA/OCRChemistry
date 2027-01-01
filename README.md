@@ -30,6 +30,7 @@ in `Downloads\.claude\launch.json`).
 python tools/fetch_ocr.py       # download every H432 QP/MS/ER, data sheet and the spec from ocr.org.uk -> official-papers/
 python tools/past.py --crops    # parse every paper: questions, parts, marks (checked = 100/100/70), MCQ keys, crops -> data/past.json, past/img/
                                 # (part (a) crops start at the question number so the introduction is included; later parts carry a shaded context block)
+python tools/group_crops.py     # parts of one question on the same topic -> one longer crop (gen/pastidx.py group); rerun when topics change
 python build.py                 # everything -> site/   (--no-pdf for a fast HTML-only build; --mocks N)
 ```
 Text of each PDF (for the parser / examiners' reports) is in `text/` (pymupdf extraction).

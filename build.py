@@ -221,6 +221,12 @@ def main():
     for it in past:
         for t in it["topics"]:
             past_by_topic[t].append(it)
+    for t in past_by_topic:
+        past_by_topic[t] = pastidx.group(past_by_topic[t], t)
+    grouped = pastidx.group(past)                         # each part once: paper pages, search, quick-fire, paper builder
+    lost = [f"{g['id']}: run tools/group_crops.py" for g in pastidx.all_groups(past).values() if not os.path.exists(os.path.join(src_img, g["img"]))]
+    if lost:
+        sys.exit("missing crops for grouped questions\n" + "\n".join(lost))
     old, old_papers = legacy.build()
     for it in old:
         it.update(mcq=False, part=None, label=it["legacy"])
@@ -232,7 +238,7 @@ def main():
         for n in os.listdir(os.path.join(SITE, "past", sub)):
             if n.startswith("L-") and n not in keep_img:
                 os.remove(os.path.join(SITE, "past", sub, n))
-    print(f"Real OCR questions: {len(past)} items, {sum(1 for it in past if not it['topics'])} unclassified")
+    print(f"Real OCR questions: {len(past)} items shown as {len(grouped)} questions, {sum(1 for it in past if not it['topics'])} unclassified")
 
     # ---- topic pages + topic PDFs
     by_topic_q, by_topic_m = defaultdict(list), defaultdict(list)
@@ -264,7 +270,7 @@ def main():
         if t is TOPICS[-1]:
             open(os.path.join(SITE, "notes.html"), "w", encoding="utf-8").write(site.notes_index_page(NOTES))
 
-        per_topic[s] = {"q": len(tq), "m": len(tm), "past": len(tp), "notes": s in NOTES, "ids": [q.id for q in tq] + [m.id for m in tm] + [it["id"] for it in tp]}
+        per_topic[s] = {"q": len(tq), "m": len(tm), "past": len(tp), "notes": s in NOTES, "ids": [q.id for q in tq] + [m.id for m in tm] + ["+".join(it.get("ids") or [it["id"]]) for it in tp]}
         print(f"  {t['code']:6s} {s:24s} {len(tq):3d} Q  {len(tm):3d} MCQ  {len(tp):3d} OCR")
 
     # ---- mock papers
@@ -293,7 +299,7 @@ def main():
     # ---- real papers by question
     counts_series = Counter()
     groups = defaultdict(list)
-    for it in past:
+    for it in grouped:
         groups[(it["paper"], it["series"])].append(it)
     for (p, s), its in groups.items():
         its.sort(key=lambda it: (it["q"], it["part"] or ""))
@@ -314,9 +320,9 @@ def main():
                       "n": f"{BY_SLUG[m.topic]['code']} multiple choice", "u": f"topic/{m.topic}.html#{m.id}",
                       "s": strip(m.stem + " " + " ".join(m.statements) + " " + " ".join(o for o in m.options if not o.startswith("smiles:"))).lower(),
                       "h": site.mcq_html(m, "Multiple choice", ""), "mk": 1, "img": f"qimg/{m.id}.png", "ans": m.answer})
-    for it in past:
-        items.append({"id": it["id"], "k": "past", "p": [int(it["paper"])], "t": it["topics"], "d": it["diff"], "n": site.past_label(it),
-                      "u": f"paper/{it['paper']}-{it['series']}.html#{it['id']}", "s": it["text"].lower()[:500], "h": site.past_html(it, ""),
+    for it in grouped:
+        items.append({"id": it["id"], **({"ids": it["ids"]} if it.get("ids") else {}), "k": "past", "p": [int(it["paper"])], "t": it["topics"], "d": it["diff"], "n": site.past_label(it),
+                      "u": f"paper/{it['paper']}-{it['series']}.html#{it['id']}", "s": it["text"].lower()[:500 * len(it.get("ids") or [1])], "h": site.past_html(it, ""),
                       "mk": it["marks"], "mcq": it["mcq"], "sr": it["series"], "q": it["q"], "pt": it["part"] or "", "lor": 1 if it.get("star") else 0,
                       "img": f"past/nonum/{it['img']}" if it.get("img") else "", "msi": f"past/nonum/{it['ms_img']}" if it.get("ms_img") else "",
                       "ans": it.get("answer") or "", "star": 1 if (it.get("star") and not it["part"]) else 0})
@@ -330,7 +336,7 @@ def main():
         f.write(site.data_js(items))
 
     # ---- top-level pages
-    counts = {"q": len(qs), "m": len(ms), "past": len(past), "old": len(old), "mocks": len(mk_all)}
+    counts = {"q": len(qs), "m": len(ms), "past": len(grouped), "old": len(old), "mocks": len(mk_all)}
     pages = {"index.html": site.index_page(counts, per_topic), "past.html": site.past_page(counts_series, files),
              "mocks.html": site.mocks_page(mk_all), "spec.html": site.spec_page(per_topic),
              "practice.html": site.practice_page(), "search.html": site.search_page(), "builder.html": site.builder_page()}
