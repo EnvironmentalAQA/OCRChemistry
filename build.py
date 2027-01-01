@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 import bank
 from bank.topics import TOPICS, BY_SLUG, PAPERS
-from gen import site, pdf, mocks, pastidx, chem, legacy
+from gen import site, pdf, mocks, pastidx, chem, legacy, why
 from gen.model import Q, M, P
 
 SITE = os.path.join(ROOT, "site")
@@ -47,6 +47,9 @@ def load_bank():
     for m in ms:
         for k, v in ENHANCE_M.get(m.id, {}).items():
             setattr(m, k, list(m.figs) + list(v) if k == "figs" else v)
+        extra = " ".join(why.PRACTICE.get(m.id, []))
+        if not m.why.endswith(extra):                    # load_bank runs more than once
+            m.why += "<br>" + extra
     balance(ms)
     enhance(qs)
     return qs, ms
@@ -133,6 +136,8 @@ def validate(qs, ms):
             errs.append(f"{m.id}: {len(m.options)} options")
         if not m.why:
             errs.append(f"{m.id}: no explanation")
+        if m.id not in why.PRACTICE:
+            errs.append(f"{m.id}: not in bank/why/practice_*.txt")
         if len(set(m.options)) != 4:
             errs.append(f"{m.id}: duplicate options")
     if errs:

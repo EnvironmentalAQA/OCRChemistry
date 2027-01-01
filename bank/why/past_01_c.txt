@@ -1,0 +1,196 @@
+## 01-JUN23-1
+More moles means more molecules, so divide each mass by M.
+A: 35.0 / 26.0 = 1.35 mol. B: 45.0 / 30.0 = 1.50 mol. C: 60.0 / 58.0 = 1.03 mol. D: 100.0 / 78.0 = 1.28 mol.
+The greatest mass (D) does not give the most molecules, because each {C6H6} molecule is heavier.
+## 01-JUN23-2
+All the oxygen in the water came from the oxide: n(O) = 0.235 / 18.0 = 0.01306 mol, which is 0.209 g.
+Mass of Mn = 0.688 – 0.209 = 0.479 g, so n(Mn) = 0.479 / 54.9 = 0.00873 mol.
+O : Mn = 0.01306 / 0.00873 = 1.5 : 1 = 3 : 2, so the formula is {Mn2O3}.
+For comparison, O : Mn would be 1 in A, 2 in B and 1.33 in D. Do not round 1.5 to a whole number.
+## 01-JUN23-3
+One formula unit contains 1 + (2 × 2) = 5 H atoms. n = 2.50 / 216.0 = 0.01157 mol.
+H atoms = 0.01157 × 5 × 6.02 × 10^23 = 3.48 × 10^22.
+A: counts 1 H, missing the water of crystallisation.
+B: counts 3 H, using only one water molecule.
+C: counts 4 H, missing the H in {CaHAsO4}.
+## 01-JUN23-4
+n(HCl) = 0.0400 × 0.200 = 0.00800 mol. n(NaOH) = 0.0600 × 0.100 = 0.00600 mol.
+HCl left = 0.00200 mol and NaCl formed = 0.00600 mol, both in 100.0 cm^3.
+[HCl] = 0.0200 and [NaCl] = 0.0600 mol dm^-3.
+D: has the two values the wrong way round. NaCl comes from the limiting reagent (NaOH).
+## 01-JUN23-5
+HCN is linear, but the two ends are different. The H–C and C≡N dipoles do not cancel, so the molecule is polar.
+B: trigonal planar with three identical bonds, so the dipoles cancel.
+C: linear with two identical bonds, so the dipoles cancel.
+D: {F2C=CF2} is symmetrical, so the dipoles cancel.
+## 01-JUN23-6
+Li is 1s^2 2s^1. Two electrons are removed, and the third comes from the 1s shell. It is very close to the nucleus with no shielding and there are no other electrons left to repel it, so it is the hardest to remove.
+B, C, D: the third electron comes from the second shell, which is further out and shielded by 1s^2.
+## 01-JUN23-7
+The half-life of a first order reaction is constant. It does not depend on the concentration, so it is still 16 minutes.
+C: would be the answer if half-life were inversely proportional to concentration, as it is for second order.
+## 01-JUN23-8
+The energy needed depends on the attraction between the ions, which is greatest for small ions with high charges. MgO has {Mg^2+} and {O^2-}, both 2+/2–, so it has the strongest attraction.
+A: 1+/1–, the weakest attraction here.
+B: 1+/2–. C: 2+/1–. Each has only one doubly charged ion.
+## 01-JUN23-9
+For 1 mol: {SO2}(g) + ½{O2}(g) -> {SO3}(l)
+∆S = 96 – (248 + ½ × 204) = 96 – 350 = –254 J K^-1 mol^-1.
+A: this is the value for 2 mol of {SO3}.
+C, D: have the wrong sign. Gases become a liquid, so entropy must fall.
+## 01-JUN23-10
+[{H^+}] = √(K_a × [HA]) = √(1.60 × 10^-4 × 0.015) = 1.55 × 10^-3 mol dm^-3.
+Percentage dissociation = 1.55 × 10^-3 / 0.015 × 100 = 10.3%.
+B: divides K_a by the concentration without finding [{H^+}] first.
+A: is just K_a × 100.
+## 01-JUN23-11
+Carbonate + acid: {CO3^2-} + 2{H^+} -> {CO2} + {H2O}, so there is effervescence.
+Silver nitrate + HCl: {Ag^+} + {Cl^-} -> AgCl(s), so there is a white precipitate.
+A, B: miss the {CO2} from the carbonate.
+B, C: forget that hydrochloric acid contains {Cl^-} ions. This is why HCl must not be used to acidify a halide test.
+## 01-JUN23-12
+Li is oxidised at the negative electrode: Li -> {Li^+} + {e^-}. Add this to {Li^+} + {CoO2} + {e^-} -> {LiCoO2} and cancel {Li^+} and {e^-} to get Li + {CoO2} -> {LiCoO2}.
+A: E_cell = 1.16 – (–3.04) = 4.20 V.
+B: this is the reverse of the reaction at the positive electrode. It happens when the cell is charged.
+D: Co changes from +4 in {CoO2} to +3 in {LiCoO2}.
+## 01-JUN23-13
+All <b>molecules</b> have London forces, whatever other forces they also have.
+Statement 1 is true: {C2H6} is simple molecular.
+Statement 2 is true: {H2O} has hydrogen bonds, but it has London forces too.
+Statement 3 is false: Si is giant covalent, with no separate molecules.
+## 01-JUN23-14
+Statement 1 is true: the complex is square planar, so the angles are 90°.
+Statement 2 is false: {NH3} is neutral and there are two {Cl^-}, so Pt is +2.
+Statement 3 is false: it has cis and trans forms, but a flat molecule can be superimposed on its mirror image, so there are no optical isomers.
+## 01-JUN23-15
+Statement 1 is true: Cl goes from +3 to 0 (reduced) and F goes from –1 to 0 (oxidised).
+Statement 2 is true: cooling shifts the equilibrium in the exothermic direction, to the left, towards colourless {ClF3}.
+Statement 3 is false: 2 mol of gas becomes 4 mol of gas, so entropy increases.
+## 01-JUN24-1
+There are four electrons in three p orbitals of equal energy. Put one in each first, then pair the fourth with opposite spin.
+A, C: two electrons in the same orbital must have opposite spins.
+B: pairs up two orbitals while leaving one empty.
+## 01-JUN24-2
+Hydrogen bonds are the strongest intermolecular forces in water, so extra energy is needed to melt and boil it. In ice they hold the molecules apart in an open lattice, which makes ice less dense.
+A: covalent bonds within the molecules do not break on melting or boiling.
+C: London forces are present but weak, and they do not explain the open structure of ice.
+D: water has no ions in a lattice.
+## 01-JUN24-3
+Atom economy = M_r of iron formed / total M_r of reactants × 100.
+A: 111.6/243.6 = 45.8%. B: 111.6/165.6 = 67.4%. C: 223.2/319.2 = 69.9%. D: 223.2/355.2 = 62.8%.
+C is the highest. It is the only one with no extra reactant, so the only waste is oxygen.
+## 01-JUN24-4
+An antacid neutralises stomach acid, so it must be a base. {OH^-} ions react with {H^+}: {Mg(OH)2} + 2HCl -> {MgCl2} + 2{H2O}.
+A, C, D: chlorides, nitrates and sulfates are neutral salts and do not react with {H^+} in this way.
+## 01-JUN24-5
+Boiling separates molecules. Down the group the molecules have more electrons, so London forces get stronger and need more energy to overcome.
+A: covalent bonds do not break during boiling.
+B, D: true trends down the group, but they do not affect the forces between molecules.
+## 01-JUN24-6
+In disproportionation the <b>same element</b> is both oxidised and reduced. In D, Cl is oxidised (–1 to 0) but it is Mn that is reduced (+4 to +2), so D is not disproportionation.
+A, B: Cl goes from 0 to both +1 and –1.
+C: Cl goes from +5 to both +7 and –1.
+## 01-JUN24-7
+Enthalpy of neutralisation is per mole of <b>water</b> formed.
+n({H2SO4}) = 0.025 × 1.00 = 0.025 mol, which makes 0.050 mol {H2O}. ∆_neutH = –2.8 / 0.050 = –56 kJ mol^-1.
+C: divides by the moles of acid (–2.8 / 0.025).
+D: multiplies by 2 instead of dividing.
+## 01-JUN24-8
+A catalyst provides an alternative route with a lower activation energy. The distribution of energies is unchanged, but the E_a line moves to the left, so more molecules now have at least that energy.
+A, D: each has one half right. A lower E_a must go with a greater proportion.
+C: describes the opposite of a catalyst.
+## 01-JUN24-9
+Gradient = –E_a/R, so E_a = 16 000 × 8.314 = 133 024 J mol^-1 = +133 kJ mol^-1.
+D: this is the value in J mol^-1. The question asks for kJ mol^-1.
+A, C: divide by R instead of multiplying.
+## 01-JUN24-10
+Zero order means changing the concentration has no effect on the rate, so the rate–concentration graph is a horizontal line.
+A: this is the zero order shape on a <b>concentration–time</b> graph. Check the axes before you choose.
+B: first order.
+C: second order.
+## 01-JUN24-11
+At equilibrium the concentrations stop changing. C is the first point at which both lines become horizontal.
+B: the concentrations are <b>equal</b> here, but they are still changing. Equilibrium means constant, not equal.
+D: the system is at equilibrium, but it was reached earlier, at C.
+A: this is the start of the reaction.
+## 01-JUN24-12
+A buffer needs a weak acid and its conjugate base. {CH3COONa} supplies {CH3COO^-}, the conjugate base of {CH3COOH}.
+B: another weak acid, not the conjugate base.
+C: a strong acid, which adds no {CH3COO^-}.
+D: {Cl^-} is not the conjugate base of ethanoic acid and does not react with {H^+}.
+## 01-JUN24-13
+Green precipitate with NaOH: {Fe(OH)2}, so {Fe^2+} is present. White precipitate with {Ba^2+}: {BaSO4}, so {SO4^2-} is present. The salt is {FeSO4}.
+A, B: {Cu^2+} gives a blue precipitate.
+C: {Cl^-} gives no precipitate with {Ba^2+}.
+## 01-JUN24-14
+Statement 1 is true: gaining one electron gives {Cl^-} with a full outer shell, [Ne]3s^2 3p^6.
+Statements 2 and 3 are false: chlorine does not lose its outer electrons to form 2+ or 5+ ions, because far too much energy would be needed. In compounds such as {NaClO3}, +5 is an oxidation number, not the charge on a real ion.
+## 01-JUN24-15
+Statement 1 is false: elements are arranged by <b>atomic (proton) number</b>.
+Statement 2 is true: elements in a group have the same number of outer-shell electrons.
+Statement 3 is true: for example, iron is used in the Haber process.
+## 01-JUN25-1
+Isotopes have the same number of protons and different numbers of neutrons. X and Z both have 18 protons, with 18 and 19 neutrons.
+A, B: these have the same number of neutrons but different numbers of protons, so they are different elements.
+D: Y and Z have the same mass number (37) but different proton numbers.
+## 01-JUN25-2
+Mass of water = 11.895 – 6.495 = 5.400 g, so n({H2O}) = 5.400 / 18.0 = 0.300 mol.
+n({CoCl2}) = 6.495 / 129.9 = 0.0500 mol.
+x = 0.300 / 0.0500 = 6.
+## 01-JUN25-3
+The second electron affinity is {O^-}(g) + {e^-} -> {O^2-}(g). The electron is being added to an ion that is already negative. They repel, so energy must be put in.
+A: the electron goes into the same 2p sub-shell as before, so this is not the reason.
+C, D: removing electrons is ionisation, not electron affinity.
+## 01-JUN25-4
+n(HCl) = 0.0250 × 0.115 = 2.875 × 10^-3 mol, so n({Ba(OH)2}) = 1.4375 × 10^-3 mol.
+Volume = 1.4375 × 10^-3 / 0.250 = 5.75 × 10^-3 dm^3 = 5.75 cm^3.
+B: leaves out the 1 : 2 ratio.
+C: doubles the moles instead of halving them.
+D: has the two concentrations swapped over.
+## 01-JUN25-5
+The rate at one moment is the gradient of a <b>tangent</b> drawn at that point. At 30 s the tangent rises by about 24 cm^3 for every 20 s, so the rate is about 1.2 cm^3 s^-1.
+C: this is 64 / 30, the <b>average</b> rate over the first 30 s. It is too high because the reaction slows down.
+## 01-JUN25-6
+Bonds made: 2 C=O + 4 O–H = 2(805) + 4(464) = 3466. Bonds broken: 4 C–H + 2 O=O = 4E + 996.
+–730 = (4E + 996) – 3466, so 4E = 1740 and E = +435 kJ mol^-1.
+A: divides by 4 a second time.
+## 01-JUN25-7
+From HCl to HI the number of electrons increases, so London forces get stronger and more energy is needed to separate the molecules.
+A: covalent bonds do not break on boiling, and the H–X bond actually gets weaker.
+B: these molecules do not form hydrogen bonds. H must be bonded to N, O or F.
+D: the H–X bond gets less polar down the group, so permanent dipole interactions get weaker.
+## 01-JUN25-8
+Titre = 29.35 – 2.60 = 26.75 cm^3. Two readings are taken, so the uncertainty is 2 × 0.05 = 0.10 cm^3.
+Percentage uncertainty = 0.10 / 26.75 × 100 = 0.37%.
+B: uses only one reading (0.05 / 26.75).
+A, C: divide by the final reading instead of the titre.
+## 01-JUN25-9
+The rate equation contains only the species in the slow (rate-determining) step: one {H2} and one ICl. So rate = k[{H2}][ICl].
+A: uses the fast step.
+C: uses the overall equation. Balancing numbers in the overall equation do not give the orders.
+D: HI is an intermediate made in the slow step, so it does not appear.
+## 01-JUN25-10
+Reduction happens at the positive electrode, so electrons must be on the left. In alkali the equation is ½{O2} + {H2O} + 2{e^-} -> 2{OH^-}. Adding it to the negative electrode half-equation gives the overall equation.
+A, B: have electrons on the right, which is oxidation.
+D: contains {H2}, which reacts at the other electrode, and it does not balance.
+## 01-JUN25-11
+A reducing agent loses electrons, so it must be a species on the right of a half-equation (Mg or Pb). The system with the more negative E^ө loses electrons more readily, so the answer is Mg(s).
+A, C: {Mg^2+} and {Pb^2+} gain electrons, so they are oxidising agents.
+D: Pb is a reducing agent, but a weaker one.
+## 01-JUN25-12
+t_{1/2} = ln 2 / k = 0.693 / (6.19 × 10^-3) = 112 s.
+A: multiplies ln 2 by k instead of dividing. A half-life of 0.004 s does not fit such a small k.
+B: uses log 2 (0.301) instead of ln 2.
+D: uses 2 / k.
+## 01-JUN25-13
+Ethanoic acid is weak and NaOH is strong, so the equivalence point is above pH 7. The vertical section of the titration curve runs from about pH 7 to 11, so the indicator range must lie inside it: 9.4–10.6.
+A, B: change colour too early, before all the acid has reacted.
+D: changes colour too late, after the vertical section.
+## 01-JUN25-14
+Statement 1 is true: barium's outer electrons are 6s^2.
+Statement 2 is true: reactivity increases down Group 2.
+Statement 3 is false: barium has more shells and more shielding, so its first ionisation energy is <b>lower</b> than that of magnesium. That is why it is more reactive.
+## 01-JUN25-15
+Statement 1 is true: {NH3} is neutral, so Cr is +3. With six {OH^-}, Cr – 6 = –3, so Cr is +3 again.
+Statement 2 is true: {[Cr(NH3)6]^3+} is purple and {[Cr(OH)6]^3-} is dark green.
+Statement 3 is false: both have six coordinate bonds.

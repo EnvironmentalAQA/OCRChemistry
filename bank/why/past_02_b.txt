@@ -1,0 +1,201 @@
+## 02-NOV20-1
+Chain: 5 carbons with C=C starting at C2 and Br on C3, so 3-bromopent-2-ene.
+Left carbon: {CH3} > H, at the top. Right carbon: Br > {CH2CH3}, at the bottom. Opposite sides, so it is E.
+B, D: pent-3-ene is numbered from the wrong end. C=C takes the lowest possible number.
+C: ethyl is on the same side as {CH3}, but Br has the higher priority, not the larger carbon group.
+## 02-NOV20-2
+A σ-bond is a head-on overlap of orbitals directly between the nuclei. A π-bond is a sideways overlap above and below, so it is weaker.
+A: both bonds are between two identical carbon atoms, so neither is polar.
+C: the angle is about 109.5° in ethane and about 120° in ethene.
+D: sideways overlap of p orbitals makes a π-bond.
+## 02-NOV20-3
+{CN^-} would substitute the halogen in a haloalkane, but this molecule has only OH and COOH groups, so it does not do this.
+B: ethanol and an acid catalyst esterify the COOH group.
+C: the acid anhydride esterifies the OH group.
+D: concentrated {H2SO4} catalyses elimination of water from the alcohol, or esterification between the two groups.
+## 02-NOV20-4
+C has a secondary alcohol and a ketone, {C5H10O2}. Oxidation turns the alcohol into a second ketone and removes 2 H, giving {C5H8O2}.
+A: the tertiary alcohol does not react, but the aldehyde becomes COOH, giving {C5H10O3}.
+B: the alcohol becomes a ketone and the aldehyde becomes COOH, giving {C5H8O3}.
+D: both groups become COOH, giving {C5H8O4}.
+## 02-NOV20-5
+Propene is {CH2=CHCH3}. On polymerisation the π-bond opens, so the chain has only single bonds, with a {CH3} on every second carbon.
+A, B: still have C=C bonds in the chain. Addition polymers of alkenes are saturated.
+C: has no side groups, so it is poly(ethene).
+## 02-NOV20-6
+Dehydration gives an alkene. E/Z isomers need two different groups on <b>each</b> carbon of C=C.
+D: heptan-4-ol gives only hept-3-ene, which has E and Z forms.
+A: gives 3-methylbut-1-ene and 2-methylbut-2-ene. Each has a C=C carbon with two identical groups.
+B: gives only pent-1-ene, which ends in {=CH2}.
+C: gives 2-methylhex-1-ene and 2-methylhex-2-ene, neither with E/Z isomers.
+## 02-NOV20-7
+Both are acids, and both are strong enough to react with a strong base such as KOH.
+B: bromine reacts with phenol but not with ethanoic acid.
+C: carbonates react with ethanoic acid, but phenol is too weak an acid.
+D: methanol esterifies ethanoic acid. Phenol does not react with it in this way.
+## 02-NOV20-8
+Count the carbon environments.
+C: three equivalent {CH3}, the C they are joined to, {CH2} and COOH, which makes 4.
+A: {(CH3)2}, CH, CH, {CH3} and COOH, which makes 5.
+B: {(CH3)2}, CH, {CH2}, C=O and {OCH3}, which makes 5.
+D: {CH3}, {CH2}, C, {(CH3)2} and COOH, which makes 5.
+## 02-NOV20-9
+The first word (ethyl) is the group joined to O: –{COOCH2CH3}. The acid part is 3-methylbutanoate: four carbons counted from the C=O, with {CH3} on C3, which is {(CH3)2CHCH2COO}–.
+A: has the two parts reversed (3-methylbutyl propanoate).
+B: is a propanoate.
+C: is ethyl <b>2</b>-methylbutanoate.
+## 02-NOV20-10
+Alicyclic means the isomers contain a non-aromatic ring. Work down from the largest ring:
+cyclopentane, methylcyclobutane, ethylcyclopropane, 1,1-dimethylcyclopropane and 1,2-dimethylcyclopropane. That makes 5.
+The ones most often missed are the two dimethylcyclopropanes. The question asks for structural isomers, so do not count cis and trans forms separately.
+## 02-NOV20-11
+n(C) = n({CO2}) = 3.38 / 44.0 = 0.0768 mol. Mass of C = 0.922 g, so mass of H = 1.00 – 0.922 = 0.078 g, which is 0.078 mol.
+C : H = 0.0768 : 0.078 = 1 : 1, so the empirical formula is CH.
+Check with percentages: {CH2} is only 85.7% carbon, but this sample is 92.2% carbon.
+## 02-NOV20-12
+Count 18 carbons: 17 in the four rings and one {CH3}. A saturated open chain would be {C18H38}.
+Take away 2 H for each ring and each double bond: 4 rings + 3 double bonds in the benzene ring = 7, so 38 – 14 = 24 H.
+The formula is {C18H24O2}.
+B, C, D: miss one or more of the rings or double bonds.
+## 02-NOV20-13
+Statement 1 is true: each component has its own retention time, which is compared with known values.
+Statement 2 is true: the area under a peak is proportional to the amount of that component.
+Statement 3 is true: a calibration curve, made from known concentrations, converts peak area to concentration.
+## 02-NOV20-14
+Statement 1: {CH3CH2CH2Cl} + {OH^-} -> {CH3CH2CH2OH} + {Cl^-}. This gives propan-1-ol.
+Statement 2: propyl methanoate + water gives methanoic acid and propan-1-ol.
+Statement 3: nitrile hydrolysis gives a carboxylic acid, here propanoic acid, so there is no alcohol.
+## 02-NOV20-15
+Acylation puts a C=O directly on the benzene ring.
+Compound 1: no. There is a {CH2} between the ring and the C=O.
+Compound 2: yes. C=O is on the ring, and the acyl chloride would be HCOCl.
+Compound 3: yes. C=O is on the ring, and the acyl chloride is {CH3COCl}.
+## 02-NOV21-1
+Find the different types of H in {(CH3)2CHCH2CH3}: the two equivalent {CH3} groups, the CH, the {CH2} and the end {CH3}. Replacing one H of each type gives 4 structural isomers.
+D: counts the two equivalent {CH3} groups separately.
+## 02-NOV21-2
+Draw {(CH3)2C=CHCH(CH3)CH2CH3}.
+C2 has two identical {CH3} groups, so there is no E/Z isomerism.
+C4 has four different groups (H, {CH3}, {C2H5} and the alkenyl group), so it is chiral and shows optical isomerism.
+A, C: having a C=C is not enough. Each carbon of C=C needs two different groups.
+## 02-NOV21-3
+Moles of C atoms = mass / M × number of C atoms.
+A: 20.0/94.0 × 6 = 1.28. B: 30.0/74.0 × 3 = 1.22. C: 40.0/44.0 × 2 = 1.82. D: 50.0/32.0 × 1 = 1.56.
+D has the greatest mass and the most molecules, but only one C in each molecule.
+## 02-NOV21-4
+Incomplete combustion makes CO and water. {C4H9OH} has 4 C and 10 H, so it forms 4CO + 5{H2O}, which contains 9 O. The alcohol already supplies 1 O, so 8 O are needed, which is 4{O2}.
+A, B: hydrogen gas is not a product of combustion.
+D: forgets the O atom in the alcohol.
+## 02-NOV21-5
+HCN adds across the C=O: {C6H10O} + HCN -> {C7H11NO}.
+A: {CN^-} is a nucleophile, so it <b>donates</b> an electron pair.
+B: the mechanism is <b>nucleophilic</b> addition.
+C: the product has two chiral centres: the C with OH and CN, and the C with {CH3}.
+## 02-NOV21-6
+Alkaline hydrolysis of an ester gives the salt of the acid and the alcohol: {CH3CH2COONa} + {CH3OH}.
+A: these are the products of <b>acid</b> hydrolysis.
+C, D: methanol is too weak an acid to react with NaOH(aq), so {CH3ONa} does not form.
+## 02-NOV21-7
+OH leaves with an H from a <b>neighbouring</b> carbon, so C=C must include the carbon that held the OH. In A the C=C joins that carbon to the ring {CH2} on its other side.
+B, D: the C=C starts at the carbon carrying {CH3}, which is not next to the C–OH carbon.
+C: the C=C goes to the side chain and does not include the C–OH carbon.
+## 02-NOV21-8
+An angle of 120° needs a carbon with three bonding regions and no lone pairs, such as the C of C=O in the ester {CH3COOCH2CH2CH3}.
+A: the C of C≡N is linear (180°) and the other carbons are 109.5°.
+B, D: all carbons are tetrahedral (109.5°). The angles at O (104.5°) and N (107°) are smaller.
+## 02-NOV21-9
+C is a nucleophilic substitution: {NH3} replaces Cl. No hydrogen is added overall and no oxygen is removed.
+A: {NO2} -> {NH2} loses O and gains H, so it is reduction (Sn and concentrated HCl).
+B: C≡N gains 4 H, so it is reduction ({H2} and Ni).
+D: ketone -> secondary alcohol gains 2 H, so it is reduction ({NaBH4}).
+## 02-NOV21-10
+The more strongly adsorbed compound moves more slowly, so it is the lower spot.
+R_f = distance moved by spot / distance moved by solvent front, both measured from the origin = about 1/4 = 0.25.
+B: compares the distance moved with the distance from the spot to the solvent front.
+C, D: are too large for the lower spot. The upper spot has R_f of about 0.75.
+## 02-NOV21-11
+The spectrum has a broad O–H (alcohol) at about 3400 cm^-1 and a strong C=O at about 1710 cm^-1. D has both.
+A: has C=O but no O–H.
+B: a carboxylic acid O–H is much broader, at 2500–3300, and overlaps the C–H peaks.
+C: has O–H but no C=O.
+## 02-NOV21-12
+m/z = 29 is {CH3CH2^+} or {CHO^+}, both of which can form from {CH3CH2CHO}. Propanone has only {CH3} groups joined to C=O, so it cannot form either.
+A: {CH3^+} can come from both.
+C: m/z = 43 is {CH3CO^+}, the main fragment of propanone.
+D: both have a molecular ion at 58 because they are isomers.
+## 02-NOV21-13
+Compound 1: C=O, the two {CH2} next to it, the next two {CH2} and the {CH2} opposite, which makes 4.
+Compound 2: butanone has no symmetry, so its 4 carbons give 4 peaks.
+Compound 3: {CH3}, the two ring carbons holding {CH3} and the other four ring carbons, which makes 3.
+## 02-NOV21-14
+Statement 1 is false: the enthalpy change of hydrogenation is <b>less</b> exothermic than expected (–208 compared with –360 kJ mol^-1).
+Statement 2 is true: a Kekulé structure with C=C bonds would react with bromine without a catalyst.
+Statement 3 is true: a Kekulé structure would have short C=C and longer C–C bonds.
+Read statement 1 carefully. One changed word makes it false.
+## 02-NOV21-15
+Compound 1: phenol is a weak acid and is neutralised by NaOH.
+Compound 2: benzoic acid is neutralised by NaOH.
+Compound 3: the Br is on a {CH2}, not on the ring, so it is a haloalkane and {OH^-} substitutes the Br.
+## 02-JUN22-1
+The rate depends on how easily the carbon–halogen bond breaks. C–Cl is stronger than C–Br, so RCl reacts more slowly.
+A: the rates are the right way round, but the reason is wrong. Bond enthalpy matters, not polarity.
+C, D: have the order of rates reversed.
+## 02-JUN22-2
+Photodegradable polymers are designed to break down when they absorb UV, which reduces plastic waste.
+A: it is <b>UV</b> that breaks C–Cl bonds in CFCs and leads to ozone breakdown.
+C: global warming is linked to <b>infrared</b> absorption by C=O, O–H and C–H bonds.
+D: modern breathalysers use <b>infrared</b>.
+## 02-JUN22-3
+Every bond contains one σ-bond, including the bonds in the ring. {C6H5CH3} has 6 ring C–C, 1 C–{CH3}, 5 ring C–H and 3 C–H in {CH3}, so 6 + 1 + 5 + 3 = 15.
+A: counts only the C–C bonds.
+C: this is the number for benzene (6 C–C + 6 C–H).
+## 02-JUN22-4
+N is bonded directly to C=O, so together they form an amide (tertiary). The OH is on a {CH2}, so it is an alcohol.
+B, C: a carboxylic acid needs OH on the same carbon as C=O. Here there is a {CH2} between them.
+C, D: N next to C=O is part of an amide, so it is not counted as an amine or the C=O as a ketone.
+## 02-JUN22-5
+Look for carbons with four different groups: the two ring-junction carbons with {CH3}, the two ring-junction CH carbons, the C–F, the CH–OH, the C bonded to OH and the side chain, and the CH with {CH3} in the five-membered ring. That makes 8.
+Carbons in C=C or C=O, and all the {CH2} groups, are not chiral.
+## 02-JUN22-6
+Atom economy = mass of ethene / total mass of products × 100.
+A: 84/142 = 59%. B: 56/86 = 65%. C: 28/64.5 = 43%. D: 28/46 = 61%.
+Remember to include the balancing number for ethene (×3 in A and ×2 in B).
+## 02-JUN22-7
+n({H2O}) = 5.40 / 18.0 = 0.300 mol, so n(H atoms) = 0.600 mol.
+H atoms in each molecule = 0.600 / 0.050 = 12, which is {C5H12}.
+A: {C2H6} comes from using 6, the moles of <b>water</b> per mole of alkane, as the number of H atoms.
+## 02-JUN22-8
+Paracetamol is {C8H9NO2}: 8 C, 9 H (3 in {CH3}, 1 on N, 4 on the ring, 1 in OH), 1 N and 2 O. M = 151.0 g mol^-1.
+Mass = 3.31 × 10^-3 × 151.0 = 0.500 g = 500 mg.
+A, B, D: these masses come from miscounting the hydrogen atoms.
+## 02-JUN22-9
+Each C=C reacts with 1 {H2}, and C≡N reacts with 2 {H2} to form {CH2NH2}. In total 1 + 1 + 2 = 4 mol {H2} per mole.
+n({H2}) = 0.0500 × 4 = 0.200 mol, so volume = 0.200 × 24.0 = 4.80 dm^3.
+A: ignores the C≡N.
+B: counts only one {H2} for C≡N.
+## 02-JUN22-10
+Butyl propanoate + NaOH -> sodium propanoate + butan-1-ol. Sodium propanoate is {CH3CH2COONa}, which is {C3H5O2Na}.
+D: is sodium butanoate. The butyl group is in the alcohol part, not the acid part.
+A, C: alcohols are not converted to their sodium salts by NaOH(aq).
+## 02-JUN22-11
+There is a strong C=O at about 1740 cm^-1, a strong C–O at about 1200 cm^-1 and no broad peak above 3000 cm^-1, so there is no O–H or N–H. That fits an ester.
+A: would show O–H and has no C=O.
+C, D: would show N–H at 3300–3500 cm^-1.
+## 02-JUN22-12
+A triplet needs 2 H on the neighbouring carbon.
+A: the two {CH3} groups are in different environments and each is next to a {CH2}, so there are two triplets (and two quartets).
+B: symmetrical, so there is one triplet and one quartet.
+C: symmetrical. The {CH2} groups are equivalent, so they give a singlet.
+D: the outer {CH2} groups give one triplet and the middle {CH2} gives a quintet.
+## 02-JUN22-13
+A propagation step starts with one radical and ends with one radical.
+Statement 1 is correct: it is the second propagation step.
+Statement 2 is wrong: H• does not form. The step is {C5H12} + Cl• -> {C5H11}• + HCl.
+Statement 3 is termination: two radicals combine.
+## 02-JUN22-14
+A nucleophile is an electron pair donor, so look for a lone pair.
+{NH3} and {CH3NH2} have a lone pair on N, and {OH^-} has lone pairs on O. All three are nucleophiles. A nucleophile does not have to be negatively charged.
+## 02-JUN22-15
+Statement 1: 3-methylbutan-2-ol has {(CH3)2}, CH, CHOH and {CH3}, which makes 4.
+Statement 2: 2-methylbutan-2-ol has {(CH3)2}, C–OH, {CH2} and {CH3}, which makes 4.
+Statement 3: 2-methylbutan-1-ol has no equivalent carbons, so it gives 5.

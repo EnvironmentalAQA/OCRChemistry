@@ -1,0 +1,110 @@
+## 421-M01
+Count the carbons attached to the C–OH carbon: 2-methylpropan-1-ol has one (primary), and butan-2-ol and pentan-3-ol have two (secondary). A branch in the chain does not by itself make an alcohol tertiary.
+## 421-M02
+Pentanal and pentanoic acid would come from the primary alcohol pentan-1-ol. Pent-2-ene is made by dehydration with a hot concentrated acid, not by an oxidising agent.
+## 421-M03
+{Br2} adds to alkenes and HBr with UV suggests radical chemistry. {AgBr} is insoluble and does not supply HBr.
+## 421-M04
+Distillation removes the aldehyde as soon as it forms, so it is not oxidised further. Reflux keeps it in the flask, so it goes on to the carboxylic acid.
+## 421-M05
+An answer of 2 counts the two positions of the C=C but misses that pent-2-ene has E and Z forms. Pent-1-ene has two H on C1, so it has no stereoisomers.
+## 421-M06
+Ethanol dissolves in water but does not react with it. Ethanol does have stronger London forces and a higher M_r than ethane, but neither makes it dissolve in water.
+## 421-M07
+With 2[O] the product is ethanoic acid, which is the full oxidation. {C2H4} + {H2O} is dehydration. In [O] equations the hydrogen always leaves as {H2O}, never as {H2}.
+## 421-M08
+Look at each carbon next to the C–OH: every different one with an H can give a different alkene. Then check each alkene for E/Z isomers.
+## 412-M01
+Pentane is unbranched but has one carbon fewer. 2-Methylbutane and 2,2-dimethylpropane are branched {C5H12} isomers: branching gives fewer points of contact, so they boil even lower.
+## 412-M02
+{Cl2} -> 2Cl• is initiation: a molecule makes two radicals. The two equations where radicals join to form a molecule are termination.
+## 412-M03
+107° is for three bonding pairs and one lone pair, and 120° is for a trigonal planar carbon, as in an alkene. 90° is the angle in a flat drawing, not in the real shape.
+## 412-M04
+Both end carbons of propane are equivalent, so 1-chloropropane and 3-chloropropane are the same compound. Counting them separately gives 3.
+## 412-M05
+C–H bonds are almost non-polar, since C and H have similar electronegativities. Alkanes contain only σ-bonds. Being a gas is a physical property and does not explain reactivity.
+## 412-M06
+2.40 dm^3 uses a 1 : 1 ratio and 7.20 dm^3 uses the 3 in front of {CO2}. Balance O last: 3{CO2} + 4{H2O} needs 10 O, which is 5{O2}.
+## 412-M07
+Direct overlap puts electron density on the line between the nuclei, so either end can rotate without breaking the bond. Sideways overlap in a π-bond is less effective, so the π-bond is weaker and stops rotation.
+## 412-M08
+The other radical pairs give {C2H5Cl} or {Cl2}. Forming {C2H5}–{C2H5} is evidence for the radical mechanism.
+## 413-M01
+1-Bromo-2-methylpropane is the minor product, from the less stable primary carbocation. The dibromo compound needs {Br2}, and 2-bromobutane has a different carbon skeleton.
+## 413-M02
+Propene and but-1-ene have two H on C1, and 2-methylbut-2-ene has two {CH3} on C2. If either carbon of the C=C has two identical groups, there are no E/Z isomers.
+## 413-M03
+{H2} with Ni gives ethane. NaOH(aq) does not react with alkenes: it makes alcohols from <b>haloalkanes</b>. Dichromate is used to oxidise alcohols, not to make them from alkenes.
+## 413-M04
+Substitution would replace an atom, but here both Br atoms add and nothing leaves. Radical substitution is the reaction of <b>alkanes</b>. Alkenes are electron-rich, so they attract electrophiles, not nucleophiles.
+## 413-M05
+The C=C must not appear in the repeat unit. The side group hangs off the chain, so CN is never part of the backbone, and each repeat unit has just one CN.
+## 413-M06
+Sideways overlap above and below the plane locks the two carbons in place, which is why E/Z isomers exist. The C=C bond overall is stronger than C–C, but the π part breaks first.
+## 413-M07
+The compound with Br and Cl on opposite sides is the E isomer. The other two structures have the atoms joined in a different order, so they are not 1-bromo-2-chloropropene at all.
+## 413-M08
+Photodegradable polymers can still be made from crude oil, and they still release {CO2} when burned. Breaking down in light makes them harder to recycle, not easier.
+## 411-M01
+1,3-Dimethylpentane is not a valid name: a methyl on C1 just makes the chain longer. 2-Methylhexane has a six-carbon chain, and 2,2-dimethylpentane has both methyls on the same carbon.
+## 411-M02
+Benzene is a ring but it is aromatic. Hexane has no ring, so it is aliphatic.
+## 411-M03
+An answer of 6 usually counts one isomer twice, such as 3-methylpentane drawn from the other end, or a bent version of hexane. Name each structure to check.
+## 411-M04
+The other three each make a positive and a negative ion, because one atom takes <b>both</b> electrons. That is heterolytic fission.
+## 411-M05
+{C4H10} is the molecular formula. {CH2} is the empirical formula of alkenes, and {CH3} that of ethane.
+## 411-M06
+The others are butan-1-ol (OH on the end carbon), 2-methylpropan-1-ol (branched) and butanone (C=O, not OH).
+## 411-M07
+C_nH_{2n+2} is an alkane and C_nH_{2n} an alkene or cycloalkane. Check with methyl, {CH3}: n = 1 gives 2n + 1 = 3.
+## 411-M08
+Having the same functional group is why members of a series have similar chemical reactions. Boiling point rises along the series as London forces get stronger.
+## 422-M01
+The order is C–I, C–Br, C–Cl, C–F from fastest to slowest. Fluorine makes the most polar bond, which might suggest fluoroalkanes react fastest, but experiments show that bond strength matters more.
+## 422-M02
+Br is on C2, so OH ends up on C2, not C1. Propanone would need an oxidising agent as well. Propene would form by elimination, which is favoured by ethanolic alkali, not aqueous.
+## 422-M03
+{H2O}, {NH3} and {OH^-} all have a lone pair to donate. The positive charge on {NO2^+} is the clue.
+## 422-M04
+The equation that starts with {CF2Cl2} is initiation by UV, and Cl• + Cl• is termination. {O3} -> {O2} + O is the natural breakdown by UV and involves no chlorine radical.
+## 422-M05
+C–F is the <b>more</b> polar bond, so polarity is not the reason. What matters is whether UV has enough energy to break the bond, and C–F is too strong.
+## 422-M06
+A curly arrow starts at a lone pair or a bond and ends where the new bond forms. A second arrow, from the C–Br bond to Br, shows the bond breaking.
+## 422-M07
+The white precipitate is AgCl, from the {Cl^-} released. Water is the nucleophile, and ethanol is there as a solvent so that everything mixes.
+## 422-M08
+Adding the two steps gives {O3} + O -> 2{O2}. The other equations either do not react with O atoms, or make ozone instead of destroying it.
+## 424-M01
+Around 1700 cm^-1 is C=O, which both compounds have. 2850–3100 cm^-1 is C–H, in nearly every organic compound. 1000–1300 cm^-1 is C–O, and that region has too many other peaks to be reliable.
+## 424-M02
+Check each M_r: the molecular ion gives it directly. Propan-1-ol has two more H than propanal, and ethanoic acid also happens to be 60, so the molecular ion alone cannot tell those two apart.
+## 424-M03
+{CH3^+} is 15, and {C3H7^+} and {CH3CO^+} are both 43. Remember the + charge: only ions are detected.
+## 424-M04
+{CO2}, {H2O} and {CH4} have polar bonds that absorb IR as they vibrate, which is why they are greenhouse gases.
+## 424-M05
+Deuterium and oxygen-17 are much too rare to matter here. A fragment ion would be at a <b>lower</b> m/z than the molecular ion, not one higher.
+## 424-M06
+An alcohol O–H is at 3200–3600 cm^-1, while the O–H of a carboxylic acid is broader and lower, at 2500–3300 cm^-1.
+## 424-M07
+Pentan-2-ol has no C=O and has an O–H (M_r 88). Pentanoic acid (102) and butanoic acid (88) would show a broad O–H at 2500–3300 cm^-1.
+## 424-M08
+{CH3CH2CO^+} is 57, {C2H5^+} is 29 and {CH3^+} is 15. All of these can also appear in the spectrum.
+## S-M17
+Methyl ethanoate also has M_r 74, but it has no O–H. Butan-1-ol is 74 as well, but it has no C=O. Butanal is 72 and has no O–H.
+## 423-M01
+Concentrated sulfuric acid would react with many organic liquids. Sodium chloride solution contains water, so it cannot dry anything. Calcium carbonate does not absorb water.
+## 423-M02
+The granules do not react, catalyse or absorb water. They give a surface on which small, steady bubbles can form.
+## 423-M03
+HBr then NaOH stops at ethanol. {H2}/Ni gives ethane, which dichromate does not oxidise. {Br2} then NaOH gives ethane-1,2-diol.
+## 423-M04
+Separating liquids with different boiling points is <b>distillation</b>. In reflux the condenser is vertical, so nothing is collected.
+## 423-M05
+Water has a density of 1.00 g cm^-3 and the less dense liquid floats. If two layers form, the liquids are immiscible. If you are unsure which layer is which, add water and see which one grows.
+## 423-M06
+Water enters at the bottom so that the condenser stays full. The bulb is level with the side arm so that it measures the temperature of the vapour that is actually being collected.

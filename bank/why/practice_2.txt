@@ -1,0 +1,136 @@
+## 214-M01
+{H2SO4}, HCl and {HNO3} are the three strong acids to remember: each dissociates completely in water. "Weak" describes the degree of dissociation, not how dilute the acid is.
+## 214-M02
+{O^2-} ions do not exist in an alkaline solution, and the reaction with {NH3} forms {NH4^+} and is specific to ammonia. The equation that makes HCl(aq) from ions is not neutralisation at all.
+## 214-M03
+12.5 cm^3 comes from using a 1 : 1 ratio. {H2SO4} provides two {H^+}, so only half as many moles of acid as of NaOH are needed.
+## 214-M04
+{NH4NO2} is ammonium nitr<b>ite</b>, which comes from a different acid. {NH4^+} and {NO3^-} have single charges, so the ratio is 1 : 1 and {(NH4)2NO3} does not balance. {NH3} gains an {H^+} when it reacts, so {NH3NO3} is one H short.
+## 214-M05
+"Completely dissociated" is the definition of a strong acid, and the ions released are free to move, so the solution conducts. Both of those statements are correct.
+## 214-M06
+A salt and water <b>only</b> is made when an acid reacts with a metal oxide or hydroxide. Carbonates add {CO2}, metals give {H2} with no water, and ammonia gives just the ammonium salt.
+## 214-M07
+A measuring cylinder and a beaker are not accurate enough. A 250 cm^3 volumetric flask is accurate, but it is for making up a solution to exactly 250 cm^3, not for transferring 25.0 cm^3.
+## 214-M08
+Concentration of {OH^-} = 2 × 0.100. An answer of 0.100 ignores the 2 in {Ba(OH)2}, and 0.0500 divides by 2 when it should multiply.
+## 513-M01
+2.30 is −log(0.0050), which forgets that {H2SO4} gives two {H^+}. 2.60 comes from halving the concentration when it should be doubled.
+## 513-M02
+{H2SO4} donates the proton, so it is the acid. {H2NO3^+} is the conjugate acid formed from {HNO3}, and {HSO4^-} is the conjugate base formed from {H2SO4}: they are acid and base only for the reverse reaction. Remember that {HNO3} can act as a base when it meets a stronger acid.
+## 513-M03
+2.0 is −log(0.010), which treats HA as a strong acid. 5.0 is just pK_a. The full method is [{H^+}] = √(K_a × [HA]), then −log.
+## 513-M04
+Excess NaOH would use up all the {CH3COOH}, leaving no weak acid to react with added alkali. HCl with NaCl and NaOH with NaCl contain no weak acid or weak base, so neither resists a pH change.
+## 513-M05
+2.70 is −log[{OH^-}], which is not the pH. As a check, an alkaline solution must have a pH above 7, which rules out both 2.70 and 3.30.
+## 513-M06
+Phenolphthalein and thymolphthalein change colour above pH 8, before the vertical section is reached, so the end point would be wrong. "No indicator" applies to a weak acid with a weak base, where there is no vertical section.
+## 513-M07
+8.40 and 2.10 come from doubling or halving pK_a, but the pH of a buffer changes with the log of the ratio [{A^-}]/[HA]. When the ratio is 1, log 1 = 0. A buffer is not automatically pH 7.
+## 513-M08
+The other two statements are the definition of K_w and its value at 298 K, so both are correct. The value 1.00 × 10^-14 applies only at 298 K.
+## 513-M09
+{H3PO4} is tribasic (three replaceable H). HCl is monobasic. {CH3COOH} has four H atoms, but only the one in the COOH group is released, so it is also monobasic.
+## S-M01
+1.40 comes from dividing by 0.050 dm^3: the total volume after mixing is 0.100 dm^3. 1.00 is the pH of the HCl before any NaOH is added.
+## 213-M01
+1.0 mol is the amount of <b>hydrogen</b> atoms, because each molecule has two. Check which atom the question asks for.
+## 213-M02
+{CaCO3} -> CaO + {CO2} is a 1 : 1 ratio. 2.40 dm^3 uses a 2 : 1 ratio, and 0.120 and 12.0 dm^3 are out by a factor of ten.
+## 213-M03
+125 cm^3 takes account only of the pressure. 1000 cm^3 multiplies by 4, as if doubling the pressure increased the volume, and 62.5 cm^3 divides by 4, as if heating the gas made it shrink.
+## 213-M04
+Biggest mass does not mean most atoms. Find moles of molecules first, then multiply by the number of atoms in each molecule.
+## 213-M05
+Remember to include the 3 in front of {H2}: the mass of useful product is 3 × 2.0 = 6.0. 21.4% is 6.0/28.0, which divides by the mass of CO instead of the total mass.
+## 213-M06
+{C4H10} has too little carbon (82.8%) and M_r 58. {C3H6} and {C5H10} have the right percentage of carbon because they share the empirical formula {CH2}, but their M_r values are 42 and 70.
+## 213-M07
+8.00 g is the mass needed for a full 1 dm^3. Convert the volume first: 250 cm^3 = 0.250 dm^3.
+## 213-M08
+The Avogadro constant counts the particles named, here molecules. The other two statements are correct: 1 mol contains 6.02 × 10^23 molecules and M_r({CO2}) = 12.0 + 32.0 = 44.0.
+## S-M10
+The other densities at RTP (M/24.0) would be {N2} 1.17, {O2} 1.33 and {CO2} 1.83 g dm^-3. {N2} and {O2} are close, so do not round M before comparing.
+## 211-M01
+Anions have gained electrons and cations have lost them, so look at the negative ions first. For each species, neutrons = mass number − proton number.
+## 211-M02
+The definition needs two things: a <b>weighted</b> mean, and comparison with <b>1/12th</b> of a carbon-12 atom. Each of the wrong statements misses at least one. "The mass of one atom" compared with 1/12th describes relative <b>isotopic</b> mass.
+## 211-M03
+80% is the percentage of <sup>11</sup>B. As a quick check, 10.8 is much closer to 11 than to 10, so most of the atoms must be <sup>11</sup>B.
+## 211-M04
+The charge changes only the electrons. Work out electrons and neutrons separately.
+## 211-M05
+25.0 is the plain average of 24, 25 and 26, which ignores the abundances. 24.2 and 24.4 are rounding errors on 24.32.
+## 211-M06
+It is the same number of protons that makes them the same element. The same electron configuration is why isotopes react in the same way.
+## 211-M07
+159.6 is anhydrous {CuSO4}, with the water left out. 177.6 includes only one {H2O}. The 5 multiplies the whole {H2O}.
+## 211-M08
+The electron condition does not separate the options here, so count neutrons. Losing or gaining electrons never changes the nucleus.
+## 222-M01
+Pyramidal needs three bonding pairs <b>and</b> a lone pair, as in {NH3}. Tetrahedral needs four bonding pairs and linear needs two. Boron has only three outer electrons, all used in bonds.
+## 222-M02
+107° is the angle in {NH3}, which has a lone pair. In {NH4^+} that lone pair is used in the dative bond to {H^+}, so it no longer repels more strongly. 104.5° is for two lone pairs ({H2O}) and 120° is for three bonding regions.
+## 222-M03
+{NH3} (pyramidal) and {H2O} (non-linear) are not symmetrical, so their dipoles do not cancel. HCl has just one polar bond, so there is nothing to cancel it.
+## 222-M04
+HCHO and {CH3OCH3} contain oxygen, but their H atoms are bonded to carbon. {CH3Cl} has no O–H, N–H or F–H bond. These three have permanent dipole–dipole interactions and London forces only.
+## 222-M05
+In {H2O}, {CH4} and {OH^-} each bonding pair can be counted as one electron from each atom ({OH^-} has simply gained an extra electron). Once formed, the dative bond in {H3O^+} is identical to the other two O–H bonds.
+## 222-M06
+When sodium chloride is melted the lattice breaks down and the ions can move, so the liquid conducts. It dissolves in <b>polar</b> solvents such as water, because these attract the ions.
+## 222-M07
+Three lone pairs would belong to a halogen in HCl, and one to N in {NH3}. Group 16 atoms that form two bonds always have two lone pairs.
+## 222-M08
+Ice has <b>more</b> hydrogen bonds than liquid water, not none. The covalent O–H bonds do not change, and London forces play little part in the difference.
+## 222-M09
+Propanal and propanone are polar, but neither has an H bonded to O, so they cannot hydrogen bond to themselves. Butane has London forces only and boils lowest.
+## 212-M01
+{Fe3(SO4)2} has the numbers the wrong way round. {FeSO4} is iron(<b>II</b>) sulfate. The Roman numeral gives the charge on the metal ion.
+## 212-M02
+The equation with {BaCl2} and {H2SO4} written in full is a correct balanced equation, but it is not an ionic one. In the one ending {BaSO4}(aq) the state symbol is wrong, because barium sulfate is the precipitate. {H^+} and {Cl^-} are spectator ions.
+## 212-M03
+12.5 balances the equation for one {C8H18}, but the question asks for whole numbers, so double everything. Balance C first, then H, and O last.
+## 212-M04
+MgX would need {X^2-} (Group 16) and {MgX2} would need {X^-} (Group 17). {Mg2X3} has the two numbers swapped.
+## 212-M05
+Check every element on both sides, including O and H inside brackets.
+## 212-M06
+Count ions, not atoms. A compound ion such as {PO4^3-} or {NH4^+} counts as one ion.
+## 212-M07
+Sulfate and carbonate are the two common 2− ions here, so any pair that includes either one is wrong.
+## 212-M08
+The equation that starts with {CO3^2-}(aq) would be right for a <b>soluble</b> carbonate, but zinc carbonate is solid. The products are {H2O} and {CO2}, not {H2CO3}. Zinc nitrate stays in solution as separate ions, so there is no reaction between {Zn^2+} and {NO3^-}.
+## 221-M01
+8 is the second shell (2n^2 with n = 2) and 32 is the fourth. The idea that the third shell holds 8 ignores the 3d sub-shell.
+## 221-M02
+[Ar]3d^8 forgets that 4s fills first. The two options with electrons in 4p skip the 3d sub-shell, which fills before 4p.
+## 221-M03
+Electrons fill orbitals of equal energy singly before they pair, because paired electrons repel. The 3s^2 electrons are already paired.
+## 221-M04
+Argon is at the end of Period 3. Non-metals in Period 3 reach it by gaining electrons, and metals in Period 4 ({K^+}, {Ca^2+}) by losing them. {O^2-}, {Na^+} and {Al^3+} match neon.
+## 221-M05
+10 is the number of <b>electrons</b> a d sub-shell can hold, not the number of orbitals.
+## 221-M06
+Calcium and potassium have their highest-energy electrons in 4s, so they are in the s-block. Copper is filling 3d, so it is in the d-block.
+## 221-M07
+Zn has 30 electrons and no 4p electron. Al and In are in the same group as Ga, so they also end in p^1, but in 3p and 5p.
+## 221-M08
+The opposite spins are what allow two electrons to share one orbital. Three p-orbitals with two electrons each give a maximum of six in a p sub-shell.
+## 215-M01
++12 is the total for both Cr atoms, so divide by 2. +7 comes from missing the 2− charge on the ion: the sum must equal −2, not 0.
+## 215-M02
+−2 is the usual value for oxygen, but 2(+1) + 2x = 0 gives x = −1. Peroxides are the exception you need to know.
+## 215-M03
+The Roman numeral is the oxidation number of chlorine, not the number of oxygen atoms. Chlorate(I) is {ClO^-}, chlorate(III) is {ClO2^-} and chlorate(VII) is {ClO4^-}.
+## 215-M04
+The others are a precipitation, a neutralisation and a thermal decomposition. A quick clue is an element on its own on either side of the equation: it nearly always means redox.
+## 215-M05
+{Fe^3+} gains an electron, so it is reduced (and is the oxidising agent). {I2} and {Fe^2+} are products, not the species that react.
+## 215-M06
++1 is the usual value for hydrogen, when it is bonded to a non-metal. With a metal, hydrogen is the more electronegative element, so it is −1.
+## 215-M07
+{Fe(ClO)2} would be iron(<b>II</b>) chlorate(I), and FeClO does not balance the charges. {Fe(ClO3)3} contains chlorate(<b>V</b>).
+## 215-M08
+Chloride ions are spectators: Cl is −1 in HCl and still −1 in {ZnCl2}. A fall in oxidation number, as for hydrogen, is reduction.

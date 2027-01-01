@@ -174,7 +174,7 @@ MCQS = [
       ["MgX", "{Mg2X3}", "{Mg3X2}", "{MgX2}"], "C", d=2, why="Group 15 forms {X^3-} ions; three {Mg^2+} (+6) balance two {X^3-} (−6)."),
     M("212-M05", "formulae-equations", "Which equation is correctly balanced?",
       ["{Al} + 3HCl -> {AlCl3} + {H2}", "2{NaNO3} -> 2{NaNO2} + {O2}", "{Mg(OH)2} + HCl -> {MgCl2} + 2{H2O}", "{Fe3O4} + 4{H2} -> 3Fe + 3{H2O}"], "B", d=2,
-      why="A gives 3 H on the left and 2 on the right; C needs 2HCl; D gives 4 O on the left and 3 on the right."),
+      why="{Al} + 3HCl has 3 H on the left and 2 on the right; {Mg(OH)2} needs 2HCl; {Fe3O4} gives 4 O on the left and 3 on the right."),
     M("212-M06", "formulae-equations", "Which compound contains the <b>highest</b> number of ions per formula unit?",
       ["{(NH4)2SO4}", "{Ca3(PO4)2}", "{Al(NO3)3}", "{Na3PO4}"], "B", d=3, why="{Ca3(PO4)2}: 3 + 2 = 5 ions. {(NH4)2SO4} 3, {Al(NO3)3} 4, {Na3PO4} 4."),
     M("212-M07", "formulae-equations", "Which pair of ions both have a charge of 1–?",

@@ -76,6 +76,7 @@ figure img{max-width:100%;height:auto;vertical-align:middle}figcaption{font-weig
 table.dt{border-collapse:collapse;margin:10px auto;background:var(--card)}table.dt th,table.dt td{border:1px solid var(--muted);padding:5px 10px;font-size:.93rem;text-align:center}
 table.dt th{background:var(--soft)}table.dt td.blank{min-width:90px;height:2.1em}
 details.ms{margin-top:12px;border:1px solid var(--ms-line);background:var(--ms);border-radius:10px}
+details.ms .why{padding:6px 14px 10px}details.ms .why p{margin:.4em 0 0}
 details.ms>summary{cursor:pointer;padding:8px 12px;font-weight:700;color:var(--accent);list-style:none}details.ms>summary:before{content:"▸ ";}details.ms[open]>summary:before{content:"▾ "}
 table.mst{border-collapse:collapse;width:100%;font-size:.9rem}table.mst th,table.mst td{border-top:1px solid var(--ms-line);padding:6px 10px;vertical-align:top;text-align:left}
 table.mst th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}table.mst td.ql{font-weight:700;white-space:nowrap}table.mst td.mk{font-weight:700;text-align:center}
