@@ -1,0 +1,124 @@
+## 522-M01
+Melting also increases entropy, but by much less than boiling. The other two reactions have fewer gas moles on the right, so their entropy changes are negative.
+## 522-M02
+Convert ∆S to kJ, or ∆H to J, first. 4 K is 200/50, which is upside down with mixed units, and 10 000 K multiplies the two numbers.
+## 522-M03
+Both positive is feasible only above a certain temperature, and both negative only below one. ∆H positive with ∆S negative is never feasible.
+## 522-M04
+−266 ignores all the coefficients, and −196 forgets to double the {H2}. +327 is reactants minus products, the wrong way round. A negative value makes sense because three moles of gas become a liquid.
+## 522-M05
+Compare with y = mx + c: ∆G = (−∆S)T + ∆H. ∆H is the <b>intercept</b> on the ∆G axis.
+## 522-M06
+A reaction with negative ∆G can still be too slow to see, because of a high activation energy. ∆G depends on temperature through the T∆S term.
+## 522-M07
+Solids have ordered particles, and diamond's rigid lattice gives it a very low value. Water is a liquid, so it lies in between.
+## 522-M08
+−225 comes from losing a minus sign: −T∆S is <b>+</b>125 here because ∆S is negative. Remember to convert ∆S to kJ.
+## S-M05
+∆G = ∆H − T∆S is a straight line, so ∆H is the value at T = 0. Going back 400 K from −20 at 0.15 per kelvin gives −20 − 60 = −80. −60 is only the T∆S part.
+## 512-M01
+Count the powers: 2 on top and 1 + 3 = 4 on the bottom. mol^2 dm^-6 has the expression upside down. K_c has no units only when the powers are equal on both sides.
+## 512-M02
+30 atm is the partial pressure of {N2} or {NH3}, which each have a mole fraction of 0.20. As a check, the partial pressures must add up to 150: 30 + 90 + 30.
+## 512-M03
+Changing the pressure or removing product moves the position of equilibrium, but it moves until K_p is back to the same value. A catalyst only makes it get there faster.
+## 512-M04
+K_p includes <b>gases</b> only. The 2 in front of CO becomes a power, not a multiplier, and products go on top.
+## 512-M05
+Less product and more reactant at the new equilibrium makes K_c smaller. It falls to a lower value, but not to zero.
+## 512-M06
+Reversing the equation turns the expression upside down. It does not make K negative, since concentrations are never negative. 7.0 is √49, which is K_c for forming one mole of HI.
+## 512-M07
+There are two gas moles on the right and one on the left, so a higher pressure favours {N2O4}. K_p stays the same because the temperature has not changed.
+## 512-M08
+3.0 is 0.30/0.10, which uses only one product and one reactant. 0.11 is upside down. If 0.10 mol of A remains, 0.30 mol has reacted.
+## S-M02
+K_p = p(B)^2/p(A). 2.0 atm is only p(B), so remember to add p(A). 5.0 atm comes from forgetting the square root.
+## 521-M01
+The equation from Na(s) and {O2}(g) is the enthalpy change of formation. The one that starts with solid {Na2O} is the reverse process, which is endothermic. The ions must be gaseous, not aqueous.
+## 521-M02
+Charge has the biggest effect, so the 2+/2− compounds beat NaCl and KCl. {Mg^2+} is smaller than {Ca^2+}, so MgO beats CaO.
+## 521-M03
+The first electron affinity is exothermic, because the electron is attracted to the nucleus of a neutral atom. Lattice enthalpy and hydration both involve attractions forming, so they release energy.
+## 521-M04
+∆_solH = ∆_hydH (both ions) − ∆_{LE}H. −1397 comes from adding all three values, and −25 has the signs reversed.
+## 521-M05
+{Ca^2+} has the same charge but is larger. {Na^+} and {K^+} have only a 1+ charge. High charge and small size attract the δ− oxygen of water most strongly.
+## 521-M06
+The cycle needs gaseous {Na^+} and {Cl^-}: atomise both elements, then ionise the sodium and add electrons to the chlorine.
+## 521-M07
+The equations that make 2Br are for two moles of atoms. Bromine is a liquid in its standard state, so starting from {Br2}(g) is wrong.
+## 521-M08
+{Li^+} and {K^+} are both 1+, so charge is not the reason. {F^-} is the same ion in both compounds. M_r has no effect on lattice enthalpy.
+## 532-M01
+{Mn^2+}, {Fe^2+} and {Fe^3+} do give precipitates with ammonia, but they do not dissolve in excess. {Cu^2+} first gives a pale blue precipitate.
+## 532-M02
+{Cu^2+} gives blue, {Fe^2+} green (turning brown at the surface in air) and {Cr^3+} grey-green.
+## 532-M03
+{Cu(OH)2} is the tempting choice, but it dissolves in excess <b>ammonia</b>, not in excess NaOH.
+## 532-M04
+{Cu^2+} gives blue and {Cr^3+} grey-green. {NH4^+} gives no precipitate, only ammonia gas on warming.
+## 532-M05
+{Fe^2+} forms green {Fe(OH)2}. {Cr^3+} forms grey-green {Cr(OH)3}, which does dissolve in excess ammonia to give a purple solution.
+## 532-M06
+{FeCl2} has no sulfate. {CuSO4} is blue and gives a blue precipitate. {Fe2(SO4)3} would give an orange-brown precipitate.
+## 511-M01
+The overall order is 3. dm^3 mol^-1 s^-1 is for second order overall, s^-1 is for first order and mol dm^-3 s^-1 is for zero order (and is the unit of rate itself).
+## 511-M02
+0.040 is 1/25, which leaves out ln 2. 17 and 36 come from multiplying by ln 2 or dividing by it. The units s^-1 show that you divide by the time.
+## 511-M03
+3 would be first order and 6 is 2 × 3. 8 is what you get by doubling the concentration in a third-order reaction.
+## 511-M04
+A curve with a constant half-life is first order. A horizontal line would mean the concentration is not changing. The horizontal line for zero order appears on a <b>rate</b>–concentration graph.
+## 511-M05
+The powers in the rate equation tell you one {H2} and two NO take part up to and including the slow step. {H2} + NO has too little NO, 2NO has no {H2}, and {N2O} + {H2} uses {N2O}, which is an intermediate that does not appear in the rate equation.
+## 511-M06
+Gradient = −E_a/R, so E_a = −gradient × R. 1.44 comes from dividing by R. +99 800 kJ mol^-1 has not been converted from J to kJ.
+## 511-M07
+A constant half-life is the test for first order. The straight line through the origin shows that rate is proportional to concentration.
+## 511-M08
+A longer time means a slower reaction, so the rate cannot be proportional to t or t^2. ln t is not used here; ln k is used for finding E_a.
+## S-M03
+15 s would be four half-lives, leaving 6.25%. 7.5 s is 12.5% of 60, which does not use half-lives at all. Count the halvings: 100, 50, 25, 12.5.
+## S-M04
+36 multiplies by 60 instead of dividing. Less product forms in one second than in one minute, so the value must get smaller.
+## 523-M01
+0.04 V comes from adding the two values with their signs. Subtract the more negative value from the more positive one, and do not multiply by the number of electrons.
+## 523-M02
+{Cl^-} and {I^-} are on the reduced side of their half-equations, so they can only act as reducing agents. {I2} is an oxidising agent, but it has the least positive value here.
+## 523-M03
++5 would be oxidation. The change matches the half-equation {MnO4^-} + 8{H^+} + 5{e^-} -> {Mn^2+} + 4{H2O}, which gains five electrons.
+## 523-M04
+4.0 × 10^-4 is the amount of {MnO4^-}, with the 1 : 5 ratio missed. 8.0 × 10^-5 divides by 5 when it should multiply: each {MnO4^-} oxidises five {Fe^2+}.
+## 523-M05
+The electrode must be inert, so platinum is used and not copper. The {H^+} concentration must be 1 mol dm^-3, so pH 7 is wrong, and the temperature is 298 K.
+## 523-M06
+Zinc has the more negative E^ө, so it releases electrons, which flow through the wire to the copper electrode, where {Cu^2+} is reduced.
+## 523-M07
+The equation with {I2} gaining electrons is reduction. Losing electrons puts {e^-} on the right. Iodine forms as {I2} molecules, not single atoms.
+## 523-M08
+The ratio is easy to turn round: 1 : 2 is {I2} to {S2O3^2-}. Each {I2} needs two electrons, and each {S2O3^2-} supplies one.
+## S-M06
+Oxygen is −2, so in {VO2^+}: x − 4 = +1, giving x = +5. An answer of 1 stops at {VO^2+} (+4) and 3 goes on to {V^2+} (+2).
+## S-M07
+0.0160 uses a 1 : 1 ratio, and 0.00640 uses the 5 : 2 ratio the wrong way round. Multiply n({MnO4^-}) by 5/2.
+## 531-M01
+Cu atoms have only <b>one</b> 4s electron, so {Cu^2+} loses that and one 3d electron. [Ar]3d^10 is {Cu^+}. An ion of a transition metal never keeps its 4s electrons while losing 3d ones.
+## 531-M02
+Coordination number counts coordinate <b>bonds</b>, not ligands. 3 is the number of ligands.
+## 531-M03
+The two complexes with six small ligands are octahedral. {Cl^-} ligands are larger, so usually only four fit round the metal ion.
+## 531-M04
++2 is the overall charge on the complex, not the oxidation number. {NH3} is neutral, but {Cl^-} is 1−, so cobalt must be one higher.
+## 531-M05
+With {Cl^-} the coordination number falls from 6 to 4. The reaction with {OH^-} is precipitation and the last one is oxidation.
+## 531-M06
+Cisplatin has two {NH3} and two {Cl^-} round {Pt^2+}. The "cis" means the matching ligands are next to each other, at 90°, which is what lets it bind to DNA.
+## 531-M07
+{Cr^3+}, {Cu^2+} and {Fe^3+} have partly filled 3d sub-shells, so they are coloured. Zn is in the d-block but is not a transition element for the same reason.
+## 531-M08
+Changing {Fe^3+} to {Fe^2+} is a gain of an electron, so a reducing agent is needed. {Cl2} and acidified {MnO4^-} do the opposite, oxidising {Fe^2+} to {Fe^3+}, and {H2O2} in alkali is an oxidising agent too.
+## 531-M09
+In the cis isomer the two {Cl^-} are at 90°, and in the trans isomer at 180°. Optical isomers need two or three <b>bidentate</b> ligands, and here every ligand is monodentate.
+## S-M08
+All three ligands are the same, so there are no cis and trans forms. Three stereoisomers is the answer for complexes such as {[Co(en)2Cl2]^+}: one trans and a pair of optical isomers for the cis form.

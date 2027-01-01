@@ -1,0 +1,142 @@
+## 621-M01
+Solubility and having C–N bonds do not make a compound a base: amides have C–N bonds too, but are not basic. Amines contain no {OH^-}. Any {OH^-} in the solution forms when the amine takes {H^+} from water.
+## 621-M02
+Concentrated {HNO3} with {H2SO4} is used to <b>make</b> nitrobenzene. {NaBH4} reduces C=O groups, not {NO2}. Sulfuric acid is not a reducing agent here.
+## 621-M03
+Propanenitrile needs {CN^-} and has a different number of carbons. Propan-1-ol needs {OH^-}. An amide needs a C=O group, which a haloalkane does not have. Excess ammonia limits further substitution.
+## 621-M04
+Ethylamine has one alkyl group on N (primary) and trimethylamine has three (tertiary). The structure with a C=O next to N is an amide, not an amine.
+## 621-M05
+The N of an amine accepts {H^+}: its lone pair forms a dative bond, and the C–N bond does not break. An amine is a base, so it does not react with NaOH.
+## 621-M06
+The lone pair on N attacks the δ+ carbon and {Br^-} leaves. The ethylamine formed still has a lone pair, so it can attack more bromoethane and give diethylamine. Addition would need a C=C bond.
+## 622-M01
+Check each carbon for four <b>different</b> groups. {CH3} and {CH2} carbons can never be chiral, because they have at least two identical H atoms.
+## 622-M02
+Aminoethanoic acid (glycine) has two H on its central carbon, so it is the one amino acid that is not chiral. Propan-2-ol and 2-methylpropan-2-ol have two or more {CH3} on C2.
+## 622-M03
+{H2NCH2CH2COOH} is a β-amino acid, with the {NH2} one carbon further away. {RNH2} is an amine and {RCONH2} is an amide.
+## 622-M04
+Ethanamide has {NH2} (primary) and the structure with two {CH3} on N is tertiary. Ethylamine has no C=O, so it is an amine.
+## 622-M05
+Restricted rotation about a double bond gives <b>E/Z</b> isomers. Different functional groups make structural isomers. Molecules with the same shape can be superimposed.
+## 622-M06
+Each centre has two possible arrangements, so multiply: 2 × 2 × 2. 6 is 2 × 3 and 9 is 3^2.
+## S-M13
+C1 is part of the aldehyde, with only three groups around it, and C6 has two H. The four carbons in between each have four different groups, because the chain on one side is never the same as the chain on the other.
+## 611-M01
+{NO3^-} and {NO2^-} are negative, so they would be repelled by the electron-rich ring. {HNO3} is the source of {NO2^+}: {HNO3} + 2{H2SO4} -> {NO2^+} + {H3O^+} + 2{HSO4^-}.
+## 611-M02
+Phenol is a weak acid that reacts with NaOH but not with carbonates. It needs an acyl chloride or anhydride, not ethanoic acid, to form an ester easily.
+## 611-M03
+109.5° is for four bonding pairs, as in cyclohexane. Each benzene carbon has three bonding regions (two C and one H), and the six 120° angles fit a regular hexagon.
+## 611-M04
+4-Bromophenylamine has only one Br, but with <b>excess</b> bromine all three of positions 2, 4 and 6 react. Position 3 is not favoured by {NH2}. The {NH2} group stays on the ring, so bromobenzene cannot form.
+## 611-M05
+A halogen carrier must accept a lone pair from {Br2} or {Cl2} to polarise it. NaCl and {FeSO4} do not do this, and {H2SO4} is the catalyst used in <b>nitration</b>.
+## 611-M06
+Kekulé's alternating bonds would give three short C=C and three long C–C, and would add bromine as alkenes do. Neither is seen. {C6H6} fits Kekulé's structure as well as the delocalised one.
+## 611-M07
+The 2- and 4- products would form with an activating group such as {OH} or {NH2}. {NO2} withdraws electrons from the ring and directs to position 3. Only one H is replaced, and the {NO2} stays.
+## 611-M08
+The OH group donates electron density here, it does not withdraw it. Phenol is a weak acid, but its acidity is not the reason. The higher electron density polarises {Br2} without needing a halogen carrier.
+## S-M16
+Benzoic acid with {H2SO4} works for ordinary alcohols but not well for phenols. Benzaldehyde has no leaving group. Benzene with {AlCl3} has no C=O to form the ester.
+## 624-M01
+HBr adds H and Br, NaOH replaces Br with OH and [O] changes the functional group. None of these forms a new C–C bond.
+## 624-M02
+The nitrile carbon stays in the molecule, so the product has two carbons, not one. Ethanoic acid forms when the nitrile is <b>hydrolysed</b> with water and acid, not reduced.
+## 624-M03
+The CN carbon becomes the COOH carbon, so the three carbons are kept: ethanoic acid has only two. Propylamine is the product of reduction.
+## 624-M04
+{CH3COCl} with {AlCl3} gives phenylethanone, which is acylation. {CH4} with UV does not attack the ring, and methanol with {H2SO4} is not the route used here.
+## 624-M05
+Nucleophilic addition of {CN^-} happens with <b>aldehydes and ketones</b>, where nothing leaves. In a haloalkane a halide ion leaves, so it is substitution.
+## S-M15
+4 forgets the carbon from {CN^-}. Reduction with {H2} changes only the CN to {CH2NH2} and does not remove or add carbon.
+## 612-M01
+2,4-DNP gives an orange precipitate with any aldehyde or ketone. Acidified dichromate turns green with an aldehyde. {NaBH4} is a reducing agent used to make alcohols.
+## 612-M02
+Propan-1-ol would come from propanal. The C=O is on the middle carbon, so the OH is too. {NaBH4} reduces, so it cannot make an acid.
+## 612-M03
+Nothing leaves the molecule, so it is addition, not substitution. The carbonyl carbon is δ+, so it is attacked by a nucleophile. Electrophilic addition is for C=C bonds.
+## 612-M04
+Butanal would give a silver mirror with Tollens'. Butan-2-ol and butanoic acid do not react with 2,4-DNP: an acid has a C=O, but not one that gives this test.
+## 612-M05
+2-Hydroxypropanenitrile comes from <b>ethanal</b>. The carbon of the CN is C1 in the product, so propanal's three carbons become four. The O of the C=O becomes OH, so names with no "hydroxy" are wrong.
+## 612-M06
+{BH4^-} is the source of the hydride ion, but the mechanism you draw uses {H^-}. {H^+} and {Na^+} are positive, so they cannot donate an electron pair. {H^+} (from water) is added in the second step.
+## 612-M07
+To identify the compound, recrystallise the solid, measure its melting point and compare it with data values. Use Tollens' reagent to tell an aldehyde from a ketone.
+## 612-M08
+Propanone has three carbons, so it cannot form from ethanal. 2[H] shows reduction. The equation that starts from ethanol is the step that <b>makes</b> ethanal.
+## 613-M01
+Find the C=O: the carbon chain that includes it gives the "-oate" part, here two carbons. The chain on the other O gives the first word. Ethyl propanoate has these the wrong way round.
+## 613-M02
+HCl, NaCl and {Cl2} do not replace the OH of a carboxylic acid with Cl. {SOCl2} works well because the other products, {SO2} and HCl, are gases.
+## 613-M03
+Methanoic acid and ethanol would form in <b>acid</b> hydrolysis. Sodium ethanoate and methanol would come from methyl ethanoate. The "-oate" part becomes the salt and the first word becomes the alcohol.
+## 613-M04
+Ammonia gives ethanamide, with no group on N. Ethanol gives the ester ethyl ethanoate. Ethanoic acid would give an acid anhydride.
+## 613-M05
+Neither compound has an aldehyde or ketone C=O, so 2,4-DNP and Tollens' do nothing with either. Neither has a C=C, so bromine water does not help.
+## 613-M06
+Count the ring carbon that holds the ester: {C6H5} + COO + {CH3} gives 6 + 1 + 1 = 8 C and 5 + 3 = 8 H. {C7H6O2} is benzoic acid itself, and {C9H10O2} is ethyl benzoate.
+## 613-M07
+With water they give a carboxylic acid and HCl, and with an alcohol an ester and HCl. It is the reaction of a <b>carboxylic acid</b> with an alcohol that is reversible and needs a catalyst.
+## 613-M08
+No oxidation or reduction happens in esterification. The acid is used in a small amount and is reformed, so it is not the solvent.
+## 631-M01
+2.78 is the fraction upside down and 4.8 is the difference in cm. An R_f value is always between 0 and 1.
+## 631-M02
+Bromine water tests for C=C, carbonate for carboxylic acids and Tollens' for aldehydes. The colour of the precipitate shows the halogen: white Cl, cream Br, yellow I.
+## 631-M03
+Ketones, tertiary alcohols and carboxylic acids are not oxidised by dichromate, so they stay orange.
+## 631-M04
+Silica on a glass plate is the stationary phase in <b>TLC</b>. An inert gas is the mobile phase in gas chromatography.
+## 631-M05
+Hex-1-ene has only the C=C and hexanoic acid only the COOH. Phenol reacts with bromine water, but it is too weak an acid to react with carbonate.
+## 631-M06
+A substance that sticks less to the stationary phase spends more time in the solvent, so it moves further. Because R_f depends on the solvent, run known compounds on the same plate.
+## 623-M01
+A diol with a dicarboxylic acid makes a poly<b>ester</b>. Ethene and propene form addition polymers. Ethanol and ethanoic acid have one group each, so they make one ester and stop.
+## 623-M02
+Water is lost when a <b>dicarboxylic acid</b> is used with the diol. {NH3} and {CO2} are not lost when either type of polyester is made.
+## 623-M03
+A dicarboxylic <b>acid</b> forms only with acid hydrolysis: in alkali it is neutralised to the salt. A diamine would come from a polyamide. Hydrolysis does not form alkenes.
+## 623-M04
+The ester or amide links in the chain can be broken by hot aqueous acid or alkali. Addition polymers have a C–C backbone that is not hydrolysed.
+## 623-M05
+Ethane-1,2-diol has two OH groups and propanedioic acid has two COOH groups, so each needs a different partner. Chloroethene has a C=C and forms an addition polymer.
+## S-M18
+The repeat unit has an O at one end and a C=O at the other, so the units join through ester links. One monomer is enough because it has both an OH and a COOH group.
+## 632-M01
+5 counts every carbon. The molecule is symmetrical about the C=O, so the two {CH3} are equivalent and so are the two {CH2}. Butan-2-one, which is not symmetrical, has four peaks for four carbons.
+## 632-M02
+The {CH2} protons are the quartet, split by the three H of the {CH3}. A group is split by its <b>neighbours</b>, not by its own protons. A singlet would mean no H on the next carbon.
+## 632-M03
+Propanal and ethanol each have three types of proton. Methyl ethanoate has two, because its two {CH3} groups are next to different atoms (C=O and O).
+## 632-M04
+TMS is the standard, and solvents such as {CDCl3} dissolve the sample. Run the spectrum with and without {D2O} and see which peak disappears.
+## 632-M05
+Propane has two equivalent {CH3} and one {CH2}, which is 6 : 2, or 3 : 1. The OH proton in propan-2-ol gives its own peak.
+## 632-M06
+0.5–2.0 ppm is R–H, 2.0–3.0 ppm is H on a carbon next to C=O, and 6.5–8.0 ppm is H on a benzene ring.
+## 632-M07
+The 12 H atoms of {Si(CH3)4} are all equivalent, which is why it gives one peak. TMS contains ordinary hydrogen: that is what gives the peak at 0 ppm.
+## 632-M08
+7 counts every carbon. The mirror line through C1 and C4 makes C2 the same as C6 and C3 the same as C5. 4 forgets that the {CH3} carbon also gives a peak.
+## S-M12
+A triplet is what the outer {CH2Cl} protons show, because they have two neighbouring H. Use all the neighbouring H on both sides: 2 + 2 = 4, and 4 + 1 = 5.
+## 625-M01
+Impurities are dealt with in other ways: insoluble ones are removed by hot filtration and soluble ones stay in the cold solution. The amount of solvent does not stop the solid melting.
+## 625-M02
+Impure solids can also be white or dissolve in water. A high yield says how much was made, and a wet or impure product can even seem to have a higher yield.
+## 625-M03
+Soluble impurities go through the filter with the liquid, so they are removed by recrystallisation, not by the suction. Air drawn through the crystals helps to dry them.
+## 625-M04
+{NH3} alone never lengthens the carbon chain, so it cannot give propylamine. NaOH would give an alcohol. KCN then {NH3} leaves a nitrile, which ammonia does not turn into the amine.
+## 625-M05
+Yields are multiplied, not added, and no overall yield can be more than 100%. Losing some product at each stage means the overall yield must be lower than every single stage.
+## S-M14
+Brominating first puts Br on the ring, and Br directs to positions 2 and 4, so the 3- product is not formed. The order of the steps is decided by which group is on the ring at the time.

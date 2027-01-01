@@ -40,6 +40,8 @@ Text of each PDF (for the parser / examiners' reports) is in `text/` (pymupdf ex
 bank/topics.py          topic tree from the spec + keyword rules used to sort real OCR questions
 bank/past_overrides.py  hand-fixed topics for real questions the keywords misplace
 bank/m1_* … m6_*.py     our question bank, one file per spec area (QUESTIONS = structured, MCQS = multiple choice)
+bank/why/*.txt         multiple-choice explanations: past_* = worked answers to the real OCR questions, practice_* = why the
+                        other options are wrong (name options by content, not letter: build.py shuffles them)
 bank/p3_unified.py      synoptic questions written for H432/03 (p3=True)
 bank/stretch.py         hard / stretch questions (difficulty 4-5) under their spec topics
 bank/figures_extra.py   exam presentation added to questions: structures, flowcharts with boxes, 'complete the mechanism'

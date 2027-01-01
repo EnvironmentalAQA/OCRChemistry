@@ -3,7 +3,7 @@ timer, quick-fire, search) is in site/app.js; state lives in localStorage, so th
 from plain files with no server."""
 import html as H, json, os, re
 from bank.topics import TOPICS, BY_SLUG, MODULES, PAPERS
-from . import chem, figures
+from . import chem, figures, why
 from .model import T, S, Scheme, C, Sp, P, Q, M, Note
 from .pdf import split_ms, LOR_LEVELS, auto_label
 
@@ -239,8 +239,8 @@ def past_html(it, r, show_topics=True):
     ms_link = f'<a class="btn ghost sm" href="{_doc(r, it["ms"])}#page={it.get("ms_page") or 1}" target="_blank">MS PDF</a>' if it.get("ms") else ""
     er_link = f'<a class="btn ghost sm" href="{r}official/{it["er"]}" target="_blank">Examiners\' report</a>' if it.get("er") else ""
     if it["mcq"]:
-        msb = f'<details class="ms"><summary>Answer</summary><div style="padding:6px 14px 10px"><b>{it.get("answer") or "?"}</b>' \
-              f'{" – this question was voided by OCR (all candidates were credited)" if it.get("answer") == "void" else ""}</div></details>'
+        msb = f'<details class="ms"><summary>Answer and explanation</summary><div class="why"><b>{it.get("answer") or "?"}</b>' \
+              f'{" – this question was voided by OCR (all candidates were credited)" if it.get("answer") == "void" else ""}{why.past_html(it["id"])}</div></details>'
     elif it.get("ms_img"):
         msb = f'<button class="btn sm showms-btn">Mark scheme</button>'
     else:

@@ -1,0 +1,207 @@
+## 01-NOV20-1
+Water left in the pipette dilutes the NaOH(aq), so the 25.00 cm^3 measured out contains fewer moles of NaOH. Less acid is needed and the titre is smaller.
+A: if both readings are taken from the top of the meniscus, the error cancels when you subtract.
+B: water in the conical flask does not change the moles of NaOH in it, so the titre is the same.
+C: losing an air bubble from the jet makes the burette reading too high, so the titre would be larger.
+## 01-NOV20-2
+n(Ca) = 20.05 / 40.1 = 0.500 mol. Each Ca atom loses 2 electrons, so 1.00 mol of electrons is lost, which is the Avogadro constant.
+A: the number of <b>moles</b> in 12 g of carbon-12 is 1. The number of <b>atoms</b> would be the Avogadro constant.
+C: 16.0 / 32.0 = 0.500 mol, so half the Avogadro constant.
+D: 1 mol {Cl2} contains 2 mol of atoms, so twice the Avogadro constant.
+## 01-NOV20-3
+n(O atoms) = 0.40 / 16.0 = 0.025 mol. In {X2O3}, n(X) = 0.025 × 2/3 = 0.0167 mol.
+Molar mass of X = 0.80 / 0.0167 = 48 g mol^-1, which is titanium (47.9).
+D: you get 96 (molybdenum) if you divide by 32.0. The formula counts O atoms, so use 16.0.
+## 01-NOV20-4
+Tribasic means each molecule supplies 3{H^+}, and each {Ca(OH)2} supplies 2{OH^-}: 3{Ca(OH)2} + 2{H3PO4} -> {Ca3(PO4)2} + 6{H2O}.
+n({H3PO4}) = 0.0100 mol, so n({Ca(OH)2}) = 0.0100 × 3/2 = 0.0150 mol and mass = 0.0150 × 74.1 = 1.11 g.
+B: uses a 1 : 1 ratio.
+A: has the ratio upside down (2/3).
+D: uses 3 : 1, forgetting that {Ca(OH)2} has two {OH^-}.
+## 01-NOV20-5
+Cr is an exception to the filling pattern: 3d^5 4s^1, not 3d^4 4s^2.
+B: {Cu^+} is 3d^10, a full sub-shell.
+C: {Fe^2+} is 3d^6, with one pair and 4 unpaired electrons.
+D: Sc only forms {Sc^3+}.
+## 01-NOV20-6
+∆_cH = Σ∆_fH(products) – Σ∆_fH(reactants) = [7(–394) + 4(–286)] – (+12) = –3902 – 12 = –3914 kJ mol^-1. {O2} is an element, so its value is zero.
+B: leaves out the balancing numbers 7 and 4.
+C, D: have the wrong sign. Combustion is always exothermic.
+## 01-NOV20-7
+At a higher temperature the molecules have a wider spread of energies and a higher average energy, so the peak moves right. The number of molecules (the area under the curve) is unchanged, so the peak must also become lower.
+A: describes a <b>lower</b> temperature.
+B, C: higher and to the right, or lower and to the left, would change the area.
+## 01-NOV20-8
+Gradient = –E_a/R, so E_a = 55 000 × 8.314 = 457 270 J mol^-1 = +457 kJ mol^-1.
+C: divides by R instead of multiplying.
+A, B: far too small for an activation energy, which is usually tens to hundreds of kJ mol^-1.
+## 01-NOV20-9
+The partial pressures add up to the total pressure, so p({NH3}) = 25 – 18.75 – 2.50 = 3.75 MPa.
+K_p = p({NH3})^2 / (p({N2}) × p({H2})^3) = 3.75^2 / (18.75 × 2.50^3) = 0.048 MPa^-2.
+D: this is the expression upside down.
+A, C: come from missing or misplacing one of the powers.
+## 01-NOV20-10
+Use the units of k. Rate (mol dm^-3 s^-1) = k × concentration^{n}. For second order, k = (mol dm^-3 s^-1) / (mol dm^-3)^2 = dm^3 mol^-1 s^-1, which matches.
+A: zero order has units mol dm^-3 s^-1.
+B: first order has units s^-1.
+D: third order has units dm^6 mol^-2 s^-1. The balancing numbers add up to 3, but order cannot be read from the equation.
+## 01-NOV20-11
+n({H^+}) = 0.020 × 0.10 = 0.0020 mol. n({OH^-}) = 0.010 × 0.10 = 0.0010 mol. {H^+} left = 0.0010 mol in 30 cm^3.
+[{H^+}] = 0.0010 / 0.030 = 0.033 mol dm^-3, so pH = 1.48.
+A: this is the pH of the acid before mixing.
+B: allows for the dilution but not for the neutralisation.
+C: uses 20 cm^3 instead of the total volume, 30 cm^3.
+## 01-NOV20-12
+I goes from –1 to +1 (loses 2{e^-}) and Mn goes from +7 to +4 (gains 3{e^-}), so the ratio is 3{I^-} : 2{MnO4^-}.
+3{I^-} + 2{MnO4^-} + {H2O} -> 3{IO^-} + 2{MnO2} + 2{OH^-}
+{MnO2} : {OH^-} = 2 : 2 = 1 : 1.
+Check the charge: –5 on the left and –3 – 2 = –5 on the right.
+## 01-NOV20-13
+Statement 1 is true: a catalyst lowers the activation energy in both directions, so both rates increase equally.
+Statement 2 is true: as both rates increase equally, the equilibrium position does not move.
+Statement 3 is false: only a change in temperature changes K_c.
+## 01-NOV20-14
+Statement 1 is true: Mg has fewer shells than Ca, so its outer electrons are closer to the nucleus and less shielded.
+Statement 2 is false: {Sr^2+} is 1s^2 2s^2 2p^6 3s^2 3p^6 3d^10 4s^2 4p^6, with 2 electrons in each of 1s, 2s, 3s and 4s, which makes 8.
+Statement 3 is false: barium forms {Ba^2+}, so the product is {Ba(OH)2}: Ba + 2{H2O} -> {Ba(OH)2} + {H2}.
+## 01-NOV20-15
+Statement 1 is false: all three ligands are the same, so every arrangement has the same neighbours and there is no cis or trans form.
+Statement 2 is true: three bidentate ligands give two non-superimposable mirror images.
+Statement 3 is true: each bidentate ligand forms 2 coordinate bonds, and 3 × 2 = 6.
+## 01-NOV21-1
+This is the definition to learn: the ability of an atom to attract the bonding electrons in a covalent bond.
+B: describes electron affinity.
+D: the electrons are a shared (bonding) pair, not a lone pair.
+A: reactivity depends on several things and is not the definition.
+## 01-NOV21-2
+The (VII) is the oxidation number of chlorine, not the number of oxygen atoms. The ion is {ClO_x^-}: +7 – 2x = –1, so x = 4 and the salt is {NaClO4}.
+A: {NaClO3} is sodium chlorate(V).
+C: treats VII as the number of oxygen atoms.
+## 01-NOV21-3
+Ag goes from 0 to +1 (loses 1{e^-}). N goes from +5 to +2 (gains 3{e^-}). So 3 Ag are needed for each {NO3^-}.
+3Ag + {NO3^-} + 4{H^+} -> 3{Ag^+} + NO + 2{H2O}
+Three O atoms on the left become one in NO and two in 2{H2O}. The charge is +3 on both sides.
+A: balances the atoms but not the charge. In an ionic equation both must balance.
+## 01-NOV21-4
+More moles means more molecules, so divide each mass by M.
+A: 140.0 / 26.0 = 5.38 mol. B: 180.0 / 30.0 = 6.00 mol. C: 240.0 / 58.0 = 4.14 mol. D: 400.0 / 78.0 = 5.13 mol.
+The greatest mass (D) does not give the most molecules, because each {C6H6} molecule is heavier.
+## 01-NOV21-5
+{Cr2O3} + 3Mg -> 2Cr + 3MgO
+n({Cr2O3}) = 11.4 / 152.0 = 0.0750 mol, so n(Mg) = 0.225 mol and mass = 0.225 × 24.3 = 5.47 g.
+C: uses 2Mg for each {Cr2O3}. There are 3 O atoms to remove, so 3 Mg are needed.
+A: divides by 3 instead of multiplying.
+## 01-NOV21-6
+Each {MgI2} gives 2{I^-}, so n({I^-}) = 0.1000 × 0.400 × 2 = 0.0800 mol.
+Final volume = 0.0800 / 0.250 = 0.320 dm^3 = 320 cm^3. Water to add = 320 – 100 = 220 cm^3.
+D: this is the final volume, not the volume of water added.
+A, B: forget that there are two iodide ions in each formula unit.
+## 01-NOV21-7
+First ionisation energy increases across a period (Si &lt; P) and decreases down a group (P &lt; N). Ca is a metal in Period 4 with a large atom, so it has the lowest value.
+B: gives the order of <b>decreasing</b> ionisation energy.
+C: N is above P, so N must be higher than P.
+D: Ca cannot be the highest.
+## 01-NOV21-8
+Bonds broken: 4 H–S + 3 O=O = 4(346) + 3(498) = 2878.
+Bonds made: 4 S=O + 4 O–H = 4(531) + 4(464) = 3980.
+∆H = 2878 – 3980 = –1102 kJ mol^-1.
+Count carefully: 2{H2S} contains 4 H–S bonds, 2{SO2} contains 4 S=O bonds and 2{H2O} contains 4 O–H bonds.
+## 01-NOV21-9
+In B, no {NO2} is present at the start, so the reaction can only move to the left. CO is made, and it ends up above 1 mol.
+A, C: {NO2} and CO are present but at least one product is missing, so the reaction moves right and CO falls below 1 mol.
+D: starts with no CO. Some forms, but less than 1 mol.
+## 01-NOV21-10
+K_a = 10^{-4.76} = 1.74 × 10^-5. For a weak acid [{H^+}] = √(K_a × [HA]) = √(1.74 × 10^-5 × 0.50) = 2.95 × 10^-3 mol dm^-3.
+pH = –log(2.95 × 10^-3) = 2.53.
+D: forgets the square root.
+C, D: a pH of about 5 is much too high for 0.50 mol dm^-3 acid, which is a useful check.
+## 01-NOV21-11
+A reaction is feasible when ∆G = ∆H – T∆S is zero or negative.
+With ∆H positive and ∆S positive, ∆G is positive at low T. At high T the T∆S term is larger than ∆H and ∆G becomes negative.
+B: never feasible (∆G is always positive).
+C: feasible at all temperatures.
+D: feasible only at low temperatures.
+## 01-NOV21-12
+An oxidising agent gains electrons, so it must be on the left of a half-equation ({Fe^2+} or {Cu^2+}). The system with the more positive E^ө gains electrons more readily, so the answer is {Cu^2+}.
+A: {Fe^2+} can be reduced, but its E^ө is more negative, so it is a weaker oxidising agent.
+B, D: metals lose electrons, so they are reducing agents. Fe is the strongest reducing agent here.
+## 01-NOV21-13
+Statement 1 is true: down the group there are more electrons, so London forces are stronger and need more energy to overcome.
+Statement 2 is false: covalent bonds do not break when a halogen boils. They also generally get weaker from {Cl2} to {I2}.
+Statement 3 is false: halogen molecules such as {Cl2} are non-polar, so they have no permanent dipoles.
+## 01-NOV21-14
+Statement 1 is true: the bonds are polar and the molecule is not symmetrical, so the dipoles do not cancel.
+Statement 2 is true: Cl has 3 lone pairs, N has 1 and O has 2, which makes 6.
+Statement 3 is false: N has two bonding regions and one lone pair, so the molecule is non-linear with an angle a little under 120°.
+## 01-NOV21-15
+Work out the iron ion first: {NH4^+} + Fe + 2{SO4^2-} is neutral, so iron is {Fe^3+}.
+Row 1 is wrong: {Fe^3+} gives an orange-brown precipitate. Green is {Fe^2+}.
+Row 2 is correct: {SO4^2-} gives white {BaSO4}.
+Row 3 is correct: {Fe(OH)3} is red-brown, and warming {NH4^+} with {OH^-} releases ammonia.
+## 01-JUN22-1
+AgCl, AgBr and AgI all precipitate at first. Dilute {NH3} dissolves only AgCl, so AgBr and AgI stay on the filter paper.
+A, B: AgCl has dissolved, so it is in the filtrate.
+C: AgI does not dissolve in ammonia of any concentration, so it must be in the residue as well. AgBr needs <b>concentrated</b> ammonia to dissolve.
+## 01-JUN22-2
+At the same temperature and pressure, equal volumes of gas contain equal numbers of moles. 20 : 10 : 20 simplifies to 2 : 1 : 2, which matches 2{N2} + {O2} -> 2{N2O}.
+A, D: both have {N2} : {O2} = 1 : 1.
+B: has {N2} : {O2} = 1 : 2, which is the wrong way round.
+## 01-JUN22-3
+Mass of O = 0.790 – 0.541 = 0.249 g, so n(O) = 0.249 / 16.0 = 0.01556 mol.
+n(X) = 0.01556 × 2/3 = 0.01038 mol, so M = 0.541 / 0.01038 = 52.1 g mol^-1, which is Cr (52.0).
+For comparison: A is 27.0, C is 69.7 and D is 45.0.
+## 01-JUN22-4
+n({MnO4^-}) = 0.02200 × 0.125 = 2.75 × 10^-3 mol. n({H2O2}) = 2.75 × 10^-3 × 5/2 = 6.875 × 10^-3 mol.
+Concentration = 6.875 × 10^-3 / 0.02500 = 0.275 mol dm^-3.
+B: leaves out the 2 : 5 ratio.
+A: has the ratio upside down (× 2/5).
+D: multiplies by 5 but does not divide by 2.
+## 01-JUN22-5
+Mass of one molecule = 2.125 × 10^-22 / 4 = 5.31 × 10^-23 g.
+M = 5.31 × 10^-23 × 6.02 × 10^23 = 32.0 g mol^-1, which is {O2}.
+A: 16.0. C: 64.1. D: 253.8.
+## 01-JUN22-6
+There are 18 {CN^-} ions, so the total positive charge from the 7 iron ions must be +18.
+B: 3(+2) + 4(+3) = 6 + 12 = +18, which balances.
+A: 4 + 15 = +19. C: 8 + 9 = +17. D: 10 + 6 = +16.
+## 01-JUN22-7
+Bonds broken: 4 C–H + 2 O=O = 4(435) + 2(498) = 2736.
+Bonds made: 2 C=O + 4 O–H = 2(805) + 4(464) = 3466.
+∆H = 2736 – 3466 = –730 kJ mol^-1.
+D: subtracts the wrong way round. Combustion must be exothermic, so C and D can be ruled out straight away.
+Choose the right bonds from the table: {O2} has O=O and {CO2} has two C=O.
+## 01-JUN22-8
+For a first order reaction k = ln 2 / t_{1/2} = 0.693 / 80 = 8.66 × 10^-3 s^-1.
+B: 1/80, missing ln 2.
+C: multiplies ln 2 by 80.
+D: has the expression upside down (80 / ln 2).
+## 01-JUN22-9
+Enthalpy change of atomisation is for forming <b>one mole of gaseous atoms</b> from the element in its <b>standard state</b>. Bromine is a liquid under standard conditions, so ½{Br2}(l) -> Br(g).
+B, D: form two moles of atoms.
+C: starts with gaseous bromine, which is not its standard state.
+## 01-JUN22-10
+Gas -> liquid. Intermolecular forces (hydrogen bonds here) form, which releases energy, so ∆H is negative. The particles become more ordered, so ∆S is negative.
+B: a positive ∆S would need more disorder.
+C: this is evaporation, the reverse change.
+## 01-JUN22-11
+Yellow means the equilibrium lies to the right ({A^-}). Added {OH^-} reacts with {H^+}, so the equilibrium shifts further right to replace it. The solution was already yellow, so it stays yellow.
+A, C: blue would need the equilibrium to shift left, which happens when acid is added.
+B: green would be an equal mixture of HA and {A^-}, which also needs a shift to the left.
+## 01-JUN22-12
+{NH3} + {H2O} <=> {NH4^+} + {OH^-}
+Acids donate {H^+}. {H2O} donates in the forward reaction and {NH4^+} donates in the reverse reaction.
+A, B, D: each includes at least one of the bases, {NH3} or {OH^-}, which accept {H^+}.
+## 01-JUN22-13
+OCR cancelled this question and gave every candidate the mark. You cannot answer it by adding or subtracting the two values, because the half-equations involve different numbers of electrons.
+For interest, multiply each E^ө by its number of electrons first: 3(–0.74) – 1(–0.42) = –1.80, then divide by the 2 electrons in the new half-equation to get –0.90 V (option B). You do not need this method for the exam.
+A: is the simple difference between the two values, and C is the simple sum.
+## 01-JUN22-14
+Statement 1: {CO2} is linear, so its two C=O dipoles cancel. Non-polar.
+Statement 2: {SiCl4} is tetrahedral and symmetrical, so its dipoles cancel. Non-polar.
+Statement 3: {SF6} is octahedral and symmetrical, so its dipoles cancel. Non-polar.
+All three contain polar bonds, but symmetrical molecules are non-polar overall.
+## 01-JUN22-15
+Remove the 4s electrons first, then 3d.
+Statement 1: {Mn^3+} is 3d^4, with 4 unpaired electrons.
+Statement 2: {V^3+} is 3d^2, with 2 unpaired electrons.
+Statement 3: {Cu^+} is 3d^10, so all its electrons are paired.

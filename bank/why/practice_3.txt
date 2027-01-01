@@ -1,0 +1,126 @@
+## 321-M01
+{H2O}(g) is not the standard state of water at 298 K. The equation that makes 2{H2O} is for two moles, so its ∆H is twice as large. {H^+} + {OH^-} represents the enthalpy change of <b>neutralisation</b>.
+## 321-M02
+1.50 comes from leaving out the 4.18. 62.7 and 6270 are unit errors: q = mc∆T gives joules, so divide by 1000 to get kJ.
+## 321-M03
+0 °C (273 K) is not the temperature used for standard enthalpy changes. 373 K is the boiling point of water.
+## 321-M04
+−247 counts only one H–Cl bond, but two form. +185 is products minus reactants the wrong way round: use bonds broken − bonds made.
+## 321-M05
+The equation with 2CO is for two moles. C + {O2} is the combustion of carbon, and C + ½{O2} is the formation of CO.
+## 321-M06
+In an exothermic reaction energy is released to the surroundings, so the products have less enthalpy and ∆H is negative. Energy is still needed to break bonds at the start, whatever the sign of ∆H.
+## 321-M07
+{CH4} contains 4 H, so it forms from C + 2{H2}: double the value for hydrogen. +76 has the cycle reversed. With combustion data it is reactants − products.
+## 321-M08
+4.2% uses the uncertainty of a single reading. A temperature <b>rise</b> needs two readings, so the uncertainty is doubled.
+## 323-M01
+A catalyst changes only how fast equilibrium is reached. Lower pressure favours the side with more gas moles, the reactants. The forward reaction is exothermic, so a higher temperature shifts the equilibrium to the left.
+## 323-M02
+The coefficients become <b>powers</b>, not multipliers. The expression with {SO3} on the bottom is upside down.
+## 323-M03
+K_c gives the position of equilibrium. It says nothing about the rate, and a single value does not show whether the reaction is exothermic.
+## 323-M04
+0.24 is the expression upside down. 2.0 is 0.67/0.33, which uses only one product and one reactant.
+## 323-M05
+A catalyst lowers the activation energy for both directions, so all three statements follow from the same idea.
+## 323-M06
+High pressure generally <b>increases</b> the rate of a gas reaction. It raises the yield when there are fewer gas moles on the product side, so it does not lower the yield of every reaction. It does not poison catalysts.
+## 323-M07
+"Darker brown" is what you see when the mixture is <b>heated</b>, because equilibrium then shifts in the endothermic direction to form more {NO2}.
+## 323-M08
+An equilibrium can be set up at any temperature and without a catalyst. At equilibrium the <b>rates</b> of the forward and reverse reactions are equal; the concentrations are constant but usually different.
+## 312-M01
+Barium has the largest atoms and most shielding of these four, so its two outer electrons are lost most easily. Mg reacts only very slowly with cold water.
+## 312-M02
+{CaCl2}, {CaSO4} and {Mg(NO3)2} are salts that do not neutralise acids. A substance that neutralises acid must be a base, such as an oxide, hydroxide or carbonate.
+## 312-M03
+The equation that gives {H2} from {Mg(OH)2} and {H2SO4} cannot be right: a hydroxide and an acid make a salt and water. The other two show decomposition and the making of the hydroxide, with no acid neutralised.
+## 312-M04
+pH 7 would mean no {OH^-} was formed. All of the hydroxide solutions are alkaline, from about pH 10 for magnesium hydroxide up to about 13 or 14 for barium hydroxide.
+## 312-M05
+Larger radius and more shielding both weaken the attraction between the nucleus and the outer electrons, so the electrons are lost more easily.
+## 312-M06
+{Mg(OH)2} forms with <b>cold</b> water, and slowly. At the high temperature used with steam the oxide forms instead. Hydrogen is always the gas made.
+## 312-M07
+Mg + 2HCl -> {MgCl2} + {H2} is 1 : 1 for Mg and {H2}. 240 cm^3 halves the moles and 960 cm^3 doubles them by using the 2 in front of HCl.
+## 312-M08
+Removing a third electron would mean breaking into a full inner shell, which takes far too much energy, so the value does not vary. Metals in compounds have positive oxidation numbers.
+## 313-M01
+Boiling point increases down the group: {F2} and {Cl2} are gases, {Br2} is a liquid and {I2} is a solid at room temperature. The covalent bond inside the molecule is not broken on boiling.
+## 313-M02
+Orange would be bromine, so it is what you would see if there were no reaction. Chlorine in cyclohexane is pale green.
+## 313-M03
+In disproportionation the <b>same</b> element is both oxidised and reduced. In the other three, chlorine is only reduced (0 to −1) while a different species is oxidised.
+## 313-M04
+AgCl is white and dissolves in dilute ammonia. AgI is yellow and does not dissolve even in concentrated ammonia. A carbonate would have fizzed with the acid.
+## 313-M05
+Iodine has more electrons and stronger London forces than chlorine, so those two statements are false. Chlorine is a gas, but the physical state does not explain how well it gains electrons.
+## 313-M06
+−1 is the value for chlorine in sodium <b>chloride</b>. Chlorate(V), {ClO3^-}, would be +5.
+## 313-M07
+Killing bacteria is the reason chlorine is added. The risks to weigh against it are that chlorine gas is toxic and that it can form chlorinated hydrocarbons, some of which may cause cancer.
+## 313-M08
+AgCl is a precipitate, so AgCl(aq) has the wrong state symbol. The silver starts as {Ag^+} ions in solution, not as solid metal. {Na^+} and {NO3^-} are spectator ions, and sodium nitrate is soluble.
+## 311-M01
+The general trend is an increase across the period, but Al is lower than Mg because its outer electron is in 3p, which is higher in energy than 3s. Silicon is still above both.
+## 311-M02
+Group 1 would jump after the 1st value and Group 13 after the 3rd. Count how many electrons come off <b>before</b> the big jump.
+## 311-M03
+Oxygen does have a greater nuclear charge, but that would make its ionisation energy higher. Its radius is slightly smaller than nitrogen's, and both lose an electron from the same 2p sub-shell.
+## 311-M04
+Mg and Al have metallic bonding, which is strong but melts well below silicon. Sulfur is simple molecular ({S8}), so only weak London forces break when it melts.
+## 311-M05
+The weak forces between layers explain why graphite is soft and slippery, not its melting point. The fourth outer electron of each carbon is delocalised, so graphite conducts.
+## 311-M06
+The equations that remove 2{e^-} combine the first and second ionisation energies. Every species in an ionisation energy must be a gas, which rules out the equation with {Ca^+}(s).
+## 311-M07
+Giant ionic substances conduct when molten but not as solids. Simple molecular and most giant covalent substances do not conduct in either state.
+## 311-M08
+Bromine has a full 3d sub-shell, but the block is decided by the sub-shell that holds the highest-energy electron, which is 4p.
+## S-M11
+Na has its big jump between the 1st and 2nd, Al between the 3rd and 4th and Si between the 4th and 5th. The jump comes just after all the outer electrons have gone.
+## 314-M01
+If sulfate were tested first, barium carbonate could also give a white precipitate. If halide were tested before sulfate, silver sulfate and silver carbonate could interfere.
+## 314-M02
+Dilute nitric acid tests for carbonate, silver nitrate for halides and barium nitrate for sulfate. Warming is needed because ammonia is very soluble in water.
+## 314-M03
+{Cl^-} and {NH4^+} give no precipitate with barium ions. Carbonate does, which is why the acid step matters.
+## 314-M04
+Hydrogen gives a squeaky pop, oxygen relights a glowing splint and ammonia turns damp red litmus paper blue.
+## 314-M05
+Sodium carbonate would fizz but give no ammonia. Ammonium sulfate and ammonium chloride would give ammonia but not fizz with acid. Only ammonium carbonate passes both tests.
+## 314-M06
+Carbonate ions would give a precipitate of {Ag2CO3}, so the acid removes them first. The colours are AgCl white, AgBr cream and AgI yellow.
+## 322-M01
+A higher temperature and a catalyst both increase the proportion of molecules with enough energy: one by shifting the distribution, the other by lowering E_a. Pressure only pushes the molecules closer together.
+## 322-M02
+The number of molecules is unchanged, so the area must stay the same. If the peak moved right <b>and</b> went higher, the area would increase. Left and higher is what happens on cooling.
+## 322-M03
+A catalyst speeds up the forward and reverse reactions equally, so equilibrium does not shift. It takes part in the reaction but is reformed by the end.
+## 322-M04
+The other three are <b>heterogeneous</b>: a solid catalyst ({MnO2}, Ni or Fe) with gaseous or aqueous reactants.
+## 322-M05
+0.63 is 30/48, upside down. 1440 multiplies the numbers and 18 subtracts them. The units cm^3 s^-1 tell you to divide volume by time.
+## 322-M06
+The larger proportion of molecules with enough energy is the main effect. The increase in collision frequency is much smaller. Only a catalyst changes E_a.
+## 322-M07
+The other methods all follow something that changes: HCl is used up, so the pH rises, and {CO2} escapes, so the mass falls and gas can be collected.
+## 322-M08
+Activation energy is a point on the energy axis. The molecules able to react are only the part of the area to the right of E_a.
+## 110-M01
+0.3% just copies the uncertainty in cm^3 without dividing by 250. 0.012% and 1.2% are out by a factor of ten.
+## 110-M02
+A 25 cm^3 pipette delivers only 25.0 cm^3, not 23.45. A measuring cylinder and a beaker have much larger uncertainties.
+## 110-M03
+3.7% uses the uncertainty of one reading, and 1.5% divides by the final temperature instead of the rise. Subtracting two readings doubles the uncertainty.
+## 110-M04
+0.0045 rounds down when the next digit is 6, and 0.00456 has three significant figures. Zeros at the start of a number are never significant.
+## 110-M05
+Repeating and averaging reduces <b>random</b> error. A systematic error comes from the equipment or the method, so every repeat is affected in the same way.
+## 110-M06
+Parallax is caused by the viewing angle. It has nothing to do with the balance, contamination or the number of decimal places on the scale.
+## 110-M07
+Dividing the volume at 30 s by 30 gives the <b>mean</b> rate over the first 30 s, which is not the same when the graph is curved. The area under the curve and the intercept do not give a rate.
+## 110-M08
+Rounding titres to one decimal place throws away precision. The size of the beaker and the concentration of the indicator do not change how closely the titres agree.

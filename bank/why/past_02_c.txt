@@ -1,0 +1,199 @@
+## 02-JUN23-1
+{D2O} swaps D for the H in OH and NH groups. D does not absorb at this frequency, so those peaks disappear, which shows which peaks were OH or NH.
+A, B: {CCl4} and {CDCl3} are solvents.
+D: {Si(CH3)4} (TMS) is the reference standard at δ = 0.
+## 02-JUN23-2
+2,4-DNP reacts with aldehydes and ketones. Tollens' reagent reacts only with aldehydes. So the compound needs a ketone and no aldehyde: {C6H5COCOOH} has a ketone next to a carboxylic acid.
+B, C: both contain CHO, so they react with Tollens' reagent.
+D: an alcohol with no C=O, so it does not react with 2,4-DNP.
+## 02-JUN23-3
+Propyne is {C3H4}. With n = 3, only {C_nH_{2n–2}} gives 4 H atoms.
+A: gives {C3H2}.
+C: gives {C3H6}, which is an alkene.
+D: gives {C3H8}, which is an alkane.
+## 02-JUN23-4
+The OH is bonded directly to the benzene ring, so it is a phenol. The N is bonded directly to C=O, so together they form an amide.
+A, B: an alcohol has its OH on a non-aromatic carbon.
+B, D: C=O next to N is part of an amide, so it is not counted as a separate ketone and amine.
+## 02-JUN23-5
+Count the H atoms group by group: OH (1), two {CH3} on the ring (6), {C(CH3)3} (9), the one ring C–H (1), {CH2} between the rings (2), NH (1) and two {CH2} in the small ring (4).
+Total = 1 + 6 + 9 + 1 + 2 + 1 + 4 = 24.
+Five of the six benzene carbons already have a group attached, so only one of them carries an H. That is the easiest place to go wrong.
+## 02-JUN23-6
+With three C=C and three C–C bonds, the Kekulé structure would have two different bond lengths. X-ray data shows that all six are equal, which supports delocalisation.
+A: the π-system forms from sideways overlap of <b>p orbitals</b>, not σ-bonds.
+C: hydrogenation is <b>less</b> exothermic than expected.
+D: benzene is <b>less</b> reactive than alkenes with bromine.
+## 02-JUN23-7
+The longest chain has 8 carbons and three C=C. Number from the end that gives the double bonds the lowest numbers. From the right they are 1, 3, 6, and from the left 2, 5, 7, so start from the right.
+The {CH3} groups are then on C3 and C5: 3,5-dimethylocta-1,3,6-triene.
+B, D: use the higher set of numbers for the double bonds.
+C: mixes double-bond numbers from one end with methyl numbers from the other.
+## 02-JUN23-8
+n({O2}) = 22.8 / 24.0 = 0.950 mol, so each mole of alkane needs 9.5 mol {O2}.
+Hexane: {C6H14} + 9½{O2} -> 6{CO2} + 7{H2O}. This matches.
+A: pentane needs 8. C: heptane needs 11. D: octane needs 12½.
+## 02-JUN23-9
+C has three types of H: the two equivalent COOH, the CH and the OH.
+A: symmetrical, with {CH3} and {CH2}, which makes 2.
+B: symmetrical, with {CH2Br} and the inner {CH2}, which makes 2.
+D: nine equivalent H in {(CH3)3C} and one CHO, which makes 2.
+## 02-JUN23-10
+m/z = 43 fits {C3H7^+}, (3 × 12) + 7 = 43. B is a propyl ester, so breaking the O–C bond gives {CH3CH2CH2^+}.
+A: would be likely to give {(CH3)2COH^+} at 59.
+C: would be likely to give {CH3CHOH^+} at 45.
+D: would be likely to give {CH3CH2^+} at 29 or {CH2CH2OH^+} at 45.
+## 02-JUN23-11
+The spectrum shows a broad O–H (alcohol or phenol) at about 3400 cm^-1 and a strong C=O at about 1700 cm^-1. C has a phenol OH and an aldehyde.
+A: a carboxylic acid O–H would be a very broad peak at 2500–3300 cm^-1.
+B: has C=O but no O–H.
+D: has O–H but no C=O.
+## 02-JUN23-12
+Ethanoyl chloride reacts with nucleophiles that have an N–H or O–H bond: water, alcohols, phenols, ammonia and amines. D is a primary amine, so it forms an amide.
+A, B, C: an ester, a ketone and a haloalkane have no N–H or O–H bond.
+## 02-JUN23-13
+Aliphatic means carbons joined in straight chains, branched chains or <b>non-aromatic</b> rings.
+Compound 1: a branched alkane, so it is aliphatic.
+Compound 2: a ring with only one C=C. It is alicyclic, which is a type of aliphatic compound.
+Compound 3: benzene, drawn as the Kekulé structure, so it is aromatic.
+## 02-JUN23-14
+Compound 1: {CH3CH2CH2COOCH3} + {H2O} -> {CH3CH2CH2COOH} + {CH3OH}. Butanoic acid has 4 carbons, so this works.
+Compound 2: the nitrile carbon becomes the COOH carbon, so this 5-carbon nitrile gives <b>pentanoic</b> acid.
+Compound 3: a haloalkane hydrolyses to an alcohol, butan-1-ol.
+Always count the C in CN.
+## 02-JUN23-15
+An angle of 120° needs three bonding regions and no lone pairs around an atom.
+Ion 1: the C of {COO^-} is trigonal planar.
+Ion 2: every C in the benzene ring is trigonal planar.
+Ion 3: the {C^+} has only three bonding pairs, so it is trigonal planar.
+## 02-JUN24-1
+This is the definition of a covalent bond: the strong electrostatic attraction between a shared pair of electrons and the nuclei of the bonded atoms.
+B: metallic bonding.
+C: ionic bonding.
+D: intermolecular forces.
+## 02-JUN24-2
+In an alkene the weaker π-bond breaks and the σ-bond stays. In an alkane there are only strong σ-bonds, so much more energy is needed.
+D: has the two strengths reversed.
+A: alkenes such as ethene are also non-polar.
+B: atoms in alkenes have full outer shells too, so this does not explain the difference.
+## 02-JUN24-3
+Hydrolysis releases {I^-}, and {Ag^+} + {I^-} -> AgI(s), which is yellow.
+B: cream is AgBr, from a bromoalkane.
+C: white is AgCl, from a chloroalkane.
+A: no silver halide is brown.
+## 02-JUN24-4
+Carbon x is part of C=C. It has three bonding regions, so it is trigonal planar (120°). Carbon y has four single bonds, two of them to H atoms that are not drawn, so it is tetrahedral (109.5°).
+A, C, D: pyramidal needs three bonds and a lone pair, and carbon has no lone pair here.
+## 02-JUN24-5
+Geraniol has C=C bonds and a primary alcohol. Bromine water turns from orange to colourless with C=C. Acidified dichromate turns from orange to green with a primary alcohol.
+A, B: 2,4-DNP tests for C=O, which geraniol does not have.
+D: Tollens' reagent tests for aldehydes, and silver nitrate in ethanol tests for haloalkanes.
+## 02-JUN24-6
+n({C5H9OH}) = 4.30 / 86.0 = 0.0500 mol, so n({O2}) = 7 × 0.0500 = 0.350 mol.
+Volume = 0.350 × 24.0 = 8.4 dm^3.
+A: this is 0.0500 × 24.0, leaving out the ratio of 7.
+## 02-JUN24-7
+Greenhouse gases absorb <b>infrared</b>, which makes their bonds vibrate more. Energy is then re-emitted, warming the atmosphere. {CH4} does this through its C–H bonds.
+B: {O2} does not absorb infrared, so it is not a greenhouse gas.
+C: the radiation is wrong. {CO2} absorbs infrared, not ultraviolet, in this process.
+D: true, but it explains ozone depletion, not global warming.
+## 02-JUN24-8
+UV breaks the weakest bond. C–Cl is weaker than C–F, so one Cl• radical forms with •{CClF2}.
+B: the C–F bond is too strong to break.
+A, D: a single bond breaks by homolytic fission to give two radicals. These equations would need several bonds to break at once.
+## 02-JUN24-9
+A secondary amide has N bonded directly to C=O, to one other carbon group and to one H. C is {CH3}–NH–C(=O)–.
+A: N has no H, so it is a tertiary amide.
+B: there is a {CH2} between N and C=O, so it is a secondary <b>amine</b> and a ketone.
+D: {NH2} on C=O is a primary amide.
+## 02-JUN24-10
+n({CH3CH2NH2}) = 1.35 / 45.0 = 0.0300 mol. n(HCl) = 0.020 × 2.0 = 0.040 mol, so the amine is limiting and 0.0300 mol of salt forms.
+Concentration = 0.0300 / 0.020 = 1.50 mol dm^-3.
+A: this is the number of moles, not the concentration.
+B: has the division upside down (0.020 / 0.0300).
+D: uses the HCl, which is in excess.
+## 02-JUN24-11
+The spectrum shows a very broad peak at 2500–3300 cm^-1 (carboxylic acid O–H), a C=O at about 1720 cm^-1 <b>and</b> a separate peak at about 3450 cm^-1 (alcohol O–H). Only D has both COOH and an alcohol OH.
+B: a carboxylic acid alone would not give the extra peak at 3450 cm^-1.
+A: has an alcohol and C=O but no acid O–H.
+C: an ester has no O–H at all.
+## 02-JUN24-12
+Each amide link forms from an H on N and the Cl of COCl, so HCl is released: –{NH2} + ClOC– -> –NHCO– + HCl.
+B: water would be released if the monomer were the dicarboxylic acid instead of the acyl chloride.
+C, D: the C=O and the N both stay in the polymer.
+## 02-JUN24-13
+Statement 1 is false: a gas chromatogram shows retention time and amount, not molar mass. You need a mass spectrum for that.
+Statement 2 is true: Y has a longer retention time (about 4 minutes) than X (about 1.5 minutes).
+Statement 3 is true: the total peak area is 10.0, and Z is 5.5/10.0 = 55%.
+## 02-JUN24-14
+Compound 1: {CH2=CH}–{CH=CH2} is symmetrical, with {=CH2} and =CH–, which makes 2.
+Compound 2: HO–{CH2CH2CH2CH2}–OH is symmetrical, with {CH2OH} and the inner {CH2}, which makes 2.
+Compound 3: {CH3}, the two ring carbons holding {CH3} and the other four ring carbons, which makes 3.
+## 02-JUN24-15
+OCR gave every candidate the mark, because you are not expected to know which particular polymers are photodegradable or can be processed into feedstock.
+What you do need to know: an addition polymer such as poly(chloroethene) has a non-polar C–C backbone that is not broken down by hydrolysis or microbes, and burning it releases toxic HCl, which must be removed from the waste gases.
+## 02-JUN25-1
+Alicyclic means a non-aromatic ring, and unsaturated means it contains a C=C. C is methylcyclohexene.
+A: aromatic.
+B: unsaturated, but it has no ring. Look carefully, because the chain is drawn to look like one.
+D: alicyclic but saturated.
+## 02-JUN25-2
+There are two C=C bonds and each one adds one {Br2}, so n({Br2}) = 2 × 0.0200 = 0.0400 mol.
+Mass = 0.0400 × 159.8 = 6.39 g.
+A: allows for only one C=C, or uses 79.9 for bromine instead of 159.8.
+D: doubles the amount twice.
+## 02-JUN25-3
+Count the H atoms group by group: {CH3} (3), NH (1), CH–N (1), two {CH2} (4), CH (1), fused benzene ring (4) and dichlorobenzene ring (3). Total = 17.
+Each benzene ring carbon has one H unless something else is attached to it. Hydrogens on N must be counted as well.
+## 02-JUN25-4
+Oxidising ethanol all the way to ethanoic acid needs heating under <b>reflux</b>, with a vertical condenser. Water goes in at the bottom so that the condenser stays full.
+B: water enters at the top, so the condenser does not fill properly.
+C: distillation removes the product as it forms, so you would collect ethanal.
+D: distillation again, and the water flows the wrong way.
+## 02-JUN25-5
+0.200 mol of the diacid could react with 0.400 mol NaOH, but there is only 0.300 mol, so NaOH is limiting.
+Each {OH^-} makes one {H2O}: 0.300 × 6.02 × 10^23 = 1.806 × 10^23.
+A: uses the 0.200 mol of acid.
+C: assumes both COOH groups react completely (0.400 mol).
+## 02-JUN25-6
+Atom economy = mass of propene / total mass of products × 100.
+A: 42/122.9 = 34%. B: 84/170 = 49%. C: 42/114 = 37%. D: 42/60 = 70%.
+A is the lowest because HBr is a heavy waste product. A and C are close, so they need to be calculated.
+## 02-JUN25-7
+Hydrolysis of the amide gives {CH3CH2COOH} and {CH3NH2}. In acid the amine, which is a base, accepts {H^+} to become {CH3NH3^+}.
+C: leaves the amine unprotonated, although acid is present.
+D: these are the products of <b>alkaline</b> hydrolysis.
+A: {COO^-} would be protonated to COOH in acid.
+## 02-JUN25-8
+HBr is a polar molecule. The π-electrons of ethene are attracted to the {H} that is δ+, so HBr accepts an electron pair, which makes it the electrophile.
+A, B: {H^-} and {Br^+} are not present. HBr splits to give Br^-.
+D: a nucleophile donates an electron pair, and here it is ethene that does this.
+## 02-JUN25-9
+The ester is phenyl propanoate. Phenol is a weaker nucleophile than an alcohol, so it does not form esters readily with carboxylic acids. It needs an acyl chloride (or an acid anhydride).
+A: has the right carbon skeleton, but phenol does not react readily with propanoic acid.
+B, C: would give ethyl benzoate and propyl benzoate, with the ester link the other way round.
+## 02-JUN25-10
+There are two chiral centres, CHBr and CHCl, and a C=C that shows E/Z isomerism. Each one doubles the number of stereoisomers: 2 × 2 × 2 = 8.
+B: counts the optical isomers but forgets E/Z, or counts only one of the chiral centres.
+## 02-JUN25-11
+m/z = 29 is {CH3CH2^+} or {CHO^+}. A is {(CH3)2CHCOOH}, which has no ethyl group and no CHO group.
+B: has CHO.
+C: has an ethyl group next to C=O.
+D: has a propyl group, which can break to give {CH3CH2^+}.
+## 02-JUN25-12
+Ozone depletion starts when <b>ultraviolet</b> breaks the C–Cl bonds in CFCs, so infrared is not involved.
+B, C: infrared spectroscopy identifies gases and ethanol from the bonds that absorb.
+D: greenhouse gases absorb infrared.
+## 02-JUN25-13
+A ketone forms when a <b>secondary</b> alcohol is oxidised.
+Molecule 1: the middle OH is secondary, so a ketone forms there. The end OH groups are primary.
+Molecule 2: the OH is on a carbon with one H and two carbon groups, so it is secondary.
+Molecule 3: a tertiary alcohol, which is not oxidised.
+## 02-JUN25-14
+Reagent 1: bromine water reacts with the C=C.
+Reagent 2: acidified dichromate oxidises the primary and secondary alcohol groups in the side chain.
+Reagent 3: silver nitrate in ethanol tests for haloalkanes. Vitamin C has no halogen, so the expected answer is no reaction.
+## 02-JUN25-15
+Compound 1: hexane-3,4-diol is symmetrical, with {CH3}, {CH2} and CHOH, which makes 3.
+Compound 2: benzene-1,4-diol has C–OH and the four equivalent C–H, which makes 2.
+Compound 3: cyclohexane-1,3-diol has the two C–OH, C2 between them, C4 with C6, and C5, which makes 4.

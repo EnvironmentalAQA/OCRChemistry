@@ -1,0 +1,208 @@
+## 01-JUN17-1
+Isotopes of iodine all have 53 protons, so mass number – neutrons must equal 53.
+D: 129 – 77 = 52 protons, which is tellurium, not iodine.
+A: 125 – 72 = 53, B: 127 – 74 = 53 and C: 128 – 75 = 53, so these are all iodine.
+## 01-JUN17-2
+Each water ligand donates a lone pair on its oxygen atom to the {Fe^2+} ion. A shared pair in which both electrons come from the same atom is a dative covalent (coordinate) bond.
+A: metallic bonding needs a lattice of positive ions with delocalised electrons.
+B: water molecules are neutral, so there is no attraction between oppositely charged ions.
+C: hydrogen bonds act between molecules, for example between the complex and surrounding water, not between ligand and metal.
+## 01-JUN17-3
+The compound is neutral. K is +1 (two of them, +2) and O is –2 (four of them, –8), so Mn + 2 – 8 = 0 and Mn = +6.
+D: +7 is the value in {KMnO4} (manganate(VII)). Count the potassium ions before answering from memory.
+## 01-JUN17-4
+Each formula contains one Ca (40.1), so the compound with the smallest formula mass has the greatest percentage of calcium.
+C: {Ca(OH)2} = 74.1, so 40.1/74.1 = 54.1%.
+A: {CaCO3} = 100.1, giving 40.1%.
+B: {Ca(NO3)2} = 164.1, giving 24.4%.
+D: {CaSO4} = 136.2, giving 29.4%.
+## 01-JUN17-5
+CaO + 2HCl -> {CaCl2} + {H2O}, so 0.0200 mol CaO needs 0.0400 mol HCl.
+Volume = 0.0400 / 2.00 = 0.0200 dm^3 = 20 cm^3.
+The step most often missed is the 1 : 2 ratio: without it you would get 10 cm^3.
+## 01-JUN17-6
+n(Ne) = 2.02 × 10^-2 / 20.2 = 1.00 × 10^-3 mol. Each atom loses one electron, so electrons removed = 1.00 × 10^-3 × 6.02 × 10^23 = 6.02 × 10^20.
+D: multiplies the mass by the Avogadro constant without first converting to moles.
+A, B: divide by the Avogadro constant instead of multiplying. A number of electrons can never be less than 1.
+## 01-JUN17-7
+n({SiCl4}) = 8.50 / 170.1 = 0.0500 mol, which gives 0.0500 mol Si in theory (1 : 1).
+Theoretical mass = 0.0500 × 28.1 = 1.40 g. Actual mass = 90% of 1.40 = 1.26 g.
+C: this is the theoretical mass, before the 90% yield is applied.
+D: divides by 0.90 instead of multiplying. The mass made cannot be more than the theoretical mass.
+## 01-JUN17-8
+{Ba^2+}(aq) + {SO4^2-}(aq) -> {BaSO4}(s). Barium sulfate is a white precipitate, and this is the test for sulfate ions.
+A: {NH4^+} and {OH^-} give ammonia and water, with no precipitate.
+B: AgBr forms, but it is cream.
+C: {Fe(OH)3} forms, but it is orange-brown.
+## 01-JUN17-9
+∆H = bonds broken – bonds made: –9 = (436 + 151) – 2 × E(H–I).
+2 × E(H–I) = 587 + 9 = 596, so E(H–I) = +298 kJ mol^-1.
+D: forgets that two H–I bonds are made.
+A, B: bond enthalpies are always positive because breaking a bond is endothermic.
+## 01-JUN17-10
+Zero order means the rate does not change as A is used up. On a concentration–time graph the rate is the gradient, so the line falls with a constant gradient.
+B: a curve with a constant half-life shows first order.
+C: a horizontal line would mean A is not being used up. It is the shape of the <i>rate</i>–concentration graph for zero order, which is why it catches people out.
+D: the concentration of a reactant cannot increase.
+## 01-JUN17-11
+{Cr^3+}(aq) first forms a grey-green precipitate of {Cr(OH)3}. In excess NaOH this dissolves to give a dark green solution containing {[Cr(OH)6]^3-}.
+B: this is the product with a small amount of NaOH. The word "excess" rules it out.
+C, D: not the product you are expected to know. In excess {OH^-} there are six hydroxide ligands.
+## 01-JUN17-12
+Both acids are strong and monobasic, so add the moles of {H^+}: (0.0250 × 6.0) + (0.0450 × 3.0) = 0.150 + 0.135 = 0.285 mol.
+Total volume = 70.0 cm^3, so [{H^+}] = 0.285 / 0.0700 = 4.1 mol dm^-3.
+A, B: count only one of the acids (0.135 / 0.0700 = 1.9 and 0.150 / 0.0700 = 2.1).
+D: simply averages 6.0 and 3.0, ignoring the different volumes.
+## 01-JUN17-13
+Mole fraction of {O2} = 1 – 0.700 = 0.300, so p({O2}) = 0.300 × 1.42 = 0.426 atm.
+D: this is the partial pressure of {N2} (0.700 × 1.42).
+A, C: divide the mole fraction by the total pressure instead of multiplying.
+## 01-JUN17-14
+Ag has the more positive E^ө, so {Ag^+} is reduced and Cu is oxidised.
+Statement 1 is false: E_cell = 0.80 – 0.34 = 0.46 V. Adding the two values gives the wrong 1.14 V.
+Statement 2 is true: copper is oxidised, Cu(s) -> {Cu^2+}(aq) + 2{e^-}.
+Statement 3 is true: {Ag^+}(aq) + {e^-} -> Ag(s) deposits silver on the electrode.
+## 01-JUN17-15
+Statement 1 is true: Cr is 3d^5 4s^1, with six unpaired electrons.
+Statement 2 is true: Cu is 3d^10 4s^1, with a full 3d sub-shell.
+Statement 3 is false: Fe is 3d^6 4s^2 and the 4s electrons are lost first, so {Fe^2+} is [Ar]3d^6 with nothing in 4s.
+## 01-JUN18-1
+Let x be the percentage of {^11}B: (11x + 10(100 – x)) / 100 = 10.8, so 1000 + x = 1080 and x = 80%.
+B: this is the percentage of {^10}B.
+Quick check: 10.8 is much closer to 11 than to 10, so {^11}B must be the main isotope.
+## 01-JUN18-2
+In {[ICl2]^+}: I + 2(–1) = +1, so I = +3.
+In {[SbCl6]^-}: Sb + 6(–1) = –1, so Sb = +5.
+A, B: +1 is the charge on the whole ion, not the oxidation number of iodine.
+B, D: +7 for Sb comes from using +1 instead of –1 as the charge on {[SbCl6]^-}.
+## 01-JUN18-3
+{C2H5OH} has 6 H atoms per molecule (5 + 1), so 0.125 × 6 × 6.02 × 10^23 = 4.515 × 10^23.
+A: this is the number of molecules, without the × 6.
+C: uses × 5, missing the H in the OH group.
+D: uses 6 × the Avogadro constant but leaves out 0.125.
+## 01-JUN18-4
+{Ba(OH)2} + 2{HNO3} -> {Ba(NO3)2} + 2{H2O}
+n({Ba(OH)2}) = 0.02500 × 0.0450 = 1.125 × 10^-3 mol, so n({HNO3}) = 2.25 × 10^-3 mol.
+Concentration = 2.25 × 10^-3 / 0.02335 = 0.0964 mol dm^-3.
+B: leaves out the 1 : 2 ratio.
+A: halves the moles instead of doubling them.
+C: doubles 0.0450 but ignores the two different volumes.
+## 01-JUN18-5
+N is 2p^3 with one electron in each 2p orbital. O is 2p^4, so one 2p orbital holds a pair. The paired electrons repel, which makes one of them easier to remove from oxygen.
+B: true, but a smaller nuclear charge would give N a lower ionisation energy, so it does not explain the difference.
+C: false. Both atoms lose a 2p electron.
+D: true, but an odd or even number of electrons is not a reason.
+## 01-JUN18-6
+X in Group 2 forms {X^2+}. Y in Group 15 gains three electrons to form {Y^3-}. The charges balance with three {X^2+} (+6) and two {Y^3-} (–6), giving {X3Y2}. {Mg3N2} is an example.
+B: has the two ions the wrong way round.
+A, D: use the group number 5 as if it were the charge.
+## 01-JUN18-7
+The question asks for the statement that is <b>not</b> correct. The ions are {NH4^+} and {CO3^2-}, so the formula is {(NH4)2CO3} and D is wrong.
+A: true. White {BaCO3} precipitates.
+B: true. A carbonate and an acid give {CO2}.
+C: true. {NH4^+} + {OH^-} -> {NH3} + {H2O}, and ammonia is alkaline.
+## 01-JUN18-8
+First order means rate = k[X], so rate is directly proportional to concentration: a straight line through the origin.
+B: rate would fall as concentration rises, which is not a simple order.
+C: this is zero order.
+D: an upward curve from the origin shows second order.
+## 01-JUN18-9
+Total moles = 2.4 + 1.2 + 0.4 = 4.0. Mole fraction of {SO3} = 0.4 / 4.0 = 0.10.
+p({SO3}) = 0.10 × 250 = 25 atm.
+Use the equilibrium amounts exactly as given. The balancing numbers play no part in finding a partial pressure.
+## 01-JUN18-10
+n(acid) = 0.200 × 2.00 = 0.400 mol. n(salt) = 0.600 × 1.00 = 0.600 mol. Both are in the same total volume, so the mole ratio can be used.
+[{H^+}] = K_a × [HA]/[{A^-}] = 1.32 × 10^-5 × 0.400/0.600 = 8.80 × 10^-6, so pH = 5.06.
+B: has the ratio upside down.
+A, D: use the original concentrations (2.00 and 1.00) and ignore the volumes that were mixed.
+## 01-JUN18-11
+∆S = S(products) – S(reactants) = 239.7 – (197.6 + 2 × 130.6) = –219.1 J mol^-1 K^-1.
+B: forgets to multiply {H2} by 2.
+C, D: have the wrong sign. Three moles of gas become a liquid, so there is less disorder and ∆S must be negative.
+## 01-JUN18-12
+The more negative system ({H2}/{OH^-}) is reversed: {H2} + 2{OH^-} -> 2{H2O} + 2{e^-}.
+The oxygen system runs forwards: ½{O2} + {H2O} + 2{e^-} -> 2{OH^-}.
+Add them, and 2{e^-}, 2{OH^-} and one {H2O} cancel to leave {H2} + ½{O2} -> {H2O}.
+C: this is the reverse reaction (electrolysis).
+A, B: species that appear on both sides have not been cancelled correctly.
+## 01-JUN18-13
+Statement 1 is true: bond enthalpy is the energy needed to break a bond, so it is always endothermic.
+Statement 2 is true: the second electron is added to a negative {O^-} ion, which repels it, so energy has to be put in.
+Statement 3 is false: the enthalpy change of formation of an element in its standard state is zero.
+## 01-JUN18-14
+Statement 1 is false: temperature does not change the activation energy. Only a catalyst provides a route with a lower E_a.
+Statement 2 is true: molecules move faster, so they collide more often.
+Statement 3 is true, and this is the main reason: more molecules exceed E_a, so a greater proportion of collisions are successful.
+## 01-JUN18-15
+Statement 1 is true: the cis isomer is cisplatin.
+Statement 2 is false: the complex is square planar, so the bond angles are 90°.
+Statement 3 is false: a square planar complex is flat and its mirror image can be superimposed on it. It shows cis–trans isomerism only.
+## 01-JUN19-1
+Carbon has 6 electrons: 1s^2 2s^2 2p^2. The 2s orbital (lower energy) fills before 2p, and the two 2p electrons go into separate orbitals with parallel spins.
+A, B: 2s has only one electron although it should fill first.
+C: the 2p electrons are paired while two 2p orbitals of the same energy are still empty.
+## 01-JUN19-2
+Oxidising power decreases down the group: {Cl2} > {Br2} > {I2}. So {Cl2} + 2{Br^-} -> 2{Cl^-} + {Br2}. {Br^-} loses electrons, which means it reduces {Cl2}.
+A: {I2} is a weaker oxidising agent than {Br2}, so there is no reaction.
+B: {Cl2} does react with {Br^-}, but it oxidises it.
+D: {Cl^-} can only lose electrons here, so it cannot act as an oxidising agent.
+## 01-JUN19-3
+Molar mass = mass of one molecule × Avogadro constant = 2.658 × 10^-23 × 6.02 × 10^23 = 16.0 g mol^-1, which matches {CH4}.
+B: 32.0. C: 64.1. D: 80.1.
+## 01-JUN19-4
+{Na2CO3} + 2HCl -> 2NaCl + {H2O} + {CO2}
+n(HCl) = 0.0500 × 2.00 = 0.100 mol, so n({Na2CO3}) = 0.0500 mol and mass = 0.0500 × 106.0 = 5.30 g.
+D: forgets to halve the moles.
+A, C: use the wrong formula, {NaCO3} (M = 83.0).
+## 01-JUN19-5
+Water is neutral, so ignore it. Mg is +2, which means each nitrite ion is {NO2^-}. N + 2(–2) = –1, so N = +3.
+C: treats {NO2} as neutral.
+D: +5 is the value in nitrate, {NO3^-}.
+## 01-JUN19-6
+In a redox reaction oxidation numbers change. In D, Cu goes from +2 to 0 (reduced) and N goes from –3 to 0 (oxidised).
+A: precipitation, in which ions swap partners.
+B: acid–base. N stays at +3.
+C: S stays at +4 in {CaSO3} and {SO2}.
+Quick check: an uncombined element on one side only is always a sign of redox.
+## 01-JUN19-7
+S exists as {S8} molecules (simple molecular), Si is giant covalent and Al is giant metallic.
+B: P is simple molecular, but Si and C are both giant covalent and there is no metal.
+C: S and P are both simple molecular and there is no metal.
+D: Mg is metallic, but P and S are both simple molecular.
+## 01-JUN19-8
+Mass of Cl = 9.775 – 3.528 = 6.247 g, so n(Cl) = 6.247 / 35.5 = 0.176 mol.
+The chloride is {MCl2}, so n(M) = 0.0880 mol and molar mass = 3.528 / 0.0880 = 40.1 g mol^-1, which is calcium.
+Check the ratio step: without halving you get 20.0, which is not a Group 2 metal.
+## 01-JUN19-9
+The question asks for the statement that is <b>not</b> correct. {Ca(OH)2} is a base, so it neutralises <b>acidic</b> soils. B says alkaline soils.
+A: true. {Mg(OH)2} ("milk of magnesia") neutralises excess stomach acid.
+C: true. {OH^-} has 8 + 1 + 1 = 10 electrons.
+D: true. Ba + 2{H2O} -> {Ba(OH)2} + {H2}.
+## 01-JUN19-10
+n({O3}) = 1.0 / 2.5 = 0.40 mol. The equation shows that 2 mol {O3} releases 284 kJ, so 1 mol releases 142 kJ.
+Energy = 0.40 × 142 = 56.8 kJ.
+B: forgets that 284 kJ is for 2 mol of ozone.
+C, D: multiply by 2.5 instead of dividing.
+## 01-JUN19-11
+ln k = –E_a/(RT) + ln A, so gradient = –E_a/R.
+E_a = 4420 × 8.314 = 36 748 J mol^-1 = +36.7 kJ mol^-1.
+B: activation energy cannot be negative. The minus sign in the equation cancels the negative gradient.
+A, D: divide by R instead of multiplying.
+## 01-JUN19-12
+A conjugate acid–base pair differs by exactly one {H^+}. {H3O^+} is the acid and {H2O} is its conjugate base. The other pair in this equation is {H3AsO4} and {H2AsO4^-}.
+A: these are the acid and the base on the left-hand side. They do not differ by one {H^+}.
+B: these are the base and the acid on the right-hand side.
+C: both species are acids.
+## 01-JUN19-13
+The complex is octahedral with two bidentate ligands and two {Cl^-}.
+Trans (Cl at 180°) gives 1 isomer. Cis (Cl at 90°) is not superimposable on its mirror image, so it gives 2 optical isomers. Total = 3.
+A: counts only cis and trans and misses the optical isomers of the cis form.
+C: gives the trans form optical isomers too, but it is superimposable on its mirror image.
+## 01-JUN19-14
+Statement 1 is false. The definition is that a transition element forms at least one stable <b>ion</b> with a partially filled d sub-shell. It is not about the atom: a Cu atom is 3d^10 4s^1, yet copper is a transition element.
+Statements 2 and 3 are true: variable oxidation states and coloured ions are characteristic properties.
+## 01-JUN19-15
+Use the two half-equations with {OH^-} in them because the cell is alkaline.
+Statement 1 is false: it contains {H^+}, so it belongs to the acid fuel cell. In alkali the positive electrode is ½{O2} + {H2O} + 2{e^-} -> 2{OH^-}.
+Statement 2 is true: the overall reaction is the same in acid and alkali.
+Statement 3 is true: 0.40 – (–0.83) = 1.23 V.
