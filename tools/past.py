@@ -225,6 +225,8 @@ def region_list(markers_pos, start_idx, stop_pred, doc, top=52, bottom_pad=72, s
         if ye - ys < 12:
             continue
         txt = page.get_text("text", clip=pymupdf.Rect(0, ys, page.rect.width, ye))
+        if regs and re.search(r"(ADDITIONAL|EXTRA) ANSWER SPACE", page.get_text()):   # spare lined pages after the last question
+            break
         if skip_blank and ("BLANK PAGE" in txt or not txt.strip()):
             continue
         if "END OF QUESTION PAPER" in txt:
@@ -294,6 +296,22 @@ def mask_answer_space(doc):
                 page.draw_rect(pymupdf.Rect(s["x"] - 1, s["y"] - 1, s["x1"] + 1, s["y1"] + 1), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
 
 
+def blank_numbers(doc, markers):
+    """Paint out every question number (parse_qp's markers)."""
+    for m in markers:
+        if m[3] == "q":
+            w = 7.0 * len(str(m[4])) + (6 if m[5] else 0)
+            doc[m[0]].draw_rect(pymupdf.Rect(m[2] - 3, m[1] - 2, m[2] + w + 2, m[1] + 14), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
+
+
+def blank_page_turns(doc):
+    """OCR's own page-turn notes make no sense in a renumbered paper."""
+    for pg in doc:
+        for txt in ("TURN OVER FOR", "PLEASE TURN OVER", "Turn over for"):
+            for r in pg.search_for(txt):
+                pg.draw_rect(pymupdf.Rect(30, r.y0 - 2, pg.rect.width - 25, r.y1 + 2), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
+
+
 def squeeze_white(img, keep=14, thresh=235):
     """Collapse every run of blank rows taller than `keep` px to `keep` px."""
     g = img.convert("L")
@@ -324,7 +342,7 @@ def squeeze_white(img, keep=14, thresh=235):
 
 def _font(size):
     from PIL import ImageFont
-    for f in ("arialbd.ttf", "arial.ttf", "DejaVuSans-Bold.ttf"):
+    for f in ("arialbd.ttf", "arial.ttf", "LiberationSans-Bold.ttf", "DejaVuSans-Bold.ttf"):
         try:
             return ImageFont.truetype(f, size)
         except OSError:
@@ -332,7 +350,7 @@ def _font(size):
     return ImageFont.load_default()
 
 
-def render_context(doc, regs, qn, part, x0=30, zoom=1.5):
+def render_context(doc, regs, qn, part, x0=30, zoom=1.5, label=None):
     """The question up to this part, shaded, under a label - or None."""
     from PIL import ImageDraw
     ims = []
@@ -348,7 +366,7 @@ def render_context(doc, regs, qn, part, x0=30, zoom=1.5):
     if not ims:
         return None
     W = max(i.width for i in ims)
-    label = f"Context: {'Question ' + str(qn) if qn else 'this question'} before part ({part}) - read it, answer only part ({part})"
+    label = label or f"Context: {'Question ' + str(qn) if qn else 'this question'} before part ({part}) - read it, answer only part ({part})"
     lab_h, pad = 38, 10
     H = lab_h + sum(i.height for i in ims) + pad * (len(ims) + 1)
     canvas = Image.new("L", (W, H), 255)
@@ -435,22 +453,13 @@ def main():
         msdoc = pymupdf.open(os.path.join(SRC, fs["MS"])) if fs.get("MS") else None
         # copies with every question number painted out, for the renumbered (01, 02 ...) PDFs
         docnn = pymupdf.open(qp_path)
-        for m in markers:
-            if m[3] == "q":
-                w = 7.0 * len(str(m[4])) + (6 if m[5] else 0)
-                docnn[m[0]].draw_rect(pymupdf.Rect(m[2] - 3, m[1] - 2, m[2] + w + 2, m[1] + 14), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
-        for pg in docnn:                      # OCR's own page-turn notes make no sense in a renumbered paper
-            for txt in ("TURN OVER FOR", "PLEASE TURN OVER", "Turn over for"):
-                for r in pg.search_for(txt):
-                    pg.draw_rect(pymupdf.Rect(30, r.y0 - 2, pg.rect.width - 25, r.y1 + 2), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
+        blank_numbers(docnn, markers)
+        blank_page_turns(docnn)
         # context copies: answer lines whited out (doccx), and the same with question numbers painted out (doccxn)
         doccx = pymupdf.open(qp_path)
         mask_answer_space(doccx)
         doccxn = pymupdf.open(qp_path)
-        for m in markers:
-            if m[3] == "q":
-                w = 7.0 * len(str(m[4])) + (6 if m[5] else 0)
-                doccxn[m[0]].draw_rect(pymupdf.Rect(m[2] - 3, m[1] - 2, m[2] + w + 2, m[1] + 14), color=(1, 1, 1), fill=(1, 1, 1), overlay=True)
+        blank_numbers(doccxn, markers)
         mask_answer_space(doccxn)
         msnn = pymupdf.open(os.path.join(SRC, fs["MS"])) if fs.get("MS") else None
         if msnn is not None:

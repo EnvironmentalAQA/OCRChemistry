@@ -180,8 +180,8 @@ document.addEventListener('DOMContentLoaded',()=>{
 function bind(root){
   // status buttons
   root.querySelectorAll('.q[data-id]').forEach(q=>{
-    const id=q.dataset.id, st=LS.get('st:'+id,0); setSt(q,st);
-    q.querySelectorAll('.stbtns button').forEach(b=>b.onclick=()=>{const v=+b.dataset.v; const cur=LS.get('st:'+id,0); const nv=cur===v?0:v; LS.set('st:'+id,nv); setSt(q,nv); bars()});
+    setSt(q,getSt(idsOf(q)));
+    q.querySelectorAll('.stbtns button').forEach(b=>b.onclick=()=>{const v=+b.dataset.v; const ids=idsOf(q); const nv=getSt(ids)===v?0:v; ids.forEach(i=>LS.set('st:'+i,nv)); setSt(q,nv); bars()});
   });
   // mark-scheme ticks
   root.querySelectorAll('table.mst .pt').forEach(p=>p.onclick=()=>{p.classList.toggle('ticked');const q=p.closest('.q');if(q){const ti=q.querySelectorAll('.pt.ticked').length;const inp=q.querySelector('.markin input');if(inp&&!inp.dataset.touched){inp.value=Math.min(ti,+inp.max);inp.dispatchEvent(new Event('input'))}}});
@@ -200,12 +200,15 @@ function bind(root){
   root.querySelectorAll('.past .showms-btn').forEach(b=>b.onclick=()=>{const p=b.closest('.past');p.classList.toggle('showms');const im=p.querySelector('.msimg img');if(im&&!im.src)im.src=im.dataset.src;b.textContent=p.classList.contains('showms')?'Hide mark scheme':'Mark scheme'});
 }
 window.bindQ=bind;
+// a card for several parts of one question keeps its progress against each part: secure only when every part is, needs work if any does
+function idsOf(q){return (q.dataset.parts||q.dataset.id).split(' ')}
+function getSt(ids){const s=ids.map(i=>LS.get('st:'+i,0));return s.includes(1)?1:s.every(x=>x===2)?2:0}
 function setSt(q,st){q.dataset.st=st;q.querySelectorAll('.stbtns button').forEach(b=>{b.className=(+b.dataset.v===st)?'on'+st:''})}
-function bars(){document.querySelectorAll('[data-ids]').forEach(el=>{const ids=el.dataset.ids.split(' ').filter(Boolean);if(!ids.length)return;const s=ids.filter(i=>LS.get('st:'+i,0)===2).length;const bar=el.querySelector('.bar i');if(bar)bar.style.width=(100*s/ids.length)+'%';const t=el.querySelector('.prog');if(t)t.textContent=s+'/'+ids.length+' secure'})}
+function bars(){document.querySelectorAll('[data-ids]').forEach(el=>{const ids=el.dataset.ids.split(' ').filter(Boolean);if(!ids.length)return;const s=ids.filter(i=>getSt(i.split('+'))===2).length;const bar=el.querySelector('.bar i');if(bar)bar.style.width=(100*s/ids.length)+'%';const t=el.querySelector('.prog');if(t)t.textContent=s+'/'+ids.length+' secure'})}
 function filt(f){const scope=document.getElementById(f.dataset.scope)||document;const ds=[...f.querySelectorAll('input[name=d]:checked')].map(x=>x.value);
   const kw=(f.querySelector('input[type=search]')||{}).value||'';const st=(f.querySelector('select[name=st]')||{}).value||'';const ty=(f.querySelector('select[name=ty]')||{}).value||'';
   let n=0;scope.querySelectorAll('.q').forEach(q=>{let show=ds.includes(q.dataset.d);if(kw&&!q.textContent.toLowerCase().includes(kw.toLowerCase()))show=false;
-    if(st!==''){const s=LS.get('st:'+q.dataset.id,0);if(String(s)!==st)show=false}
+    if(st!==''){const s=getSt(idsOf(q));if(String(s)!==st)show=false}
     if(ty&&!(q.dataset.ty||'').split(' ').includes(ty))show=false;q.classList.toggle('hidden',!show);if(show)n++});
   const c=f.querySelector('.count');if(c)c.textContent=n+' shown'}
 // ---------------------------------------------------------------- exam mode
@@ -231,7 +234,7 @@ function quickfire(){const D=window.QDATA;const qs=new URLSearchParams(location.
   const box=document.getElementById('qf');let cur=null;
   function pool(){return D.items.filter(it=>(!sel.paper.value||it.p.includes(+sel.paper.value))&&(!sel.topic.value||it.t.includes(sel.topic.value))&&(!sel.src.value||it.k===sel.src.value)&&(!sel.d.value||String(it.d)===sel.d.value))}
   function next(){const P=pool();document.getElementById('qfn').textContent=P.length+' in pool';if(!P.length){box.innerHTML='<p class="muted">Nothing matches these filters.</p>';return}
-    const w=P.map(it=>{const s=LS.get('st:'+it.id,0);return s===1?3:s===2?0.35:1});let r=Math.random()*w.reduce((a,b)=>a+b,0);let i=0;while(r>w[i]){r-=w[i];i++}cur=P[Math.min(i,P.length-1)];
+    const w=P.map(it=>{const s=getSt(it.ids||[it.id]);return s===1?3:s===2?0.35:1});let r=Math.random()*w.reduce((a,b)=>a+b,0);let i=0;while(r>w[i]){r-=w[i];i++}cur=P[Math.min(i,P.length-1)];
     box.innerHTML=cur.h;box.querySelectorAll('img[data-src]').forEach(im=>im.src=im.dataset.src);
     bind(box)}
   Object.values(sel).forEach(s=>s.onchange=next);document.getElementById('qfnext').onclick=next;

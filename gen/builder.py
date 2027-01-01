@@ -218,8 +218,8 @@ Quick picks: <button class="btn ghost sm" data-paper="1,2,3,5">Paper 1 content</
 </div>
 <div class="bp-sum"><button class="btn" id="bp-go-gen">Generate paper</button><span class="small muted" id="bp-avail"></span><span class="bp-msg" id="bp-msg"></span></div>
 <p class="small muted">Press Generate again for a different paper on the same settings. The link in your address bar recreates exactly this paper.</p>
-<p class="small muted">Real OCR questions are cut into lettered parts. A part after (a) comes with the question up to that point shaded above it, so anything set up earlier
-(a compound, a method, a table, an earlier result) is there to read; answer only the part itself. For every question you need the
+<p class="small muted">Parts of a real OCR question on the same topic are kept together as one longer question. Parts on other topics are shaded, so anything set up in them
+(a compound, a method, a table, an earlier result) is there to read; they need no answer. For every question you need the
 <a href="official/{DATA_SHEET}" target="_blank">Data Sheet for Chemistry A</a> (periodic table, constants, IR and NMR data), as in the exam.</p>
 </div>
 <div id="bp-paper"></div>

@@ -6,6 +6,7 @@ from bank.topics import TOPICS, BY_SLUG, MODULES, PAPERS
 from . import chem, figures, why
 from .model import T, S, Scheme, C, Sp, P, Q, M, Note
 from .pdf import split_ms, LOR_LEVELS, auto_label
+from .pastidx import letters
 
 DL = {1: "Foundation", 2: "Core", 3: "Standard", 4: "Hard", 5: "Stretch"}
 DG = {1: "grade E–D", 2: "grade C", 3: "grade B", 4: "grade A", 5: "grade A*"}
@@ -229,7 +230,7 @@ def _doc(r, n):
 def past_label(it):
     if it.get("legacy"):
         return it["legacy"]
-    p = f"Q{it['q']}" + (f"({it['part']})" if it["part"] else "")
+    p = f"Q{it['q']}" + (letters(it.get("parts") or [it["part"]]) if it["part"] else "")
     return f"{it['label']} · Paper {int(it['paper'])} · {p}"
 
 
@@ -247,7 +248,10 @@ def past_html(it, r, show_topics=True):
         msb = ""
     msimg = f'<div class="msimg crop"><img data-src="{r}past/{it["ms_img"]}" alt="mark scheme"></div>' if it.get("ms_img") and not it["mcq"] else ""
     img = f'<div class="crop"><img src="{r}past/{it["img"]}" alt="{esc(past_label(it))}" loading="lazy"></div>' if it.get("img") else ""
-    return (f'<article class="q past" id="{esc(it["id"])}" data-id="{esc(it["id"])}" data-d="{it["diff"]}" data-ty="past{" mcq" if it["mcq"] else ""}">'
+    ids = it.get("ids") or []              # a group of parts: progress is kept per part, and links to one part still land here
+    anchors = "".join(f'<span id="{esc(i)}"></span>' for i in ids)
+    group = f' data-parts="{" ".join(ids)}"' if ids else ""
+    return (f'<article class="q past" id="{esc(it["id"])}" data-id="{esc(it["id"])}"{group} data-d="{it["diff"]}" data-ty="past{" mcq" if it["mcq"] else ""}">{anchors}'
             f'<div class="qh"><div><span class="num">{esc(past_label(it))}</span>{star} <span class="meta">{it["marks"]} mark{"s" if it["marks"] != 1 else ""}</span></div>'
             f'<div class="right">{diff(it["diff"])}<span class="stbtns"><button data-v="1">Needs work</button><button data-v="2">Secure</button></span></div></div>'
             f'{tags and f"<div>{tags}</div>"}{img}<div class="acts">{msb if not it["mcq"] else ""}'
@@ -285,7 +289,7 @@ def topic_page(t, qs, ms, past, note, pdfs):
     r = "../"
     pills = '<span class="pill">Module ' + str(t["module"]) + "</span>" + "".join(f'<span class="pill">Paper {p}</span>' for p in t["papers"])
     hero_ = hero(f'{t["code"]} {esc(t["name"])}', esc(t["section"]), [(r + "index.html", "Topics")], pills)
-    ids = [q.id for q in qs] + [m.id for m in ms] + [it["id"] for it in past]
+    ids = [q.id for q in qs] + [m.id for m in ms] + ["+".join(it.get("ids") or [it["id"]]) for it in past]
     spec = f'<div class="card mod mod-{t["module"]}"><b>What the specification requires</b><p style="margin:6px 0 0">{fmt(t["summary"])}</p></div>'
     dl = ""
     if pdfs:
@@ -299,7 +303,7 @@ def topic_page(t, qs, ms, past, note, pdfs):
     p2 = filters("tm", types=False) + "".join(mcq_html(m, f"MCQ {i}", r) for i, m in enumerate(ms, 1)) if ms else '<p class="muted">No multiple-choice questions yet.</p>'
     p3 = (filters("tp", types=False) + '<p class="small muted">Every question OCR has set on this topic (June 2017 – June 2025), newest first. '
           'Difficulty is estimated from what the examiners\' report says about how candidates did, together with the demand of the question. '
-          'A part after (a) shows the question up to that point shaded above it, for context; answer only the part. '
+          'Parts of a question on this topic are shown together as one longer question; parts on other topics are shaded, for context only. '
           f'You need the <a href="{r}official/OCR-H432-DATA-NOV21.pdf" target="_blank">Data Sheet</a> (periodic table, constants, spectroscopy data).</p>'
           + "".join(past_html(it, r) for it in past)) if past else '<p class="muted">OCR has not examined this topic directly in the papers indexed.</p>'
     body = (spec + dl + prog + tabs + f'<div class="panel on" id="tn">{notes_html(note)}</div><div class="panel" id="tq">{p1}</div>'
@@ -349,7 +353,7 @@ def past_page(papers_by_series, files):
             lab = {"JUN": "June ", "NOV": "November "}[s[:3]] + "20" + s[3:]
             links = " · ".join(f'<a href="official/{fs[k]}" target="_blank">{n}</a>' for k, n in (("QP", "Question paper"), ("MS", "Mark scheme"), ("ER", "Examiners' report")) if k in fs)
             n = papers_by_series.get((f"0{p}", s), 0)
-            rows.append(f'<tr><td><b>{lab}</b></td><td>{links}</td><td><a href="paper/0{p}-{s}.html">By question ({n} parts)</a></td></tr>')
+            rows.append(f'<tr><td><b>{lab}</b></td><td>{links}</td><td><a href="paper/0{p}-{s}.html">By question ({n} questions)</a></td></tr>')
         sam = files.get((f"0{p}", "SAM"), {})
         if sam:
             rows.append(f'<tr><td><b>Sample paper</b></td><td><a href="official/{sam["QP"]}" target="_blank">Sample question paper and mark scheme</a></td><td></td></tr>')

@@ -158,6 +158,53 @@ def build():
     return items
 
 
+def letters(parts):
+    """['a','b','c','e'] -> '(a)–(c), (e)'"""
+    runs = []
+    for p in parts:
+        if runs and ord(p) == ord(runs[-1][-1]) + 1:
+            runs[-1].append(p)
+        else:
+            runs.append([p])
+    return ", ".join(f"({r[0]})–({r[-1]})" if len(r) > 2 else ", ".join(f"({p})" for p in r) for r in runs)
+
+
+def group(items, topic=None):
+    """Parts of one question on the same topic become one longer question (crops: tools/group_crops.py).
+
+    With a topic: every part tagged with it (the topic pages).  Without: parts that share their main topic, so each
+    part is used once (paper pages, search, quick-fire, paper builder).  Order is kept; 'ids' lists the parts, which
+    is what saved progress is stored against."""
+    sets = {}
+    for it in items:
+        key = (it["paper"], it["series"], it["q"], topic or (it["topics"] or [it["id"]])[0]) if it.get("part") else it["id"]
+        sets.setdefault(key, []).append(it)
+    out = []
+    for its in sets.values():
+        if len(its) == 1:
+            out.append(its[0])
+            continue
+        its = sorted(its, key=lambda it: it["part"])
+        ps = [it["part"] for it in its]
+        gid = f"{its[0]['paper']}-{its[0]['series']}-{its[0]['q']}{''.join(ps)}"
+        marks = sum(it["marks"] for it in its)
+        out.append({**its[0], "id": gid, "ids": [it["id"] for it in its], "parts": ps, "marks": marks,
+                    "star": any(it["star"] for it in its), "subs": [s for it in its for s in it["subs"]],
+                    "topics": list(dict.fromkeys(t for it in its for t in it["topics"])),
+                    "diff": int(sum(it["diff"] * it["marks"] for it in its) / marks + 0.5),
+                    "text": " ".join(it["text"] for it in its), "img": f"{gid}.png",
+                    "ms_img": f"{gid}-ms.png" if any(it.get("ms_img") for it in its) else None})
+    return out
+
+
+def all_groups(items):
+    """Every grouped question the site shows, by id."""
+    out = {it["id"]: it for it in group(items) if it.get("ids")}
+    for t in {t for it in items for t in it["topics"]}:
+        out.update({it["id"]: it for it in group([it for it in items if t in it["topics"]], t) if it.get("ids")})
+    return out
+
+
 if __name__ == "__main__":
     import sys
     from collections import Counter
